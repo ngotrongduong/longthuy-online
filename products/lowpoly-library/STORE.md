@@ -69,11 +69,26 @@ USD 2.99 a pack, the lowest price the Creator Store takes for a Model. Paid weap
 | vehicles_1 | Low Poly Vehicles Pack (15) | 15 | | 95376449656677 | 2026-11-19 |
 | slimes_1 | Low Poly Slimes Pack (29) | 29 | | 123532267912299 | 2026-11-19 |
 | characters_1 | Low Poly Characters Pack (26) | 26 | | 100023624535168 | 2026-11-19 |
+| helmets_1 | Low Poly Helmets & Masks Pack (20) | 20 | 7.3 MB | 73109283424367 | 2026-11-23 |
+| armor_1 | Low Poly Armor Pieces Pack (24) | 24 | 7.5 MB | 130307818684226 | 2026-11-23 |
+| guns_2 | Low Poly Guns Pack 2 (30) | 30 | 13.3 MB | 134992620411735 | 2026-11-23 |
+| guns_3 | Low Poly Sci-Fi Blasters Pack (20) | 20 | 10.3 MB | 76352866842094 | 2026-11-23 |
+| swords_2 | Low Poly Swords Pack 2 (30) | 30 | 11.0 MB | 108034701143659 | 2026-11-23 |
+| axes_2 | Low Poly Axes Pack 2 (30) | 30 | 11.9 MB | 132381486712038 | 2026-11-23 |
+| staffs_2 | Low Poly Magic Staffs Pack 2 (30) | 30 | 12.7 MB | 89578196353230 | 2026-11-23 |
+| bows_2 | Low Poly Bows & Crossbows Pack 2 (30) | 30 | 10.9 MB | 106579832933709 | 2026-11-23 |
 
 All 35 checked purchasable at USD 2.99 with the toolbox API on 2026-11-19. Eggs, tech, dragons, animals, vehicles,
 slimes and characters were first sent as rbxm through the Assets API (they became Packages: 113921748476880,
 124284053225444, 86596441013999, 107521231391593, 79050150385129, 90589093269124, 83338660814648, private, not
 for sale); the ids above are the Studio re-saves.
+
+Wave 2 (2026-11-23, after the first sales were weapons): 8 packs, 214 models, the same way. Their GLB build sources
+(Packages, private) are 93107074368496, 78349382191198, 107295697205863, 106302606898761, 88422871468410,
+126365880650826, 75528360302156, 102743106612299. Taken out by eye: a real AK47 (guns_3), an axe filed as a Roman
+lorica (armor_1), two masks like known characters (helmets_1). Studio lesson: another session's Studio window can
+jump in front at any time; before every Save to Roblox check the title bar says your place, and the context menu
+of a Model differs between windows (Save / Export at y 367 or 385), so look before the click.
 
 ## Description (same for each pack; the owner's order 2026-11-19)
 

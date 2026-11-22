@@ -1,0 +1,30 @@
+Weapons\Axes\Majestic_Battleaxe_10000t_2.glb
+Weapons\Axes\Mythical_Rune_Axe_5734t.glb
+Weapons\Axes\Orc_Axe_3136t.glb
+Weapons\Axes\Romania_Dacian_Battle_Axe_9800t.glb	Steel Hatchet
+Weapons\Axes\Skullbreaker_Axe_3000t.glb
+Weapons\Axes\Axe_4048t.glb	Woodcutter's Axe
+Weapons\Axes\Axe_4320t.glb	Cartoon Hatchet
+Weapons\Axes\Axe_4664t.glb	Bark Axe
+Weapons\Axes\Axe_Hammer_10000t_2.glb	Hand Axe
+Weapons\Axes\Axe_Usage_10000t.glb	Light Hatchet
+Weapons\Axes\Axes_a0e576_5054t.glb	Rune Tomahawk
+Weapons\Axes\Axes_d81414_3000t.glb	Iron Double Axe
+Weapons\Axes\Axes_fcffd6_3734t.glb	Frost Double Axe
+Weapons\Axes\Cybernetic_Axe_9806t.glb
+Weapons\Axes\Enchanted_Axe_10000t.glb	Studded War Axe
+Weapons\Axes\Forest_Axe_10000t_2.glb	Strapped Axe
+Weapons\Axes\Giant_Two_Handed_Axe_Made_9459t.glb	Vine Axe
+Weapons\Axes\Icebound_Battle_Axe_4309t.glb	Clockwork Pickaxe
+Weapons\Axes\Inferno_Battleaxe_10000t_2.glb
+Weapons\Axes\Medieval_Hand_Axe_9886t.glb
+Weapons\Axes\Nordic_Battle_Axe_3124t.glb
+Weapons\Axes\Pixel_Axe_10000t_2.glb
+Weapons\Axes\Realistic_Hand_Drawn_Axe_9998t.glb	Bearded Axe
+Weapons\Axes\Sentinel_S_Gaze_9972t.glb	Void Gaze Axe
+Weapons\Axes\Stone_Axe_6868t.glb
+Weapons\Axes\Verdant_Waraxe_700t.glb
+Weapons\Axes\Viking_Warrior_S_Axe_10000t_2.glb	Viking Axe
+Weapons\Axes\Zweihandaxt_Auf_Beiden_Seiten_Eine_1496t.glb	Two-Handed Axe
+Weapons\Axes\Aetheric_Cleaver_300t.glb
+Weapons\Axes\Axes_34770a_10000t.glb	Blue Camp Axe

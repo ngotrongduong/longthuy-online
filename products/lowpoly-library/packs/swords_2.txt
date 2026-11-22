@@ -1,0 +1,30 @@
+Weapons\Swords\Dragon_Katana_10000t.glb
+Weapons\Swords\Fantasy_Sword_2795t.glb
+Weapons\Swords\Golden_Vanguard_Sword_1154t.glb
+Weapons\Swords\Japanese_Katana_Futuristic_Cyberpunk_9998t.glb	Cyber Katana
+Weapons\Swords\Katana_Light_9966t.glb	Light Katana
+Weapons\Swords\Lava_Katana_8286t.glb
+Weapons\Swords\Legend_Sword_10000t_2.glb
+Weapons\Swords\Short_Katana_9998t.glb
+Weapons\Swords\Spectral_Candleblade_9832t.glb
+Weapons\Swords\Storm_Sword_1898t.glb
+Weapons\Swords\Sword_1828t.glb	Shadow Blade
+Weapons\Swords\Sword_5209t.glb	Ruby Sword
+Weapons\Swords\Swords_071e45_9999t_2.glb	Bronze Sword
+Weapons\Swords\Thick_Sword_Made_Candy_9998t.glb	Candy Sword
+Weapons\Swords\Void_Sword_1977t.glb
+Weapons\Swords\Winged_Dawnblade_3970t.glb
+Weapons\Swords\Wooden_Toy_Sword_9900t.glb	Wooden Training Sword
+Weapons\Swords\23fadf23_3233t.glb	Rapier
+Weapons\Swords\Bandit_Sword_608t.glb
+Weapons\Swords\Blood_Sword_2607t.glb
+Weapons\Swords\Broad_Sword_3862t.glb
+Weapons\Swords\Carved_Wooden_Sword_2939t.glb	Golden Toy Sword
+Weapons\Swords\Cool_Sword_730t.glb	Frost Fang Sword
+Weapons\Swords\Cosmic_Sword_7150t.glb
+Weapons\Swords\Crimson_Doomblade_3119t.glb
+Weapons\Swords\Crimson_Edge_Katana_3823t.glb
+Weapons\Swords\Crimson_Emberblade_4821t.glb
+Weapons\Swords\Cyberpunk_Inspired_Katana_Glowing_Energy_9976t.glb	Neon Katana
+Weapons\Swords\Diamond_Sword_4141t.glb
+Weapons\Swords\Emberblade_9930t.glb

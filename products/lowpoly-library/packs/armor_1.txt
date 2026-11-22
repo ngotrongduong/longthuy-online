@@ -1,0 +1,24 @@
+Weapons\Armor_Helmets\Armor_Helmets_6e42ed_6050t.glb	Leather Arm Guard
+Weapons\Armor_Helmets\Armor_Helmets_ac397e_3020t.glb	Leather Vest
+Weapons\Armor_Helmets\Armadura_Pecho_Solamente_6474t.glb	Studded Leather Chestplate
+Weapons\Armor_Helmets\Armor_Helmets_e6d9a8_2076t.glb	Worn Leather Boot
+Weapons\Armor_Helmets\Medieval_Heavy_Plate_Chest_Armor_6000t.glb
+Weapons\Armor_Helmets\Armor_Helmets_f12d50_7992t.glb	Lion Plate Armor
+Weapons\Armor_Helmets\Armor_Vest_9996t.glb	Blue Armor Vest
+Weapons\Armor_Helmets\Armadura_Torso_Y_Pecho_6418t.glb	White Plate Cuirass
+Weapons\Armor_Helmets\Armor_Helmets_2e8fcd_1947t.glb	Steel Pauldrons
+Weapons\Armor_Helmets\Armor_Helmets_9d90e9_3911t.glb	Steel Thigh Guards
+Weapons\Armor_Helmets\Armor_Helmets_b56099_3616t.glb	Knee Guards
+Weapons\Armor_Helmets\Armor_Helmets_c2ba05_4879t.glb	Iron Boots
+Weapons\Armor_Helmets\Chatgpt_4135t.glb	Neon Tech Jacket
+Weapons\Armor_Helmets\Crimson_Warden_Plate_3723t.glb
+Weapons\Armor_Helmets\Demon_Bone_Armour_6311t.glb
+Weapons\Armor_Helmets\Gambes_3437t.glb	Gambeson
+Weapons\Armor_Helmets\Gauntlet_3695t.glb	Iron Gauntlets
+Weapons\Armor_Helmets\Gilded_Thornplate_7955t.glb
+Weapons\Armor_Helmets\Hand_Achiles_3446t.glb	Steel Greaves
+Weapons\Armor_Helmets\Loyalty_Belt_3748t.glb	Armored Belt
+Weapons\Armor_Helmets\Tenue_Cuire_Haut_4155t.glb	Leather Armor
+Weapons\Armor_Helmets\Twin_Blue_Armored_Gauntlets_4186t.glb
+Weapons\Armor_Helmets\Wolfguard_Battle_Belt_1410t.glb
+Weapons\Armor_Helmets\Yuzbasi_Armor_7676t.glb	Scale Armor

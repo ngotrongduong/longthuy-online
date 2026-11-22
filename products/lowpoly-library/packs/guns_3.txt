@@ -1,0 +1,20 @@
+Weapons\Guns\Three_Phase_Kinetic_Blaster_9998t.glb
+Weapons\Guns\Blaster_Prototype_6623t.glb
+Weapons\Guns\Cyberblaster_Fusion_10000t.glb
+Weapons\Guns\Electric_Staple_Blaster_10000t.glb
+Weapons\Guns\Futuristic_Blaster_10000t.glb
+Weapons\Guns\Futuristic_Energy_Pistol_8561t.glb
+Weapons\Guns\Galactic_Pulse_Blaster_5915t.glb
+Weapons\Guns\Guns_36280a_4537t.glb	Toxic Blaster
+Weapons\Guns\Guns_4ddd50_9999t.glb	Desert Pulse Rifle
+Weapons\Guns\Guns_63330e_9998t.glb	Striker Rifle
+Weapons\Guns\Guns_6dc888_10000t.glb	Shadow Rifle
+Weapons\Guns\Guns_70c2aa_9995t.glb	Sand Assault Rifle
+Weapons\Guns\Guns_f5b94d_10000t_2.glb	Heavy Plasma Revolver
+Weapons\Guns\Neon_Pulse_Blaster_5494t.glb
+Weapons\Guns\Plasma_Rifle_Bulky_Body_9998t.glb	Plasma Rifle
+Weapons\Guns\Sci_Fi_Machine_Gun_10000t.glb	Sci-Fi Machine Gun
+Weapons\Guns\Sci_Fi_Rifle_Shoots_Normal_19599t.glb	Sci-Fi Carbine
+Weapons\Guns\Sleek_10000t_2.glb	Sleek Laser Rifle
+Weapons\Guns\Sleek_9996t.glb	Sleek Blue Rifle
+Weapons\Guns\Steampunk_Shotgun_9986t.glb

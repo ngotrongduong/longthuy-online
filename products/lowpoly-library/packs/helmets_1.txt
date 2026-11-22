@@ -1,0 +1,20 @@
+Weapons\Armor_Helmets\Cracked_Helmet_3088t.glb
+Weapons\Armor_Helmets\Original_Full_Head_Royal_Helmet_9980t.glb	Royal Dark Helmet
+Weapons\Armor_Helmets\Armor_Helmets_ebb0f4_6034t.glb	Crimson Horned Helmet
+Weapons\Armor_Helmets\Watermelon_Helmet_4271t.glb
+Weapons\Armor_Helmets\Golden_Gladiator_Helmet_Red_Plume_8098t.glb	Gladiator Helmet
+Weapons\Armor_Helmets\Helmet_Lamp_6529t.glb	Miner's Helmet
+Weapons\Armor_Helmets\Iron_Warrior_Helmet_6900t.glb
+Weapons\Armor_Helmets\Knight_Helmet_6048t.glb
+Weapons\Armor_Helmets\Blue_Halo_Helmet_4125t.glb	Space Helmet
+Weapons\Armor_Helmets\Cyber_Sentinel_4299t.glb
+Weapons\Armor_Helmets\Helmet_2639t.glb	Plumed Knight Helmet
+Weapons\Armor_Helmets\Helmet_3062t.glb	Black Great Helm
+Weapons\Armor_Helmets\Helmet_3716t.glb	Blue Ranger Helmet
+Weapons\Armor_Helmets\Helmet_4157t.glb	Skull Helmet
+Weapons\Armor_Helmets\Horned_Sentinel_7714t.glb	Bull Mask
+Weapons\Armor_Helmets\Iron_Angry_Spikerock_10000t.glb	Spiked Crown
+Weapons\Armor_Helmets\Shadowsteel_Helm_4314t.glb
+Weapons\Armor_Helmets\Under_Helmet_1447t.glb	Padded Hood
+Weapons\Armor_Helmets\Underhelmet_1578t.glb	Chainmail Coif
+Weapons\Armor_Helmets\Wolf_Helmet_2110t.glb

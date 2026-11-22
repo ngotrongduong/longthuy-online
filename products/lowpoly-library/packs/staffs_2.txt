@@ -1,0 +1,30 @@
+Weapons\Staffs_Wands\Magnificent_Staff_3000t.glb	Golden Idol Staff
+Weapons\Staffs_Wands\Majestic_Mage_S_Staff_Made_6242t.glb	Sprout Staff
+Weapons\Staffs_Wands\Mystic_Shadow_Scepter_10000t.glb
+Weapons\Staffs_Wands\Quantum_Atom_Wand_9995t.glb
+Weapons\Staffs_Wands\Really_Cool_Magical_Staff_Made_10000t.glb	Treant Staff
+Weapons\Staffs_Wands\Refforge_Gjob_01m68h0szbqgn7dtz0qzh8e2cg_2025t.glb	Silver Orb Staff
+Weapons\Staffs_Wands\Refforge_Gjob_01m68h0szjh2nrpmkq9xy2mdpj_1616t.glb	Emerald Vine Staff
+Weapons\Staffs_Wands\Refforge_Gjob_01m68h0t01xxeys5tsz46en8w9_2091t.glb	Storm Cloud Staff
+Weapons\Staffs_Wands\Star_Wand_3113t.glb
+Weapons\Staffs_Wands\Tall_Ancient_Wizard_Staff_Inspired_9479t.glb	Raven Staff
+Weapons\Staffs_Wands\We_Re_Retconning_Wand_9799t.glb	Golden Plume Wand
+Weapons\Staffs_Wands\African_Royal_Staff_Color_Black_6198t.glb	Royal Gold Staff
+Weapons\Staffs_Wands\Amethyst_Enchantress_Staffseptre_9980t.glb	Crimson Needle Staff
+Weapons\Staffs_Wands\Arcane_Staff_9968t.glb
+Weapons\Staffs_Wands\Azure_Crystal_Staff_3142t.glb
+Weapons\Staffs_Wands\Barbed_Wire_Baton_3210t.glb	Barbed Baton
+Weapons\Staffs_Wands\Bastao_2302t.glb	Amethyst Rod
+Weapons\Staffs_Wands\Bir_Kalem_Fakat_Zamanda_Bu_10000t.glb	Ruby Scepter
+Weapons\Staffs_Wands\Cajado_Magico_E_Na_Cor_10000t_2.glb	Lotus Staff
+Weapons\Staffs_Wands\Crimson_Eclipse_Scepter_10000t.glb
+Weapons\Staffs_Wands\Elemental_Convergence_Staff_10000t_2.glb
+Weapons\Staffs_Wands\Enchanted_Staff_Moonlit_Forest_9991t.glb	Water Spirit Staff
+Weapons\Staffs_Wands\Enchanted_Void_Scepter_10000t.glb
+Weapons\Staffs_Wands\Enchanted_Wooden_Staff_9928t.glb
+Weapons\Staffs_Wands\Ethereal_Fox_Staff_9994t.glb
+Weapons\Staffs_Wands\Ethereal_Scepter_10000t_2.glb
+Weapons\Staffs_Wands\Legendary_Magic_Ring_Staff_9753t.glb
+Weapons\Staffs_Wands\Moon_Staff_3134t.glb
+Weapons\Staffs_Wands\Refforge_Gjob_01m68h0svq4vxx2k6q6gs6fgpb_1722t.glb	Frost Feather Staff
+Weapons\Staffs_Wands\Refforge_Gjob_01m68h0sxa9cf4rh5jqfqet1b5_2050t.glb	Silver Moon Staff

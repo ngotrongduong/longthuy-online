@@ -1,0 +1,30 @@
+Weapons\Guns\Urban_Sniper_Rifle_10000t_2.glb	Yellow Sniper Rifle
+Weapons\Guns\Walther_Pp_5734t.glb	Compact Pistol
+Weapons\Guns\Yellow_Camouflage_Light_Machine_Gun_9998t.glb	Yellow SMG
+Weapons\Guns\Ak_47_7043t.glb	AK-47 Rifle
+Weapons\Guns\Ak_74_Rifle_2996t.glb	AK-74 Rifle
+Weapons\Guns\Desert_Viper_Carbine_3851t.glb
+Weapons\Guns\Embercoil_Rifle_4678t.glb
+Weapons\Guns\Firearm_Close_Up_10000t_2.glb	Compact SMG
+Weapons\Guns\Gun_Collapsing_Possibilities_Reality_Fork_9799t.glb	Hunting Rifle
+Weapons\Guns\Guns_12efc1_6476t.glb	Grenade Pistol
+Weapons\Guns\Guns_1cc1ae_10000t.glb	Orange Assault Blaster
+Weapons\Guns\Guns_4c4ed2_4242t.glb	Teal Assault Rifle
+Weapons\Guns\Guns_c4738d_8860t.glb	Camo Revolver
+Weapons\Guns\Guns_cbf565_9518t.glb	Mounted Machine Gun
+Weapons\Guns\Guns_fe2b36_3008t_2.glb	Drum Cannon
+Weapons\Guns\Horht_600t.glb	Heavy Pistol
+Weapons\Guns\Imagine_Old_Ar_15_10000t_2.glb	Green Carbine
+Weapons\Guns\Impulse_Light_Machine_Gun_2992t.glb
+Weapons\Guns\Iron_Drum_Blaster_6271t.glb
+Weapons\Guns\Ironstorm_Reaver_5000t.glb
+Weapons\Guns\M4_Rifle_10000t_2.glb	Tactical Rifle
+Weapons\Guns\Midnight_Sentinel_Pistol_5016t.glb
+Weapons\Guns\Military_Sniper_Rifle_Gun_10000t.glb	Sniper Rifle
+Weapons\Guns\Obsidian_Vanguard_Revolver_2062t.glb
+Weapons\Guns\Orange_Camouflage_Light_Machine_Gun_10000t.glb	Orange SMG
+Weapons\Guns\Patchwork_Blaster_9416t.glb
+Weapons\Guns\Ray_Gun_Deluxe_6468t.glb
+Weapons\Guns\Realestic_Guns_9799t.glb	Black Carbine
+Weapons\Guns\Retro_Duke_Nukem_Gun_9997t.glb	Chrome Pistol
+Weapons\Guns\Revolver_6623t.glb

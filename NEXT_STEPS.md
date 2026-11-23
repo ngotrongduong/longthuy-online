@@ -220,8 +220,9 @@ Done 2026-10-26 (now in the KPI row): this folder is the clone, and Fiverr G1 an
    on 11-23; on 11-30 compare its sales with the Tycoon Kit (9.99) and Creature Pets (14.99).
    Same day ("Làm luôn đi"): 8 more packs on sale at USD 2.99, 43 low-poly packs in all: Helmets & Masks, Armor
    Pieces, Guns 2, Sci-Fi Blasters, Swords 2, Axes 2, Magic Staffs 2, Bows & Crossbows 2 (ids in
-   `products/lowpoly-library/STORE.md`). On 11-30 see whether the new weapon packs sell. Still open: a Mega Weapons
-   Bundle (~9.99), weapon Tools with scripts (4.99-6.99), the Forest Animals pack (one Studio check, 9.99).
+   `products/lowpoly-library/STORE.md`). On 11-30 see whether the new weapon packs sell. Also 11-23: the Mega Weapons
+   & Armor Bundle (all 19 weapon/armor packs, 524 models) on sale at USD 9.99, id 111394333186061. Still open:
+   weapon Tools with scripts (4.99-6.99), the Forest Animals pack (one Studio check, 9.99).
 4. **Signed out on 11-16: Fiverr too.** Owner: sign in to Fiverr in the app's built-in browser (and pass the bot
    check on the G1 edit page). Then the G1 title change (item 2) and the week's numbers.
 5. **Creator Store, 11-16**: Tycoon Kit, Creature Pets and FX Kit purchasable (the FX Kit is back on sale, no

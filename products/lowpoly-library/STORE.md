@@ -77,6 +77,7 @@ USD 2.99 a pack, the lowest price the Creator Store takes for a Model. Paid weap
 | axes_2 | Low Poly Axes Pack 2 (30) | 30 | 11.9 MB | 132381486712038 | 2026-11-23 |
 | staffs_2 | Low Poly Magic Staffs Pack 2 (30) | 30 | 12.7 MB | 89578196353230 | 2026-11-23 |
 | bows_2 | Low Poly Bows & Crossbows Pack 2 (30) | 30 | 10.9 MB | 106579832933709 | 2026-11-23 |
+| mega_weapons_1 | Low Poly Mega Weapons & Armor Bundle (524), USD 9.99 | 524 | | 111394333186061 | 2026-11-23 |
 
 All 35 checked purchasable at USD 2.99 with the toolbox API on 2026-11-19. Eggs, tech, dragons, animals, vehicles,
 slimes and characters were first sent as rbxm through the Assets API (they became Packages: 113921748476880,
@@ -89,6 +90,14 @@ Wave 2 (2026-11-23, after the first sales were weapons): 8 packs, 214 models, th
 lorica (armor_1), two masks like known characters (helmets_1). Studio lesson: another session's Studio window can
 jump in front at any time; before every Save to Roblox check the title bar says your place, and the context menu
 of a Model differs between windows (Save / Export at y 367 or 385), so look before the click.
+
+Mega bundle (2026-11-23, USD 9.99, purchasable the same minute): the 19 weapon and armor packs in one Model, one
+sub-Model per pack (named "Swords", "Swords 2", ... each with its own Credits). Built in Studio from the sold Model
+ids with `game:GetObjects`, laid out in shelf rows 20 studs apart; the Cannons & Tanks pack was re-laid in an
+8-column grid because its big models overlapped. Saved to Roblox from Studio as usual; no "Open Use" box this time.
+Cover: `tools/bundle_cover.py` (a grid of the pack covers with a title band). Description lists the 19 packs with
+their counts, then the weapons "Not included" line. A new weapon pack later can be added to it the same way
+(Overwrite an existing asset in the Save to Roblox box, then the title count).
 
 ## Description (same for each pack; the owner's order 2026-11-19)
 

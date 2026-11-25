@@ -69,6 +69,30 @@ except `pick_pack.py` (plain `python -I`):
 - `tools/render_pack.py -- <pack id>`: the 1:1 cover from the real files; it prints which model sits in which cell.
   Look at it: a few files hold another model than their Meshy cover (8 of 340 picked weapons on 2026-11-18).
 
+## Polyfork models (`polyfork/`, git-ignored)
+
+Added 2026-11-25 on the owner's order: every free model of polyfork.dev (3,587 on that day: props, buildings,
+vehicles, characters, animals, terrain...), with their motion. Low-poly, flat vertex colours, no textures, real size
+in metres (Y up), pivot on the ground.
+
+- **Licence, our rule:** use them in our own games and in client work under the Polyfork licence (commercial use,
+  no credit, may modify). **Never sell them or re-upload them as a pack** (Creator Store, Fab, itch...): the
+  Polyfork licence forbids it, and repackaging someone's free models is not a product. They are not CC0 like the
+  Meshy files above, so they never go into a pack. If a shipped game shows the mesh files under CC BY 4.0
+  instead, the credit line is in `catalog.csv` (`credit_cc_by`). The `.mjs` sources are Polyfork licence only.
+- **Download:** `python -I tools/polyfork_download.py products/lowpoly-library/polyfork` (public API, no key,
+  4 at a time). Run it again to fetch only what failed (`errors.txt`) or what is new.
+- **Layout:** `models/<class>/<id>/` holds `<id>.glb`, `<id>.fbx`, `<id>.mjs`, `<id>-params.json`,
+  `<id>-colliders.json`, `info.json` (the full record) and `hero.png`. `catalog.csv` has one row per model,
+  with its kit, size, rigged parts and clips.
+- **Motion:** (1) a model's own clips (a carousel turning, doors, wheels) are inside its GLB and FBX, listed under
+  `clips` in `info.json`; its moving parts are named groups with the pivot at the hinge (`rigged_parts`).
+  (2) Characters carry Idle, Walk and Run. Every Polyfork humanoid shares one Mixamo-named skeleton, so the
+  85-clip humanoid library (CC0, Quaternius; walk, run, sword combos, spells, pistol, zombie, dance, death...) is
+  kept once in `animations/`: `clips/*.json` (raw), and `rig/<clip>.glb|.fbx` (the Traveller character carrying
+  that one clip; the clip fits every Polyfork character). `animations/modules/` has Polyfork's three.js helpers.
+- **Roblox:** sizes are metres; 1 m = 1 / 0.35 stud ≈ 2.86 studs (a 1.75 m person = 5 studs). Scale on import.
+
 ## How it runs
 
 1. `tools/harvest.js` runs inside a www.meshy.ai tab in the owner's Edge (signed in as the owner, automatic

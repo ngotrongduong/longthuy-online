@@ -75,10 +75,10 @@ Added 2026-11-25 on the owner's order: every free model of polyfork.dev (3,587 o
 vehicles, characters, animals, terrain...), with their motion. Low-poly, flat vertex colours, no textures, real size
 in metres (Y up), pivot on the ground.
 
-- **Licence, our rule:** use them in our own games and in client work under the Polyfork licence (commercial use,
-  no credit, may modify). **Never sell them or re-upload them as a pack** (Creator Store, Fab, itch...): the
-  Polyfork licence forbids it, and repackaging someone's free models is not a product. They are not CC0 like the
-  Meshy files above, so they never go into a pack. If a shipped game shows the mesh files under CC BY 4.0
+- **Licence, our rule (the owner, 2026-11-25):** only for our own games, under the Polyfork licence (commercial
+  use, no credit, may modify). **Never sold or re-uploaded as a pack** (Creator Store, Fab, itch...): the owner
+  does not resell them, and the Polyfork licence forbids it. They are not CC0 like the Meshy files above, so they
+  never go into a pack. If a shipped game shows the mesh files under CC BY 4.0
   instead, the credit line is in `catalog.csv` (`credit_cc_by`). The `.mjs` sources are Polyfork licence only.
 - **Download:** `python -I tools/polyfork_download.py products/lowpoly-library/polyfork` (public API, no key,
   4 at a time). Run it again to fetch only what failed (`errors.txt`) or what is new.

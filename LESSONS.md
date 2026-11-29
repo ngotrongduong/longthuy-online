@@ -3,6 +3,23 @@
 Each Monday: the numbers, profit against spending, what worked, what did not and why, the lessons, and what changes
 next week. Keep each week short. Lessons that still hold go in "Standing lessons" at the bottom.
 
+## Review of 2026-11-30 (week Nov 23 – Nov 29)
+
+- **Numbers**: none readable. Fiverr, Upwork and Roblox are all signed out in the built-in browser, and the
+  unattended run may not use Chrome. Gmail: no Fiverr order or message, no Upwork client message or offer, only job
+  alerts. 0 Upwork proposals (signed out). New this week: 8 packs + the Mega Bundle (11-23); sales not read.
+- **Profit against spending**: Upwork Plus renewed on 11-25 for USD 21.99 (19.99 + 2.00 fee). November spending:
+  9.99 + 21.99 = 31.98; known income 5.40 net (in escrow). About -26.58 on own spending, -326.58 with the tools.
+- **What worked**: nothing new measured. The products stay on sale without anyone signed in.
+- **What did not**: the Plus cancel waited two weeks on a sign-in and cost 21.99. The FX Kit price test cannot be
+  read, so a week of it taught nothing.
+- **Why**: every number and every button sits behind a sign-in that expires in the built-in browser, and the
+  weekly run has no other way in.
+- **Lessons**: a cancel with a deadline must go to the owner as a plain "do it yourself by <date>" the day it is
+  decided, not wait for a sign-in. A test is only worth starting if its result can be read.
+- **Next week**: owner cancels Plus himself before 12-24 (or signs in); FX Kit test runs one more week; Talent Hub
+  closes 12-6, so the S5 round moves to DevForum.
+
 ## Review of 2026-11-23 (week Nov 16 – Nov 22)
 
 - **Numbers**: first money. Creator Store: 2 sales, Low Poly Bows & Crossbows (11-19) and Bombs & Grenades (11-22),
@@ -115,3 +132,5 @@ next week. Keep each week short. Lessons that still hold go in "Standing lessons
   Creator Store sales are readable in Chrome (Mue_you): create.roblox.com/dashboard/transactions, Creator Store tab,
   Incoming Payments.
 - A "Misusing Roblox Systems" flag on a clean pack is lifted by an appeal within about 3 days.
+- A money deadline (a renewal to cancel) goes to the owner as "do it yourself by <date>" the day it is decided;
+  waiting for a sign-in cost USD 21.99 on 2026-11-25.

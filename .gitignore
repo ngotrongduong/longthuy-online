@@ -36,6 +36,9 @@ products/lowpoly-library/_ready/
 products/lowpoly-library/polyfork/
 __pycache__/
 
+# SEO sites: each is its own git repo (published with GitHub Pages)
+sites/
+
 # Agent skills: the paid skill files and build scripts stay off the public repo
 products/agent-skills/dist/
 products/agent-skills/work/

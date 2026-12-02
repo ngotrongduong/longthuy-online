@@ -57,6 +57,7 @@ start in the low middle (45 / 120 / 280) to win the first reviews; prices go up 
 | S4 | Optional: websites with a monthly care plan for small businesses near Geelong, AUD 49–99 a month each | the company | none | when the owner wants to sell locally |
 | S5 | Roblox Talent Hub, DevForum hiring posts and hiring Discords: commissions and part-time scripter roles | the owner's Roblox account | none (payment off-platform: milestones up front) | week 2 |
 | S6 | Contra (0 % commission) and paid open-source bounties (Algora) | the owner | 0 % / ~10 % | when idle |
+| S7 | SEO site "Mesh to Game" (the owner's order 2026-12-02, after a reel on an indie app that earns from Google): guides that answer questions asked again and again on Reddit about getting 3D models into Roblox, Godot and Unity, with a free in-browser checker in every guide; later a free account to save reports and a paid "Asset Doctor" plan, plus Meshy/Tripo affiliate links and our packs. Not the rejected "AI content farm": one niche we work in daily, few pages, every fact checked against the engines' docs and sourced. Expect 6-7 months before money. `research/2026-12-02-seo-site.md` | the owner's GitHub (Pages, free); own domain later (owner's money) | none | live 2026-12-02 |
 
 Research behind S3–S6, with sources: `research/2026-10-27-income-options.md`.
 

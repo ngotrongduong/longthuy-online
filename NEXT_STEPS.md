@@ -242,7 +242,7 @@ Done 2026-10-26 (now in the KPI row): this folder is the clone, and Fiverr G1 an
    hasScripts=false, day 3). The wait is over: a live session opens one pack in Studio, finds what moderation
    took out, fixes it or appeals. Upwork still signed out in the app's built-in browser.
 
-7. **S7, SEO site "Mesh to Game" (live 2026-12-02, `research/2026-12-02-seo-site.md`).** Each week 2-3 new
+7. **S7, SEO site "Mesh to Game" (live 2026-12-02 at meshtogame.pages.dev, `research/2026-12-02-seo-site.md`).** Each week 2-3 new
    guides from the Reddit question list, each sent to IndexNow. Owner, once: sign in to Google Search Console and
    Bing Webmaster Tools; then a session verifies the site and submits the sitemap. Owner's money call: a domain.
 

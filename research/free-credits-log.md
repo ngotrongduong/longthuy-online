@@ -30,6 +30,9 @@ Tripo (studio.tripo3d.ai/creator-growth#rewards):
   that user pays within 30 days. Cap 6,500 credits and USD 120 a year. Share button "Twitter" opens an X post
   prefilled by Tripo. Posting on X from the owner's account: Claude's tools refuse to press Post by themselves
   (2026-11-15), so the post is left open and the owner presses Post, unless he gives a standing yes that the tool accepts.
+  Checked 2026-12-02: the 30 credits land the moment the "Twitter" button is pressed, even when X never opens the
+  compose box (Cloudflare check) and nothing is posted (balance 3,675 -> 3,705). So press that button every day
+  whatever X does.
 
 Checked 2026-11-16 (Discord itself is signed out in Chrome, and the Discord desktop app is hidden from Claude's
 screen tools, so the check used the platforms' pages and the web):
@@ -61,6 +64,17 @@ Found 2026-11-19 (Meshy email of 11-17): Z-Axis Awards (meshy.ai/z-axis-awards),
 (Gaming = playable games, demos, mods), closes 2027-01-24 UTC, winners 2027-02-17. Needs a complete finished work
 (e.g. a playable Roblox demo), so it is a separate piece of work, not a daily entry. Its "Creator Perks": the Meshy
 1,000 credits are "All claimed"; the rest are other companies' coupons and credits (not Meshy/Tripo).
+
+Found 2026-12-02:
+- Tripo mail of 12-01 "Your invitation to try the new Tripo 3D Workspace": a Tally survey (tally.so/r/xVaXoo) pays
+  400 Tripo credits, plus 100 more for a screen recording. It is ALL about a demo site
+  (hechen-demo-studio.pages.dev) that needs a sign-in with test credentials printed in the survey itself, and Claude
+  may not type passwords, so the whole survey is the owner's: sign in to the demo, try it, answer, Submit. The same
+  mail also offers a 30-minute interview for USD 15 (a call, owner only).
+- Tripothon S1.5 Game Jam: Chapter Zero (studio.tripo3d.ai/event/gamejam-2027): submissions OPEN in ~30 days
+  (about 2027-01-01) and the event ends 2027-01-31. Four game genres, playtesting, judging, publisher contacts.
+  Registration ("Register as a Creator") is already open. A whole playable game = a separate piece of work, like the
+  Meshy Z-Axis Awards; nothing to do on a daily run.
 
 ## Contests entered
 
@@ -104,3 +118,4 @@ Discord is signed out in Chrome, so it is skipped. Meshy had no open contest on 
 | 2026-11-28 | - | 4,355 -> 4,330 | Mystery Box: 6 tasks, 7 draws: 2 Black Friday avatar frames, 5 70% upgrade coupons (unused) | Tasks: copy event link (free), preset "angry_02" on the rigged golem (free), Smart UV Unwrap on Bristlegoop (20) + Save, Recraft of a community "santa claus" (5), new empty Agentic Canvas (free), Creator Hub publish (free, +2 draws) of today's "water well" prop (title "Stylized Stone Water Well"; Media = research/reference-images/2026-11-28-stone-well.jpg; pending review). Spent 25, won 0 credits. No box click needed today: the prize popup came by itself ~30 s after Draw x1; Draw Records shows all 7 |
 | 2026-11-30 | - | 4,005 -> 4,010 | Mystery Box: 6 tasks, 8 draws: 3x 10 Tripo credits, 4 Black Friday avatar frames, 1 70% upgrade coupon (unused) | Tasks: copy event link (free; the JS click left it "Loading", a real click delivered it), preset "basketball_shot" on the rigged golem (free), Smart UV Unwrap on Bristlegoop (20) + Save, Recraft of a community "gnome character" (5), new empty Agentic Canvas (free), Creator Hub publish (free, +2 draws) of today's "royal crown" prop (title "Stylized Royal Crown"; Media = a crop of the submit preview). Spent 25, won 30. No 11-29 run. Prize popup comes by itself ~38 s after Draw x1; "Back to Event" needs a real click; Draw Records shows all 8 |
 | 2026-12-01 | - | 3,700 -> 3,675 | Mystery Box: 6 tasks, 7 draws: 4 Black Friday avatar frames, 3 70% upgrade coupons (unused) | Tasks: copy event link (real click, free), preset "press-up" on the rigged golem (free), Smart UV Unwrap on Bristlegoop (20) + Save, Recraft of a community "fantasy deer" (5), new empty Agentic Canvas (free), Creator Hub publish (free, +2 draws) of today's "toy train" prop (title "Stylized Toy Train"; Media = research/reference-images/2026-12-01-toy-train.jpg). Spent 25, won 0 credits. Balance was already 3,700 at start (down from 4,010 on 11-30: spent elsewhere, not by this task). A Draw x1 clicked 2 s after "Back to Event" did nothing; 5 s works |
+| 2026-12-02 | 13 | 3,675 -> 3,705 -> 3,675, EXP 728 -> 738/2,000 (Lv2) | Tripo referral share button pressed: +30 credits (paid even though X never opened); Tripo daily generation (30 credits, +10 EXP ticked at once, prop: wooden handcart with two spoked wheels and open side rails, 17,866 faces) | Prop from a ChatGPT reference picture through Image to 3D (H3.1, picked by hand: the menu still defaults to H3.5 Preview, 35 credits); picture saved at research/reference-images/2026-12-02-wooden-cart.png. The picture took ~8 minutes (GPT-6.2 Astra Max "thinking"), so give it time before retrying. The one-off receiver script is now kept at tools/picture_receiver.py (run: python tools/picture_receiver.py <out_path> 18957, then paste with ctrl+v on 127.0.0.1:18957). X showed the Cloudflare check again (tab "Just a moment..." x.com/account/access left open for the owner), so no X post and no Meshy X share (Meshy 0/40). Weekly Tripo tasks still Obtained. Gmail: the Tripo Workspace demo survey (400 + 100 credits) — demo needs a password, so the tab "Tripo 3D Workspace Demo Feedback" is left open for the owner; Spam empty. Contests: nothing new to enter (Mystery Box, Sea of Generation and Nostalgic Christmas already entered; Tripothon game jam opens Jan 2027; no new Meshy contest, web search). Agentic Canvas results were due today but the event page still shows no winners and no mail came: check again tomorrow (qualifying workflows get 500 credits). Meshy: no new card, G2 still 0/500 |

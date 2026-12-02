@@ -243,8 +243,9 @@ Done 2026-10-26 (now in the KPI row): this folder is the clone, and Fiverr G1 an
    took out, fixes it or appeals. Upwork still signed out in the app's built-in browser.
 
 7. **S7, SEO site "Mesh to Game" (live 2026-12-02 at meshtogame.pages.dev, `research/2026-12-02-seo-site.md`).** Each week 2-3 new
-   guides from the Reddit question list, each sent to IndexNow. Owner, once: sign in to Google Search Console and
-   Bing Webmaster Tools; then a session verifies the site and submits the sitemap. Owner's money call: a domain.
+   guides from the Reddit question list, each sent to IndexNow. Search Console and Bing Webmaster verified and
+   sitemaps submitted 2026-12-02 (Chrome); each Monday read impressions and clicks into the KPI row. Owner's
+   money call: a domain.
 
 ## The owner, once
 

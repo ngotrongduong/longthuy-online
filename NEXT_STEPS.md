@@ -171,6 +171,8 @@ Done 2026-10-26 (now in the KPI row): this folder is the clone, and Fiverr G1 an
      DevForum's Collaboration category. Before 12/6: move the S5 round to DevForum hiring posts (the daily task's
      step B.1 too), and ask the two open clients to continue in DevForum messages if they reply.
      2026-11-30: not done yet; 6 days left. Do it in the next live session.
+     2026-12-07: Talent Hub is closed. Next live session: move the S5 round (and the daily task's step B.1) to
+     DevForum's Collaboration hiring posts.
 1. **Better covers (optional; the ones in place are good enough to publish).**
    - Send the two prompts of `listings/fiverr.md` to ChatGPT in the browser, on its highest reasoning setting.
    - Keep whichever cover reads better at thumbnail size, and note it in the KPI row: a cover change is the week's
@@ -223,6 +225,8 @@ Done 2026-10-26 (now in the KPI row): this folder is the clone, and Fiverr G1 an
    on 11-23; on 11-30 compare its sales with the Tycoon Kit (9.99) and Creature Pets (14.99).
    11-30: not read (Roblox signed out in the built-in browser, Chrome not allowed unattended). Test runs to 12-07;
    a live session reads the Incoming Payments list (11-23 to now) and judges it.
+   12-07: still not read (signed out, third week). The test is closed unread; the FX Kit stays at 2.99. No new
+   price test until a live session can read sales.
    Same day ("Làm luôn đi"): 8 more packs on sale at USD 2.99, 43 low-poly packs in all: Helmets & Masks, Armor
    Pieces, Guns 2, Sci-Fi Blasters, Swords 2, Axes 2, Magic Staffs 2, Bows & Crossbows 2 (ids in
    `products/lowpoly-library/STORE.md`). On 11-30 see whether the new weapon packs sell. Also 11-23: the Mega Weapons

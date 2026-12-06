@@ -3,6 +3,22 @@
 Each Monday: the numbers, profit against spending, what worked, what did not and why, the lessons, and what changes
 next week. Keep each week short. Lessons that still hold go in "Standing lessons" at the bottom.
 
+## Review of 2026-12-07 (week Nov 30 – Dec 6)
+
+- **Numbers**: none readable, third week running: Fiverr, Upwork and Roblox signed out in the built-in browser.
+  Gmail: no Fiverr or Upwork client mail, no offer. 0 Upwork proposals. One Roblox Ads receipt (USD 6.76, 12-02,
+  Mue_you) that this business did not start: kept out of the ledger.
+- **Profit against spending**: November closed at net 5.40 known (escrow) against 21.99 Plus = -16.59 on own
+  spending, -316.59 with the tools. (Last week's "9.99 + 21.99" counted October's 9.99 twice.)
+- **What worked**: the products stay on sale with nobody signed in; the SEO site went live 12-02.
+- **What did not**: the FX Kit price test ran 2 weeks and taught nothing. No listing change was possible for the
+  third week. Talent Hub closed 12-06 before the S5 round moved to DevForum.
+- **Why**: every number and edit sits behind sign-ins that the unattended run cannot renew.
+- **Lessons**: three weeks blind means the weekly round needs one sign-in that lasts. Until a source can be read,
+  start no test on it.
+- **Next week**: owner cancels Plus before 12-24; owner signs in to Fiverr, Upwork and Roblox in the built-in
+  browser once; a live session reads Creator Store sales 11-23 to now and judges the FX Kit price.
+
 ## Review of 2026-11-30 (week Nov 23 – Nov 29)
 
 - **Numbers**: none readable. Fiverr, Upwork and Roblox are all signed out in the built-in browser, and the
@@ -134,3 +150,4 @@ next week. Keep each week short. Lessons that still hold go in "Standing lessons
 - A "Misusing Roblox Systems" flag on a clean pack is lifted by an appeal within about 3 days.
 - A money deadline (a renewal to cancel) goes to the owner as "do it yourself by <date>" the day it is decided;
   waiting for a sign-in cost USD 21.99 on 2026-11-25.
+- Start a test only when its result can be read (FX Kit price test, 11-23 to 12-07: two weeks, nothing learnt).

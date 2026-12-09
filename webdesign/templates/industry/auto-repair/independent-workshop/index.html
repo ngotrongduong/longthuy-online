@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>{{META_TITLE}} | Website preview</title>
+<meta name="description" content="{{META_DESC}}">
+<meta property="og:title" content="{{META_TITLE}}">
+<meta property="og:description" content="{{OG_DESC}}">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_AU">
+<meta property="og:image" content="{{IMG_HERO}}">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%231F5C3D' d='M22.7 19l-9.1-9.1c.9-2.3.4-5-1.5-6.9-2-2-5-2.4-7.4-1.3L9 6 6 9 1.6 4.7C.4 7.1.9 10.1 2.9 12.1c1.9 1.9 4.6 2.4 6.9 1.5l9.1 9.1c.4.4 1 .4 1.4 0l2.3-2.3c.5-.4.5-1.1.1-1.4z'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ground:#F5F4F0;
+  --ink:#1E211F;
+  --green:#1F5C3D;
+  --green-deep:#143D28;
+  --green-pale:#8FCDAB;
+  --line:#D8D6CE;
+  --white:#FFFFFF;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{transition:none!important;animation:none!important}
+}
+body{
+  font-family:'Inter',system-ui,sans-serif;
+  background:var(--ground);
+  color:var(--ink);
+  line-height:1.6;
+  font-size:1rem;
+  padding-bottom:62px;
+}
+a:focus-visible{outline:3px solid var(--green);outline-offset:3px}
+footer a:focus-visible{outline-color:var(--green-pale)}
+.banner{
+  position:sticky;
+  top:0;
+  z-index:100;
+  background:var(--ink);
+  color:var(--ground);
+  font-size:.78rem;
+  line-height:1.4;
+  text-align:center;
+  padding:.45rem .9rem;
+}
+.wrap{max-width:62rem;margin:0 auto;padding:0 1.25rem}
+.hero{padding:3rem 0 3.5rem}
+.hero .kicker{
+  font-weight:600;
+  color:var(--green);
+  border-left:4px solid var(--green);
+  padding-left:.7rem;
+  font-size:.95rem;
+  margin-bottom:1.4rem;
+}
+h1{
+  font-family:'Barlow Condensed',sans-serif;
+  font-weight:700;
+  font-size:clamp(2.9rem,9vw,5.2rem);
+  line-height:.98;
+  letter-spacing:-.01em;
+  max-width:14ch;
+}
+.hero .sub{
+  margin-top:1.2rem;
+  max-width:36rem;
+  font-size:1.05rem;
+}
+.plate{
+  display:block;
+  position:relative;
+  max-width:34rem;
+  margin:2.2rem 0 1rem;
+  background:var(--green);
+  color:var(--ground);
+  text-decoration:none;
+  text-align:center;
+  border:3px solid var(--green-deep);
+  border-radius:14px;
+  padding:1.1rem 3.2rem 1.25rem;
+  box-shadow:
+    inset 0 0 0 3px var(--green),
+    inset 0 0 0 5px rgba(245,244,240,.85),
+    0 6px 0 var(--green-deep),
+    0 12px 22px rgba(30,33,31,.25);
+  transition:transform .08s ease,box-shadow .08s ease;
+}
+.plate:hover{filter:brightness(1.05)}
+.plate:active{
+  transform:translateY(5px);
+  box-shadow:
+    inset 0 0 0 3px var(--green),
+    inset 0 0 0 5px rgba(245,244,240,.85),
+    0 1px 0 var(--green-deep),
+    0 4px 10px rgba(30,33,31,.25);
+}
+.plate::before,.plate::after{
+  content:"";
+  position:absolute;
+  top:50%;
+  width:13px;
+  height:13px;
+  margin-top:-7px;
+  border-radius:50%;
+  background:radial-gradient(circle at 35% 35%,#E8E6DF,#9A988F 70%,#6E6C64);
+  box-shadow:inset 0 1px 2px rgba(30,33,31,.5);
+}
+.plate::before{left:16px}
+.plate::after{right:16px}
+.plate .plate-top{
+  display:block;
+  font-family:'Barlow Condensed',sans-serif;
+  font-weight:600;
+  font-size:1.15rem;
+  letter-spacing:.22em;
+  text-transform:uppercase;
+  opacity:.92;
+}
+.plate .plate-num{
+  display:block;
+  font-family:'Barlow Condensed',sans-serif;
+  font-weight:700;
+  font-size:clamp(2.3rem,9vw,4.3rem);
+  line-height:1.05;
+  letter-spacing:.05em;
+  white-space:nowrap;
+  text-shadow:0 2px 0 rgba(20,61,40,.6);
+}
+.hero .under{font-size:.92rem;color:#4A4E4B}
+.strip{background:var(--ink);color:var(--ground);padding:1.8rem 0}
+.strip ul{
+  list-style:none;
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:1.2rem;
+}
+.strip .num{
+  display:block;
+  font-family:'Barlow Condensed',sans-serif;
+  font-weight:700;
+  font-size:2.2rem;
+  line-height:1.1;
+  color:var(--green-pale);
+}
+.strip .lbl{font-size:.85rem;opacity:.9}
+section{padding:3.2rem 0}
+h2{
+  font-family:'Barlow Condensed',sans-serif;
+  font-weight:700;
+  font-size:clamp(2rem,5vw,2.8rem);
+  line-height:1.05;
+  margin-bottom:.6rem;
+}
+.lede{max-width:34rem;margin-bottom:1.8rem}
+.cards{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:1rem;
+}
+.card{
+  background:var(--white);
+  border:1px solid var(--line);
+  border-top:5px solid var(--green);
+  padding:1.2rem 1.1rem 1.3rem;
+  transition:transform .25s ease,box-shadow .25s ease;
+}
+.card:hover{transform:translateY(-3px);box-shadow:0 8px 20px rgba(30,33,31,.1)}
+.card-accent{background:var(--green);border-color:var(--green)}
+.card h3{
+  font-family:'Barlow Condensed',sans-serif;
+  font-weight:700;
+  font-size:1.45rem;
+  line-height:1.1;
+  margin-bottom:.4rem;
+}
+.card p{font-size:.92rem;color:#4A4E4B}
+.card-accent h3,.card-accent p{color:#F3F1EC}
+.quotes{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.quotes blockquote{
+  border-left:5px solid var(--green);
+  padding:.2rem 0 .2rem 1.3rem;
+  margin:2rem 0;
+  max-width:42rem;
+}
+.quotes blockquote p{
+  font-family:'Barlow Condensed',sans-serif;
+  font-weight:600;
+  font-size:clamp(1.5rem,4vw,2.1rem);
+  line-height:1.2;
+}
+.quotes cite{
+  display:block;
+  margin-top:.5rem;
+  font-style:normal;
+  font-size:.9rem;
+  color:#4A4E4B;
+}
+.visit .cols{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:2.4rem;
+  align-items:start;
+}
+.visit .about{margin-bottom:1.6rem;max-width:34rem}
+.contact{list-style:none}
+.contact li{border-top:1px solid var(--line)}
+.contact li:last-child{border-bottom:1px solid var(--line)}
+.contact .row{
+  display:block;
+  padding:.95rem .2rem;
+  min-height:44px;
+}
+.contact a.row{
+  color:var(--green);
+  font-weight:600;
+  text-decoration:none;
+}
+.contact a.row:hover{text-decoration:underline}
+.contact .k{
+  display:block;
+  font-size:.8rem;
+  font-weight:400;
+  color:#4A4E4B;
+  margin-bottom:.1rem;
+}
+.photo{position:relative;overflow:hidden}
+.photo img{
+  display:block;
+  width:100%;
+  height:auto;
+  aspect-ratio:3/2;
+  object-fit:cover;
+  filter:grayscale(.45) contrast(1.04);
+}
+.photo::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:rgba(31,92,61,.16);
+  pointer-events:none;
+}
+.photo figcaption{font-size:.78rem;color:#4A4E4B;margin-top:.45rem}
+footer{background:var(--ink);color:var(--ground);padding:2.2rem 0 2.6rem;font-size:.85rem}
+footer p{max-width:44rem}
+footer .fine{opacity:.75;margin-top:.5rem}
+.callbar{
+  position:fixed;
+  left:0;right:0;bottom:0;
+  z-index:100;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  min-height:60px;
+  background:var(--green);
+  color:var(--ground);
+  text-decoration:none;
+  font-family:'Barlow Condensed',sans-serif;
+  font-weight:700;
+  font-size:1.5rem;
+  letter-spacing:.04em;
+  border-top:3px solid var(--green-deep);
+}
+.callbar:active{filter:brightness(.95)}
+@media (max-width:900px){
+  .cards{grid-template-columns:repeat(2,1fr)}
+  .visit .cols{grid-template-columns:1fr}
+}
+@media (max-width:540px){
+  .hero{padding:2.2rem 0 2.6rem}
+  .plate{max-width:none;padding:1rem 2.6rem 1.15rem}
+  .strip ul{grid-template-columns:repeat(2,1fr)}
+  .cards{grid-template-columns:1fr}
+}
+@media (min-width:720px){
+  .callbar{display:none}
+  body{padding-bottom:0}
+}
+.map-card{margin-top:2.2rem;border:1px solid var(--line);border-top:5px solid var(--green);overflow:hidden}
+.map-card iframe{display:block;width:100%;height:280px;border:0}
+.js .reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}
+.js .reveal.in{opacity:1;transform:none;transition:transform .25s ease,box-shadow .25s ease;transition-delay:0s}
+@media (prefers-reduced-motion:reduce){.js .reveal{opacity:1;transform:none;transition:none}}
+</style>
+</head>
+<body>
+<div class="banner">Preview — prepared for {{BUSINESS_NAME}} by Long Thuy Web. Not the official website.</div>
+
+<main>
+  <header class="hero">
+    <div class="wrap">
+      <p class="kicker">{{KICKER}}</p>
+      <h1>{{HEADLINE}}</h1>
+      <p class="sub">{{SUBHEAD}}</p>
+      <a class="plate" href="tel:{{PHONE_TEL}}">
+        <span class="plate-top">{{CALL_LABEL}}</span>
+        <span class="plate-num">{{PHONE}}</span>
+      </a>
+      <p class="under">{{HOURS_SHORT}}. {{ADDRESS}}.</p>
+    </div>
+  </header>
+
+  <div class="strip">
+    <div class="wrap">
+      <ul>
+        <li><span class="num">{{RATING}}★</span><span class="lbl">Google rating</span></li>
+        <li><span class="num">{{REVIEW_COUNT}}</span><span class="lbl">Google reviews</span></li>
+        <li><span class="num">{{STAT_3_NUM}}</span><span class="lbl">{{STAT_3_LABEL}}</span></li>
+        <li><span class="num">{{STAT_4_NUM}}</span><span class="lbl">{{STAT_4_LABEL}}</span></li>
+      </ul>
+    </div>
+  </div>
+
+  <section>
+    <div class="wrap">
+      <h2>{{OFFERS_HEADING}}</h2>
+      <p class="lede">{{OFFERS_LEDE}}</p>
+      <div class="cards">
+        <div class="card reveal">
+          <h3>{{OFFER_1_NAME}}</h3>
+          <p>{{OFFER_1_BLURB}}</p>
+        </div>
+        <div class="card reveal" style="--d:.08s">
+          <h3>{{OFFER_2_NAME}}</h3>
+          <p>{{OFFER_2_BLURB}}</p>
+        </div>
+        <div class="card reveal" style="--d:.16s">
+          <h3>{{OFFER_3_NAME}}</h3>
+          <p>{{OFFER_3_BLURB}}</p>
+        </div>
+        <div class="card card-accent reveal" style="--d:.24s">
+          <h3>{{OFFER_4_NAME}}</h3>
+          <p>{{OFFER_4_BLURB}}</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="quotes">
+    <div class="wrap">
+      <h2>{{REVIEWS_HEADING}}</h2>
+      <p class="lede">{{REVIEWS_LEDE}}</p>
+      <blockquote class="reveal">
+        <p>“{{QUOTE_1}}”</p>
+        <cite>— Google review</cite>
+      </blockquote>
+      <blockquote class="reveal" style="--d:.08s">
+        <p>“{{QUOTE_2}}”</p>
+        <cite>— Google review</cite>
+      </blockquote>
+      <blockquote class="reveal" style="--d:.16s">
+        <p>“{{QUOTE_3}}”</p>
+        <cite>— Google review</cite>
+      </blockquote>
+    </div>
+  </section>
+
+  <section class="visit">
+    <div class="wrap">
+      <div class="cols">
+        <div>
+          <h2>{{VISIT_HEADING}}</h2>
+          <p class="about">{{ABOUT}}</p>
+          <ul class="contact">
+            <li>
+              <a class="row" href="tel:{{PHONE_TEL}}" aria-label="Call {{PHONE}}"><span class="k">Call</span>{{PHONE}}</a>
+            </li>
+            <li>
+              <a class="row" href="mailto:{{EMAIL}}" aria-label="Email {{EMAIL}}"><span class="k">Email</span>{{EMAIL}}</a>
+            </li>
+            <li>
+              <a class="row" href="{{MAPS_LINK}}" target="_blank" rel="noopener" aria-label="Address: {{ADDRESS_SHORT}} — open in Google Maps"><span class="k">Address</span>{{ADDRESS}} — open in Google Maps</a>
+            </li>
+            <li>
+              <span class="row"><span class="k">Hours</span>{{HOURS_SHORT}}</span>
+            </li>
+          </ul>
+        </div>
+        <figure class="photo-block reveal" style="--d:.1s">
+          <div class="photo">
+            <img src="{{IMG_HERO}}" alt="{{IMG_HERO_ALT}}" width="1200" height="800" loading="lazy">
+          </div>
+          <figcaption>Placeholder photo — to be replaced with shots of {{PHOTO_REPLACE_NOTE}}.</figcaption>
+        </figure>
+      </div>
+      <div class="map-card reveal" style="--d:.15s">
+        <iframe src="https://maps.google.com/maps?q={{MAP_EMBED_Q}}&z=16&output=embed" loading="lazy" title="Map — {{BUSINESS_NAME}}, {{ADDRESS_SHORT}}" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Website preview prepared by Long Thuy Web (Long Thuy Pty Ltd, Victoria)</p>
+    <p class="fine">Photos are placeholders (Unsplash), to be replaced with the workshop's own.</p>
+  </div>
+</footer>
+
+<a class="callbar" href="tel:{{PHONE_TEL}}">{{CALL_LABEL}} — {{PHONE}}</a>
+<script>
+document.documentElement.classList.add('js');
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.15});
+document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
+</script>
+</body>
+</html>

@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>{{META_TITLE}} | Website preview</title>
+<meta name="description" content="{{META_DESC}}">
+<meta property="og:title" content="{{META_TITLE}}">
+<meta property="og:description" content="{{OG_DESC}}">
+<meta property="og:type" content="website">
+<meta property="og:image" content="{{IMG_HERO}}">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'%3E%3Crect%20width='64'%20height='64'%20rx='14'%20fill='%232B1D14'/%3E%3Ctext%20x='32'%20y='46'%20font-family='Georgia,serif'%20font-size='38'%20font-weight='700'%20text-anchor='middle'%20fill='%23E8A13C'%3EM%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --cream:#FBF5EA;
+  --espresso:#2B1D14;
+  --marigold:#E8A13C;
+  --card:#FFFDF7;
+  --espresso-soft:#4A382A;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{
+  font-family:Inter,system-ui,sans-serif;
+  background:var(--cream);
+  color:var(--espresso);
+  line-height:1.6;
+  -webkit-text-size-adjust:100%;
+}
+.preview-banner{
+  position:sticky;top:0;left:0;right:0;z-index:100;
+  background:var(--marigold);color:var(--espresso);
+  font-size:.78rem;line-height:1.45;font-weight:600;
+  text-align:center;padding:.55rem .9rem;
+  border-bottom:2px solid var(--espresso);
+}
+.wrap{max-width:1080px;margin:0 auto;padding:0 1.25rem}
+a:focus-visible,button:focus-visible{outline:3px solid var(--marigold);outline-offset:3px}
+.hero a:focus-visible{outline-color:var(--cream)}
+
+.hero{
+  background:var(--espresso);color:var(--cream);
+  padding:4rem 0 4.5rem;
+  overflow:hidden;
+}
+.hero-grid{display:grid;gap:2.5rem;align-items:end}
+.kicker{
+  font-family:"Bricolage Grotesque",sans-serif;
+  font-weight:600;font-size:clamp(1.15rem,3.5vw,1.6rem);
+  color:var(--cream);letter-spacing:.01em;
+}
+.giant{
+  font-family:"Bricolage Grotesque",sans-serif;
+  font-weight:800;line-height:.92;
+  display:block;margin:.35rem 0 1.4rem;
+}
+.giant .from{
+  display:block;font-size:clamp(2rem,8vw,4.5rem);
+  color:var(--cream);letter-spacing:-.01em;
+}
+.giant .six{
+  display:block;font-size:clamp(4.6rem,23vw,14rem);
+  color:var(--marigold);letter-spacing:-.03em;
+}
+@media (prefers-reduced-motion:no-preference){
+  .giant .from,.giant .six,.hero-sub,.hero-cta,.hero-proof{
+    animation:rise .7s cubic-bezier(.2,.7,.2,1) both;
+  }
+  .giant .six{animation-delay:.08s}
+  .hero-sub{animation-delay:.18s}
+  .hero-cta{animation-delay:.26s}
+  .hero-proof{animation-delay:.34s}
+  @keyframes rise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+}
+.hero-sub{
+  font-size:clamp(1rem,2.4vw,1.2rem);
+  max-width:34em;color:#EDE2D2;
+}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.8rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;
+  min-height:48px;padding:.75rem 1.7rem;
+  font-family:"Bricolage Grotesque",sans-serif;font-weight:600;
+  font-size:1.05rem;text-decoration:none;border-radius:999px;
+  border:2px solid var(--marigold);
+}
+.btn-solid{background:var(--marigold);color:var(--espresso)}
+.btn-ghost{background:transparent;color:var(--marigold)}
+.btn-solid:hover{background:#F0B45C;border-color:#F0B45C}
+.btn-ghost:hover{background:rgba(232,161,60,.12)}
+.hero-proof{
+  margin-top:1.6rem;font-size:.95rem;color:var(--marigold);font-weight:600;
+}
+.hero-photo{
+  width:min(100%,320px);
+  border:3px solid var(--marigold);
+  border-radius:14px;overflow:hidden;
+  transform:rotate(-2deg);
+  justify-self:start;
+}
+.hero-photo img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover}
+.hero-photo figcaption{
+  background:var(--marigold);color:var(--espresso);
+  font-size:.8rem;font-weight:600;padding:.45rem .8rem;
+}
+@media (min-width:880px){
+  .hero-grid{grid-template-columns:1fr auto}
+  .hero-photo{transform:rotate(2.5deg);margin-bottom:.5rem}
+}
+
+section{padding:4rem 0}
+h2{
+  font-family:"Bricolage Grotesque",sans-serif;
+  font-weight:800;font-size:clamp(1.8rem,5vw,2.6rem);
+  line-height:1.1;margin-bottom:.6rem;
+}
+.section-lede{max-width:38em;color:var(--espresso-soft);margin-bottom:2.2rem}
+
+.tickets{display:grid;gap:1.4rem}
+@media (min-width:640px){.tickets{grid-template-columns:1fr 1fr}}
+@media (min-width:1000px){.tickets{grid-template-columns:repeat(4,1fr)}}
+.tickets .ticket:nth-child(2){--d:.08s}
+.tickets .ticket:nth-child(3){--d:.16s}
+.tickets .ticket:nth-child(4){--d:.24s}
+.ticket{
+  position:relative;background:var(--card);
+  border:2px solid var(--espresso);border-radius:10px;
+  padding:1.5rem 1.3rem 1.4rem;
+}
+.ticket::before,.ticket::after{
+  content:"";position:absolute;top:50%;width:22px;height:22px;
+  background:var(--cream);border:2px solid var(--espresso);
+  border-radius:50%;transform:translateY(-50%);
+}
+.ticket::before{left:-13px;border-left-color:var(--cream);clip-path:inset(0 0 0 42%)}
+.ticket::after{right:-13px;border-right-color:var(--cream);clip-path:inset(0 42% 0 0)}
+.ticket h3{
+  font-family:"Bricolage Grotesque",sans-serif;
+  font-weight:800;font-size:1.25rem;line-height:1.2;
+  padding-bottom:.8rem;margin-bottom:.8rem;
+  border-bottom:2px dashed var(--espresso);
+}
+.ticket p{font-size:.95rem;color:var(--espresso-soft)}
+.ticket .togo{
+  display:inline-block;margin-top:1rem;
+  font-size:.8rem;font-weight:600;color:var(--espresso);
+  border:1.5px solid var(--espresso);border-radius:999px;
+  padding:.15rem .7rem;
+}
+
+.reviews{background:var(--card);border-top:2px solid var(--espresso);border-bottom:2px solid var(--espresso)}
+.stars{color:var(--espresso);font-weight:600;font-size:1rem;margin-bottom:2rem}
+.stars .star-row{color:var(--marigold);background:var(--espresso);border-radius:999px;padding:.2rem .8rem;margin-right:.6rem;letter-spacing:.15em}
+.quote-grid{display:grid;gap:2rem}
+@media (min-width:880px){.quote-grid{grid-template-columns:1fr 1fr 1fr}}
+blockquote{
+  font-family:"Bricolage Grotesque",sans-serif;
+  font-weight:600;font-size:1.15rem;line-height:1.45;
+}
+blockquote::before{
+  content:"“";display:block;
+  font-size:3rem;line-height:1;color:var(--marigold);
+  font-weight:800;margin-bottom:.2rem;
+}
+.quote-grid figcaption{
+  margin-top:.8rem;font-family:Inter,system-ui,sans-serif;
+  font-size:.9rem;font-weight:400;color:var(--espresso-soft);
+}
+
+.about-grid{display:grid;gap:2.5rem;align-items:center}
+@media (min-width:880px){.about-grid{grid-template-columns:1.2fr 1fr}}
+.about p{font-size:clamp(1.05rem,2.2vw,1.25rem);max-width:32em;color:var(--espresso)}
+.about p + p{margin-top:1rem}
+.about-photo{
+  border:3px solid var(--espresso);border-radius:14px;overflow:hidden;
+  transform:rotate(1.5deg);
+}
+.about-photo img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
+.about-photo figcaption{
+  background:var(--espresso);color:var(--cream);
+  font-size:.8rem;font-weight:600;padding:.45rem .8rem;
+}
+
+.find{background:var(--espresso);color:var(--cream)}
+.find h2{color:var(--cream)}
+.find-grid{display:grid;gap:2.5rem}
+@media (min-width:880px){.find-grid{grid-template-columns:1fr 1fr}.map-card{grid-column:1 / -1}}
+.map-card{border:2px solid var(--marigold);border-radius:14px;overflow:hidden;background:var(--espresso)}
+.map-card iframe{display:block;width:100%;height:280px;border:0}
+.js .reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}
+.js .reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.js .reveal{opacity:1;transform:none;transition:none}}
+.hours{
+  font-family:"Bricolage Grotesque",sans-serif;font-weight:800;
+  font-size:clamp(1.8rem,5vw,2.6rem);line-height:1.15;color:var(--marigold);
+}
+.hours small{
+  display:block;font-family:Inter,system-ui,sans-serif;font-weight:400;
+  font-size:1rem;color:#EDE2D2;margin-top:.4rem;
+}
+.addr{font-style:normal;font-size:1.1rem;color:#EDE2D2;margin-top:1.4rem}
+.find-cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:2rem}
+.find-note{font-size:.9rem;color:#C9B9A6;margin-top:1.6rem;max-width:30em}
+
+footer{background:var(--espresso);color:#C9B9A6;border-top:1px solid var(--espresso-soft);padding:2rem 0 2.5rem}
+footer p{font-size:.85rem;max-width:40em}
+footer p + p{margin-top:.5rem}
+</style>
+</head>
+<body>
+<div class="preview-banner" role="note">Preview — prepared for {{BUSINESS_NAME}} by Long Thuy Web. Not the official website.</div>
+
+<header class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <h1>
+        <span class="kicker">{{HERO_KICKER}}</span>
+        <span class="giant" aria-label="{{HERO_GIANT_ARIA}}"><span class="from">{{HERO_GIANT_SMALL}}</span><span class="six">{{HERO_GIANT_BIG}}</span></span>
+      </h1>
+      <p class="hero-sub">{{SUBHEAD}}</p>
+      <div class="hero-cta">
+        <a class="btn btn-solid" href="{{MAPS_LINK}}" target="_blank" rel="noopener">Find us</a>
+        <a class="btn btn-ghost" href="mailto:{{EMAIL}}">Say hello</a>
+      </div>
+      <p class="hero-proof">{{RATING}} ★ across {{REVIEW_COUNT}} Google&nbsp;reviews</p>
+    </div>
+    <figure class="hero-photo">
+      <img src="{{IMG_HERO}}" width="1200" height="1500" alt="{{IMG_HERO_ALT}}">
+      <figcaption>Placeholder photo (Unsplash)</figcaption>
+    </figure>
+  </div>
+</header>
+
+<main>
+  <section class="favourites" aria-labelledby="fav-h">
+    <div class="wrap">
+      <h2 id="fav-h">{{OFFERS_HEADING}}</h2>
+      <p class="section-lede">{{OFFERS_LEDE}}</p>
+      <div class="tickets">
+        <article class="ticket reveal">
+          <h3>{{OFFER_1_NAME}}</h3>
+          <p>{{OFFER_1_BLURB}}</p>
+          <span class="togo">to go</span>
+        </article>
+        <article class="ticket reveal">
+          <h3>{{OFFER_2_NAME}}</h3>
+          <p>{{OFFER_2_BLURB}}</p>
+          <span class="togo">to go</span>
+        </article>
+        <article class="ticket reveal">
+          <h3>{{OFFER_3_NAME}}</h3>
+          <p>{{OFFER_3_BLURB}}</p>
+          <span class="togo">to go</span>
+        </article>
+        <article class="ticket reveal">
+          <h3>{{OFFER_4_NAME}}</h3>
+          <p>{{OFFER_4_BLURB}}</p>
+          <span class="togo">to go</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="reviews" aria-labelledby="rev-h">
+    <div class="wrap">
+      <h2 id="rev-h">{{REVIEWS_HEADING}}</h2>
+      <p class="stars"><span class="star-row" aria-hidden="true">★★★★★</span>{{RATING}} from {{REVIEW_COUNT}} Google&nbsp;reviews</p>
+      <div class="quote-grid">
+        <figure class="reveal">
+          <blockquote>{{QUOTE_1}}</blockquote>
+          <figcaption>— Google review</figcaption>
+        </figure>
+        <figure class="reveal" style="--d:.08s">
+          <blockquote>{{QUOTE_2}}</blockquote>
+          <figcaption>— Google review</figcaption>
+        </figure>
+        <figure class="reveal" style="--d:.16s">
+          <blockquote>{{QUOTE_3}}</blockquote>
+          <figcaption>— Google review</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="about" aria-labelledby="about-h">
+    <div class="wrap about-grid">
+      <div>
+        <h2 id="about-h">{{ABOUT_HEADING}}</h2>
+        <p>{{ABOUT}}</p>
+        <p>{{ABOUT_2}}</p>
+      </div>
+      <figure class="about-photo reveal" style="--d:.1s">
+        <img src="{{IMG_2}}" width="1200" height="900" alt="{{IMG_2_ALT}}" loading="lazy">
+        <figcaption>Placeholder photo (Unsplash)</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="find" aria-labelledby="find-h">
+    <div class="wrap find-grid">
+      <div>
+        <h2 id="find-h">Find us</h2>
+        <p class="hours">{{HOURS_HEADLINE}}
+          <small>{{HOURS_NOTE}}</small>
+        </p>
+        <address class="addr">{{ADDRESS}}</address>
+      </div>
+      <div>
+        <div class="find-cta">
+          <a class="btn btn-solid" href="{{MAPS_LINK}}" target="_blank" rel="noopener">Open in Google Maps</a>
+          <a class="btn btn-ghost" href="mailto:{{EMAIL}}">Say hello by email</a>
+        </div>
+        <p class="find-note">{{FIND_NOTE}}</p>
+      </div>
+      <div class="map-card reveal" style="--d:.1s">
+        <iframe src="https://maps.google.com/maps?q={{MAP_EMBED_Q}}&z=16&output=embed" loading="lazy" title="Map — {{BUSINESS_NAME}}, {{ADDRESS_SHORT}}" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Website preview prepared by Long Thuy Web (Long Thuy Pty Ltd, Victoria)</p>
+    <p>Photos are placeholders (Unsplash), to be replaced with the venue’s own.</p>
+  </div>
+</footer>
+<script>
+document.documentElement.classList.add('js');
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.15});
+document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
+</script>
+</body>
+</html>

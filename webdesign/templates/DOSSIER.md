@@ -2,6 +2,9 @@
 
 Facts only; every fact has a source (URL + date read). A gap is written as GAP, never guessed.
 The dossier is also our Spam Act evidence: keep the contact section exact.
+Answer every MUST question in `templates/industry/<industry>/INTENT.md` for this business, from every
+reachable source; unanswerable = GAP. No photo enters §5 until it has been VIEWED at the shipping crop
+(note any logos, text or brand items seen in it).
 
 ## 1. Identity
 - Trading name / legal name / ABN (abr.business.gov.au):
@@ -13,6 +16,16 @@ The dossier is also our Spam Act evidence: keep the contact section exact.
 - Google Maps link, rating, review count:
 - Hours:
 - GAP list:
+
+## 1b. Classification (drives the template choice — fill before the style stage)
+- Industry (taxonomy: cafe-dinein | cafe-takeaway | restaurant | auto-repair | trade (plumber/electrician/
+  builder) | beauty (hair/nails/spa) | fitness | retail | professional (accounting/legal) | other-new):
+- Master template fit: <industry>/<variant> from `templates/industry/`, or NEW-INDUSTRY (from-scratch
+  build; the result gets promoted to a new master)
+- Personality axis (picks the variant + palette direction): warm/artisan ↔ bright/quick ↔ solid/trust ↔
+  premium/calm:
+- What this business has that the master's placeholders expect (hero fact, proof numbers, 3–6 offerings,
+  quotes, map point, phone?): list any MISSING placeholder — a miss changes the section plan.
 
 ## 2. Story and tone
 - Years in business, owner's public name, specialty, how they talk in replies/posts:

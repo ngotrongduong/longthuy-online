@@ -13,6 +13,23 @@
 - 2026-12-09: hidden Browser-pane screenshots pause CSS load animations (fill-mode both holds
   opacity 0) — a blank hero on the first screenshot after load is an artifact; scroll once and
   re-shoot before calling it a bug.
+- 2026-12-09 (the owner's feedback on batch 1): every page embeds a SMALL MAP showing the exact
+  location (people locate visually, not by reading an address) and has SMOOTH MOTION (scroll reveals,
+  gentle transitions) for a wow feeling — both are now house standards in PLAYBOOK stage D and
+  CRITIQUE.md; keyless Google Maps embed iframe, lazy-loaded; IntersectionObserver reveals guarded by
+  prefers-reduced-motion, cheap on phones.
 - 2026-12-09: GitHub CLI is signed in (repo+workflow scopes) but creating a NEW repo needs the
   owner's chat approval (permission classifier). Cloudflare Pages needs an owner sign-in; GitHub
   Pages under ngotrongduong.github.io is the autonomous path once the repo exists.
+- 2026-12-09 critique round 2 (all 3 pages failed on 1 blocker each — every one preventable):
+  (a) contrast is MEASURED by the builder before handoff, never eyeballed — #8A6A23 "dark gold" still
+  only hit 4.33:1 on cream; when in doubt, ink text and accent only on a glyph;
+  (b) an accent/inverted card must restyle its child text AFTER the generic text rules in the cascade —
+  equal specificity + earlier position silently lost once;
+  (c) NO photo ships unseen: the "bakery" pool was all takeaway cups, one with another café's brand
+  printed on it, and it survived build + review + critique round 1. View every photo at shipping crop.
+- 2026-12-09 (the owner): content is driven by CUSTOMER INTENT per industry — role-play the customer,
+  list what they want to find (restaurant: menu, prices, food photos), researcher answers every question,
+  reviewer checks coverage. Sheets live in templates/industry/<ind>/INTENT.md, written once per industry.
+- 2026-12-09 (the owner): ChatGPT (owner's account, browser pane) is a standing co-worker — generated
+  imagery, cross-critique, drafts; costs us no tokens; its facts get verified, our critic gate decides.

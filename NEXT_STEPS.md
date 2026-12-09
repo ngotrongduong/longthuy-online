@@ -250,9 +250,17 @@ Done 2026-10-26 (now in the KPI row): this folder is the clone, and Fiverr G1 an
    System designed and documented: `webdesign/PLAYBOOK.md` (pipeline A–G, agent team, prices: AUD 349 +
    optional 49/m care), `webdesign/COMPLIANCE.md` (Spam Act inferred-consent rules — the old "no cold email"
    rejection stays for bulk), templates for dossier / style brief / review / outreach, `webdesign/prospects/`.
-   `webdesign/clients/` is git-ignored. Next: stage A, first prospect scan (Google Maps, Geelong + Bellarine,
-   categories: cafés, trades, beauty), pick batch 1 of 3, build the 3 dossiers and previews. **The first
-   outreach message of the stream needs the owner's one-line yes in chat before sending.**
+   `webdesign/clients/` is git-ignored. Batch 1 done 2026-12-09 (Native Circles, Molly n Me, Mycar —
+   dossiers, previews built + reviewed, live at ngotrongduong.github.io/longthuy-previews/<slug>/).
+   **HOLD (the owner, 2026-12-09): no outreach, no selling, until the workflow is polished** — stage E2
+   design critique (2 rounds, `templates/CRITIQUE.md`, gate ≥7/avg ≥8/zero errors) passes on the batch-1
+   pages and the owner lifts the hold. 2026-12-09: critique gate PASSED (round 3: 8.2/8.3/8.4, zero
+   blockers; map + motion house standards live) and the fixed pages are redeployed. Customer-intent
+   system (templates/CUSTOMER-INTENT.md + industry INTENT sheets), ChatGPT-as-co-worker policy and the
+   critique design rules are in PLAYBOOK. Masters promoted to templates/industry/ (cafe artisan-dinein,
+   cafe takeaway-morning, auto-repair independent-workshop). Next: batch 2 prospects using the master
+   library + intent sheets, keep upgrading the workflow. The hold stands until the owner lifts it; the
+   first outreach still needs the owner's yes.
 7. **S7, SEO site "Mesh to Game" (live 2026-12-02 at meshtogame.pages.dev, `research/2026-12-02-seo-site.md`).** Each week 2-3 new
    guides from the Reddit question list, each sent to IndexNow. Search Console and Bing Webmaster verified and
    sitemaps submitted 2026-12-02 (Chrome); each Monday read impressions and clicks into the KPI row. Owner's

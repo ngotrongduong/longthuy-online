@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>{{META_TITLE}} | Website preview</title>
+<meta name="description" content="{{META_DESC}}">
+<meta property="og:title" content="{{META_TITLE}}">
+<meta property="og:image" content="{{IMG_HERO}}">
+<meta property="og:description" content="{{OG_DESC}}">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2317140F'/%3E%3Ccircle cx='32' cy='32' r='19' fill='none' stroke='%23F4EDE0' stroke-width='3.5'/%3E%3Ccircle cx='32' cy='32' r='9' fill='%23F4EDE0'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#17140F;
+  --cream:#F4EDE0;
+  --gold:#C9A24B;
+  --gold-deep:#8A6A23;
+  --gold-faint:rgba(201,162,75,.35);
+  --cream-soft:rgba(244,237,224,.78);
+  --serif:"Fraunces",Georgia,serif;
+  --sans:"Inter",system-ui,sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:4rem}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{transition:none!important}
+}
+body{
+  font-family:var(--sans);
+  font-size:1rem;
+  line-height:1.65;
+  color:var(--ink);
+  background:var(--cream);
+}
+img{display:block;max-width:100%}
+a{color:inherit}
+a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:2px}
+.wrap{max-width:1060px;margin-inline:auto;padding-inline:clamp(1.25rem,5vw,3rem)}
+
+.preview-banner{
+  position:sticky;top:0;left:0;right:0;z-index:100;
+  background:var(--gold);color:var(--ink);
+  font-size:.78rem;line-height:1.45;font-weight:600;
+  text-align:center;padding:.45rem 1rem;
+}
+
+.hero{
+  position:relative;overflow:hidden;
+  background:var(--ink);color:var(--cream);
+  padding-top:clamp(2.5rem,7vw,5rem);
+  padding-bottom:clamp(3.5rem,8vw,6rem);
+}
+.hero::before{
+  content:"";position:absolute;
+  width:min(150vw,900px);height:min(150vw,900px);
+  border:1.5px solid rgba(201,162,75,.55);border-radius:50%;
+  top:-55%;left:-45%;pointer-events:none;
+}
+.hero::after{
+  content:"";position:absolute;
+  width:min(60vw,360px);height:min(60vw,360px);
+  border:1px solid var(--gold-faint);border-radius:50%;
+  bottom:-12%;right:-10%;pointer-events:none;
+}
+@media (min-width:600px) and (max-width:1100px){
+  .hero::before{top:-80%;left:-65%}
+}
+.brand{display:flex;align-items:center;gap:.65rem;margin-bottom:clamp(2.5rem,7vw,4.5rem)}
+.brand svg{flex:none}
+.brand span{font-family:var(--serif);font-weight:600;font-size:1.1rem;letter-spacing:.02em}
+.hero-grid{display:grid;gap:clamp(2.5rem,6vw,4rem);align-items:center}
+.hero h1{
+  font-family:var(--serif);font-weight:600;
+  font-size:clamp(1.95rem,3vw + 1rem,3.2rem);
+  line-height:1.12;letter-spacing:-.01em;
+}
+.hero h1 span{display:block}
+.hero p{
+  margin-top:1.25rem;max-width:42ch;
+  font-size:clamp(1rem,1.1vw + .8rem,1.15rem);
+  color:var(--cream-soft);
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.9rem;margin-top:2rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;
+  min-height:48px;padding:.75rem 1.9rem;border-radius:999px;
+  font-weight:600;font-size:.95rem;text-decoration:none;
+  transition:transform .15s ease;
+}
+.btn:hover{transform:translateY(-1px)}
+.btn-gold{background:var(--gold);color:var(--ink)}
+.btn-ghost{border:1px solid var(--gold);color:var(--cream)}
+.hero-photo{justify-self:center;width:min(78vw,340px)}
+.ring{
+  border:1.5px solid var(--gold);border-radius:50%;
+  padding:clamp(.7rem,2vw,1rem);
+  box-shadow:0 0 0 7px rgba(201,162,75,.12);
+}
+.ring img{width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:50%}
+@media (min-width:820px){
+  .hero-grid{grid-template-columns:1.15fr .85fr}
+  .hero-photo{width:min(34vw,400px);justify-self:end}
+}
+
+.proof{padding-block:clamp(3rem,7vw,5rem);text-align:center}
+.proof .rating{font-weight:600;font-size:1.05rem;letter-spacing:.01em}
+.proof .rating b{color:var(--ink);font-weight:600}
+.proof .rating .star{color:var(--gold-deep)}
+.proof blockquote{
+  margin:1.5rem auto 0;max-width:24ch;
+  font-family:var(--serif);font-weight:500;
+  font-size:clamp(1.35rem,2.4vw + .7rem,2.1rem);
+  line-height:1.3;
+}
+.proof cite{
+  display:block;margin-top:1rem;font-family:var(--sans);
+  font-style:normal;font-size:.9rem;color:rgba(23,20,15,.65);
+}
+
+section h2{
+  font-family:var(--serif);font-weight:600;
+  font-size:clamp(1.6rem,2vw + .9rem,2.3rem);
+  line-height:1.2;margin-bottom:clamp(1.8rem,4vw,2.8rem);
+}
+.offerings{padding-block:clamp(2.5rem,6vw,4.5rem)}
+.offer-grid{display:grid;gap:2rem}
+.offer{border-top:2px solid var(--gold);padding-top:1.1rem}
+.offer h3{font-family:var(--serif);font-weight:600;font-size:1.2rem;margin-bottom:.4rem}
+.offer p{font-size:.95rem;color:rgba(23,20,15,.78)}
+@media (min-width:600px){.offer-grid{grid-template-columns:1fr 1fr}}
+@media (min-width:960px){.offer-grid{grid-template-columns:repeat(4,1fr);gap:2.5rem}}
+
+.about{padding-block:clamp(3rem,7vw,5.5rem)}
+.about-grid{display:grid;gap:clamp(2.5rem,6vw,4rem);align-items:center}
+.about blockquote{
+  font-family:var(--serif);font-weight:500;
+  font-size:clamp(1.3rem,1.8vw + .8rem,1.8rem);
+  line-height:1.35;max-width:26ch;
+}
+.about blockquote::before{
+  content:"";display:block;width:3.5rem;height:2px;
+  background:var(--gold);margin-bottom:1.4rem;
+}
+.about cite{
+  display:block;margin-top:1rem;font-family:var(--sans);
+  font-style:normal;font-size:.9rem;color:rgba(23,20,15,.65);
+}
+.about .story{margin-top:1.6rem;max-width:52ch;color:rgba(23,20,15,.85)}
+.about-photo{position:relative;justify-self:center;width:min(66vw,300px)}
+.ring-sm{
+  position:absolute;right:-6%;bottom:-8%;width:44%;
+  background:var(--cream);padding:.45rem;
+}
+@media (min-width:820px){
+  .about-grid{grid-template-columns:.8fr 1.2fr}
+  .about-photo{width:min(28vw,320px);justify-self:start;order:-1}
+}
+
+.reviews{padding-block:clamp(2.5rem,6vw,4.5rem)}
+.review-grid{display:grid;gap:2rem}
+.reviews blockquote{border-left:2px solid var(--gold);padding-left:1.1rem}
+.reviews blockquote p{font-family:var(--serif);font-weight:500;font-size:1.1rem;line-height:1.45}
+.reviews cite{
+  display:block;margin-top:.7rem;font-style:normal;
+  font-size:.88rem;color:rgba(23,20,15,.65);
+}
+@media (min-width:820px){.review-grid{grid-template-columns:repeat(3,1fr);gap:2.5rem}}
+
+.visit{padding-block:clamp(3rem,7vw,5.5rem)}
+.visit-grid{display:grid;gap:clamp(2.5rem,6vw,4rem)}
+.visit address{font-style:normal;max-width:34ch;color:rgba(23,20,15,.85)}
+.hours{width:100%;border-collapse:collapse;margin-top:1.4rem;max-width:26rem}
+.hours caption{text-align:left;font-weight:600;padding-bottom:.6rem}
+.hours td{
+  padding:.75rem 0;border-top:1px solid var(--gold-faint);
+  font-size:.95rem;
+}
+.hours td:last-child{text-align:right;font-weight:600}
+.visit-actions{display:flex;flex-direction:column;gap:.9rem;align-items:flex-start}
+.visit-actions .btn-gold:hover{transform:translateY(-1px)}
+.btn-line{
+  display:inline-flex;align-items:center;min-height:48px;
+  font-weight:600;font-size:.95rem;text-decoration:underline;
+  text-decoration-color:var(--gold);text-underline-offset:4px;
+}
+@media (min-width:820px){.visit-grid{grid-template-columns:1.1fr .9fr}.map-card{grid-column:1 / -1}}
+.map-card{border:1.5px solid var(--gold);border-radius:18px;overflow:hidden;box-shadow:0 0 0 7px rgba(201,162,75,.1)}
+.map-card iframe{display:block;width:100%;height:280px;border:0}
+.js .reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}
+.js .reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.js .reveal{opacity:1;transform:none;transition:none}}
+
+footer{background:var(--ink);color:var(--cream-soft);padding-block:clamp(2.5rem,6vw,4rem)}
+footer .brand{margin-bottom:1.6rem}
+footer .brand span{color:var(--cream)}
+footer p{font-size:.88rem;max-width:60ch}
+footer p + p{margin-top:.5rem}
+footer a{color:var(--cream);text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:3px}
+</style>
+</head>
+<body>
+<div class="preview-banner">Preview — prepared for {{BUSINESS_NAME}} by Long Thuy Web. Not the official website.</div>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="brand">
+      <svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="13.5" fill="none" stroke="#C9A24B" stroke-width="1.5"/><circle cx="15" cy="15" r="5.5" fill="#F4EDE0"/></svg>
+      <span>{{BUSINESS_NAME}}</span>
+    </div>
+    <div class="hero-grid">
+      <div>
+        <h1><span>{{HEADLINE_1}}</span><span>{{HEADLINE_2}}</span></h1>
+        <p>{{SUBHEAD}}</p>
+        <div class="hero-actions">
+          <a class="btn btn-gold" href="#visit">Visit us</a>
+          <a class="btn btn-ghost" href="mailto:{{EMAIL}}">Say hello</a>
+        </div>
+      </div>
+      <div class="hero-photo ring">
+        <img src="{{IMG_HERO}}" alt="{{IMG_HERO_ALT}}" width="1600" height="1000" fetchpriority="high">
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="proof wrap" aria-label="Rating">
+    <p class="rating"><b>{{RATING}} <span class="star" aria-hidden="true">★</span></b> · {{REVIEW_COUNT}} Google reviews</p>
+    <blockquote>
+      <p>&ldquo;{{QUOTE_1}}&rdquo;</p>
+      <cite>— Google review</cite>
+    </blockquote>
+  </section>
+
+  <section class="offerings wrap">
+    <h2>{{OFFERS_HEADING}}</h2>
+    <div class="offer-grid">
+      <div class="offer reveal">
+        <h3>{{OFFER_1_NAME}}</h3>
+        <p>{{OFFER_1_BLURB}}</p>
+      </div>
+      <div class="offer reveal" style="--d:.08s">
+        <h3>{{OFFER_2_NAME}}</h3>
+        <p>{{OFFER_2_BLURB}}</p>
+      </div>
+      <div class="offer reveal" style="--d:.16s">
+        <h3>{{OFFER_3_NAME}}</h3>
+        <p>{{OFFER_3_BLURB}}</p>
+      </div>
+      <div class="offer reveal" style="--d:.24s">
+        <h3>{{OFFER_4_NAME}}</h3>
+        <p>{{OFFER_4_BLURB}}</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="about wrap">
+    <h2>{{ABOUT_HEADING}}</h2>
+    <div class="about-grid">
+      <div class="about-photo reveal">
+        <div class="ring">
+          <img src="{{IMG_2}}" alt="{{IMG_2_ALT}}" loading="lazy">
+        </div>
+        <div class="ring ring-sm">
+          <img src="{{IMG_3}}" alt="{{IMG_3_ALT}}" loading="lazy">
+        </div>
+      </div>
+      <div>
+        <blockquote>
+          <p>&ldquo;{{ABOUT_QUOTE}}&rdquo;</p>
+          <cite>— {{ABOUT_QUOTE_CITE}}</cite>
+        </blockquote>
+        <p class="story">{{ABOUT}}</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="reviews wrap">
+    <h2>What visitors say</h2>
+    <div class="review-grid">
+      <blockquote class="reveal">
+        <p>&ldquo;{{QUOTE_2}}&rdquo;</p>
+        <cite>— Google review</cite>
+      </blockquote>
+      <blockquote class="reveal" style="--d:.08s">
+        <p>&ldquo;{{QUOTE_3}}&rdquo;</p>
+        <cite>— Google review</cite>
+      </blockquote>
+      <blockquote class="reveal" style="--d:.16s">
+        <p>&ldquo;{{QUOTE_4}}&rdquo;</p>
+        <cite>— Google review</cite>
+      </blockquote>
+    </div>
+  </section>
+
+  <section class="visit wrap" id="visit">
+    <h2>Find us</h2>
+    <div class="visit-grid">
+      <div>
+        <address>{{ADDRESS}}<br>{{ADDRESS_NOTE}}</address>
+        <table class="hours">
+          <caption>Opening hours</caption>
+          <tbody>
+            {{HOURS_ROWS}}
+          </tbody>
+        </table>
+      </div>
+      <div class="visit-actions">
+        <a class="btn btn-gold" href="{{MAPS_LINK}}" target="_blank" rel="noopener">Open in Google Maps</a>
+        <a class="btn-line" href="mailto:{{EMAIL}}">{{EMAIL}}</a>
+        <a class="btn-line" href="{{IG_URL}}" target="_blank" rel="noopener">Instagram {{IG_HANDLE}}</a>
+      </div>
+      <div class="map-card reveal" style="--d:.1s">
+        <iframe src="https://maps.google.com/maps?q={{MAP_EMBED_Q}}&z=16&output=embed" loading="lazy" title="Map — {{BUSINESS_NAME}}, {{ADDRESS_SHORT}}" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="brand">
+      <svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="13.5" fill="none" stroke="#C9A24B" stroke-width="1.5"/><circle cx="15" cy="15" r="5.5" fill="#F4EDE0"/></svg>
+      <span>{{BUSINESS_NAME}}</span>
+    </div>
+    <p><a href="mailto:{{EMAIL}}">{{EMAIL}}</a> · <a href="{{MAPS_LINK}}" target="_blank" rel="noopener">{{ADDRESS_SHORT}}</a></p>
+    <p>Website preview prepared by Long Thuy Web (Long Thuy Pty Ltd, Victoria)</p>
+    <p>Photos are placeholders (Unsplash), to be replaced with the venue&rsquo;s own.</p>
+  </div>
+</footer>
+<script>
+document.documentElement.classList.add('js');
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.15});
+document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
+</script>
+</body>
+</html>

@@ -246,6 +246,13 @@ Done 2026-10-26 (now in the KPI row): this folder is the clone, and Fiverr G1 an
    hasScripts=false, day 3). The wait is over: a live session opens one pack in Studio, finds what moderation
    took out, fixes it or appeals. Upwork still signed out in the app's built-in browser.
 
+8. **S4, landing pages for AU businesses without a website (started 2026-12-09, the owner's idea).**
+   System designed and documented: `webdesign/PLAYBOOK.md` (pipeline A–G, agent team, prices: AUD 349 +
+   optional 49/m care), `webdesign/COMPLIANCE.md` (Spam Act inferred-consent rules — the old "no cold email"
+   rejection stays for bulk), templates for dossier / style brief / review / outreach, `webdesign/prospects/`.
+   `webdesign/clients/` is git-ignored. Next: stage A, first prospect scan (Google Maps, Geelong + Bellarine,
+   categories: cafés, trades, beauty), pick batch 1 of 3, build the 3 dossiers and previews. **The first
+   outreach message of the stream needs the owner's one-line yes in chat before sending.**
 7. **S7, SEO site "Mesh to Game" (live 2026-12-02 at meshtogame.pages.dev, `research/2026-12-02-seo-site.md`).** Each week 2-3 new
    guides from the Reddit question list, each sent to IndexNow. Search Console and Bing Webmaster verified and
    sitemaps submitted 2026-12-02 (Chrome); each Monday read impressions and clicks into the KPI row. Owner's

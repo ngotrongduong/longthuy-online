@@ -38,7 +38,9 @@ Rejected:
 - AI content farms: search engines and video platforms demote them, and they take 6–12 months to earn.
 - Dropshipping and print-on-demand: they need ad money and customer service, and the margins are thin.
 - "Click to earn" schemes and airdrops.
-- Cold email: Australia's Spam Act 2003.
+- Cold email in bulk: Australia's Spam Act 2003. (S4's one-to-one outreach to conspicuously published
+  business addresses, about that business's own website, is the Act's inferred-consent case and follows
+  `webdesign/COMPLIANCE.md` — checked 2026-12-09.)
 
 The evidence (2026-10-25): generic pet systems on BuiltByBit sell for USD 9–16 and show 0 purchases. A generic kit
 does not sell by itself, so a product must come from demand we have already seen.
@@ -54,7 +56,7 @@ start in the low middle (45 / 120 / 280) to win the first reviews; prices go up 
 | S2 | Upwork Agency "Long Thuy" | the company | 0–15 % a contract, about 10 % typical | week 1 |
 | S3 | Digital products on the Roblox Creator Store (models USD 2.99–49.99, plugins 4.99–249.99): first the Tycoon Systems Kit (built for the portfolio), then a rigged, animated low-poly animal pack; from 2026-11-18 many cheap packs (USD 2.99) of free CC0 Meshy models, weapons first (`products/lowpoly-library/STORE.md`) | the owner's Roblox account (Mue_you), Stripe seller | tax and card fees only, 30-day escrow, paid monthly | **brought forward to week 1** (2026-10-27): the kit already exists |
 | S3b | The animal pack also on Fab (88 %), itch.io, Unity Asset Store | the owner | 12 % / ~10 % / 30 % | after the Creator Store version |
-| S4 | Optional: websites with a monthly care plan for small businesses near Geelong, AUD 49–99 a month each | the company | none | when the owner wants to sell locally |
+| S4 | Landing pages for AU businesses that have none (the owner's order 2026-12-09): find well-reviewed businesses without a website (Geelong/VIC first, Google Maps), build a standard dossier each, build a preview landing page, show it to them. AUD 349 one-off + optional AUD 49/m care. Spec work in batches of 3; pipeline, agent team and Spam Act rules: `webdesign/PLAYBOOK.md`, `webdesign/COMPLIANCE.md` | the company | none (Cloudflare Pages free) | started 2026-12-09 |
 | S5 | Roblox Talent Hub, DevForum hiring posts and hiring Discords: commissions and part-time scripter roles | the owner's Roblox account | none (payment off-platform: milestones up front) | week 2 |
 | S6 | Contra (0 % commission) and paid open-source bounties (Algora) | the owner | 0 % / ~10 % | when idle |
 | S7 | SEO site "Mesh to Game" (the owner's order 2026-12-02, after a reel on an indie app that earns from Google): guides that answer questions asked again and again on Reddit about getting 3D models into Roblox, Godot and Unity, with a free in-browser checker in every guide; later a free account to save reports and a paid "Asset Doctor" plan, plus Meshy/Tripo affiliate links and our packs. Not the rejected "AI content farm": one niche we work in daily, few pages, every fact checked against the engines' docs and sourced. Expect 6-7 months before money. `research/2026-12-02-seo-site.md` | Cloudflare Pages (free), meshtogame.pages.dev, built from the owner's GitHub repo; own domain later (owner's money) | none | live 2026-12-02 |

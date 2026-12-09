@@ -1,0 +1,26 @@
+# Review — <Business>  (<slug>, round <n>, date)
+
+Independent reviewer agent; read-only on `site/`. Verdict at top: PASS or FAIL with the fix list.
+
+## Facts (against DOSSIER.md — any mismatch is a FAIL)
+- [ ] Name, phone, address, hours, suburb exactly as the dossier
+- [ ] Every claim on the page traceable to a dossier fact; no invented claims or awards
+- [ ] Review quotes word-for-word, attributed
+- [ ] AU English spelling; no lorem ipsum; no template leftovers
+
+## Compliance (COMPLIANCE.md — any miss is a FAIL)
+- [ ] Preview banner visible on every viewport
+- [ ] `noindex, nofollow` meta present
+- [ ] No photos/text copied from the business or competitors; stock licences OK
+- [ ] Footer: "prepared by Long Thuy Web" + contact
+
+## Quality
+- [ ] Lighthouse mobile ≥ 90 × 4 (record the numbers)
+- [ ] Total transfer < 1 MB, LCP image sized and compressed
+- [ ] 375 px: no horizontal scroll, CTA above the fold, tap targets ≥ 44 px
+- [ ] `tel:` / `mailto:` / Maps links work; favicon + OG tags set
+- [ ] Matches STYLE-BRIEF.md (palette, type, section order, the one distinctive move)
+- [ ] Looked at with eyes (screenshots at 375 / 768 / 1280) — not just scores
+
+## Lessons for the next build
+-

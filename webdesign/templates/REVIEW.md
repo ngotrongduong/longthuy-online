@@ -12,7 +12,8 @@ Independent reviewer agent; read-only on `site/`. Verdict at top: PASS or FAIL w
 - [ ] Preview banner visible on every viewport
 - [ ] `noindex, nofollow` meta present
 - [ ] No photos/text copied from the business or competitors; stock licences OK
-- [ ] Footer: "prepared by Long Thuy Web" + contact
+- [ ] Footer: "Website preview prepared by Long Thuy Web (Long Thuy Pty Ltd, Victoria)" — no email on
+      the page (contact lives in the outreach message; keeps the owner's address off public pages)
 
 ## Quality
 - [ ] Lighthouse mobile ≥ 90 × 4 (record the numbers)

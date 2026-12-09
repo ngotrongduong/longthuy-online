@@ -45,3 +45,5 @@ products/agent-skills/work/
 
 # S4 web design: real businesses' dossiers and previews stay off the public repo
 webdesign/clients/
+# S4: third-party design reference clones (impeccable, react-bits, ...)
+webdesign/reference/

@@ -259,8 +259,18 @@ Done 2026-10-26 (now in the KPI row): this folder is the clone, and Fiverr G1 an
    system (templates/CUSTOMER-INTENT.md + industry INTENT sheets), ChatGPT-as-co-worker policy and the
    critique design rules are in PLAYBOOK. Masters promoted to templates/industry/ (cafe artisan-dinein,
    cafe takeaway-morning, auto-repair independent-workshop). Next: batch 2 prospects using the master
-   library + intent sheets, keep upgrading the workflow. The hold stands until the owner lifts it; the
+   library + intent sheets, keep upgrading the workflow — scheduled 2026-12-10, orchestrator on
+   Opus 5.5 high (the owner's call 2026-12-09). The hold stands until the owner lifts it; the
    first outreach still needs the owner's yes.
+9. **S8, government grants (researched 2026-12-10, `research/2026-12-10-government-grants.md`).**
+   Best fits: VicScreen VPF – Games (open year-round, up to AUD 300k/application, 50% co-contribution can be
+   in-kind, company-in-VIC-6-months or citizen/PR route) and Workforce Australia Self-Employment Assistance
+   (free coaching + allowance up to 39 weeks, owner's personal eligibility is the gate). Free now: Business
+   Victoria mentoring/advice sessions. Later: R&D Tax Incentive at tax time; watch Small Business Activation
+   Fund (VIC) and EMDG Round 5.
+   Owner, once: (a) confirm citizenship/PR or visa type, (b) confirm Long Thuy Pty Ltd is registered and
+   operating in Victoria and since when. Then Claude drafts the VicScreen email (does a Roblox original
+   qualify?) and, on the owner's yes, sends it and books one free advice session.
 7. **S7, SEO site "Mesh to Game" (live 2026-12-02 at meshtogame.pages.dev, `research/2026-12-02-seo-site.md`).** Each week 2-3 new
    guides from the Reddit question list, each sent to IndexNow. Search Console and Bing Webmaster verified and
    sitemaps submitted 2026-12-02 (Chrome); each Monday read impressions and clicks into the KPI row. Owner's

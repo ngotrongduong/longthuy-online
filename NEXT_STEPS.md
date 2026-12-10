@@ -258,10 +258,14 @@ Done 2026-10-26 (now in the KPI row): this folder is the clone, and Fiverr G1 an
    blockers; map + motion house standards live) and the fixed pages are redeployed. Customer-intent
    system (templates/CUSTOMER-INTENT.md + industry INTENT sheets), ChatGPT-as-co-worker policy and the
    critique design rules are in PLAYBOOK. Masters promoted to templates/industry/ (cafe artisan-dinein,
-   cafe takeaway-morning, auto-repair independent-workshop). Next: batch 2 prospects using the master
-   library + intent sheets, keep upgrading the workflow — scheduled 2026-12-10, orchestrator on
-   Opus 5.5 high (the owner's call 2026-12-09). The hold stands until the owner lifts it; the
-   first outreach still needs the owner's yes.
+   cafe takeaway-morning, auto-repair independent-workshop). 2026-12-10: an outside reviewer scored
+   the workflow 7.5/10 ("correct, not excellent") → **workflow v3** (`webdesign/WORKFLOW-V3.md`):
+   art-director stage + ART-DIRECTION.md, IMAGE-MANIFEST.md with the one-shoot set rule, L2 adaptive
+   templates, hero gate, blind critic, weighted 100-point rubric (CRITIQUE.md rewritten), root-cause
+   fixes. **Next: P0 pilot** — re-score the 3 live pages on the new rubric, rebuild the café takeaway
+   master on v3 (building capture.mjs / regress.mjs / contact-sheet.mjs on the way), show the owner old
+   vs new. Batch 2 waits for P0 (orchestrator on Opus 5.5 high). The hold stands until the owner
+   lifts it; the first outreach still needs the owner's yes.
 9. **S8, government grants (researched 2026-12-10, `research/2026-12-10-government-grants.md`).**
    Best fits: VicScreen VPF – Games (open year-round, up to AUD 300k/application, 50% co-contribution can be
    in-kind, company-in-VIC-6-months or citizen/PR route) and Workforce Australia Self-Employment Assistance

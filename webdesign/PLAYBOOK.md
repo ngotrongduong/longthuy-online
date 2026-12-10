@@ -43,10 +43,13 @@ Photo rule (critique round 2, 2026-12-09): no stock/generated photo enters the p
 someone has LOOKED at it at the crop that will ship and noted any visible logos, text or brand items —
 a "bakery" search returned branded cups from another café and nobody saw it until round 2.
 
-**C. Style** → `clients/<slug>/STYLE-BRIEF.md` (template: `templates/STYLE-BRIEF.md`)
-One brief per business: mood, palette, type, section order, references. A café and an electrician never get
-the same page. Uses the frontend-design / ui-ux skills. With a master template (below) the brief shrinks to
-the delta: palette, type swap if any, imagery subjects, the one distinctive move, copy angles.
+**C. Art direction** → `clients/<slug>/ART-DIRECTION.md` (template: `templates/ART-DIRECTION.md`) +
+`IMAGE-MANIFEST.md` (template: `templates/IMAGE-MANIFEST.md`). v3, 2026-12-10, full line in `WORKFLOW-V3.md`.
+A named concept first, then type, colour, layout, image and motion systems derived from it; 2–3 concepts for
+a new industry or master. With a master, a copy inherits the concept and writes only its L2 deltas (section
+order, grid, hero composition, image ratios, CTA position). Every image has a manifest row and the whole set
+reads as one shoot. Then the HERO GATE: header + hero built and scored (CRITIQUE.md categories 1–5, each ≥7)
+before the rest is built. (STYLE-BRIEF.md retired.)
 
 **C2. Template library — build once per industry, copy ever after (the owner, 2026-12-09)**
 `templates/industry/<industry>/<variant>/` holds one POLISHED master page per industry variant (a full
@@ -62,9 +65,10 @@ Mobile-first, one page. Stock or generated photos only (never their photos witho
 and the preview banner on every preview. Quality bar in `templates/REVIEW.md`.
 House standards (the owner, 2026-12-09): every page embeds a small map of the exact location in the
 visit/contact section (keyless Google Maps embed iframe, lazy-loaded, with a text address + "Open in
-Google Maps" link beside it), and every page has smooth motion — scroll-triggered reveals
-(IntersectionObserver + CSS transitions), gentle hover states — always guarded by
-`prefers-reduced-motion` and cheap on low-end phones (transform/opacity only, no layout thrash).
+Google Maps" link beside it; size and place set by the art direction), and every page has smooth
+motion designed in ART-DIRECTION.md §9 — at least an entrance/hero move and designed hover/focus states,
+the rest as the concept needs (v3: no fixed recipe, generic scroll fade-ins are not the default) — always
+guarded by `prefers-reduced-motion` and cheap on low-end phones (transform/opacity only, no layout thrash).
 Effect patterns are ported to vanilla CSS/JS from `webdesign/reference/` (react-bits, motion-primitives).
 
 **E. Review** → `clients/<slug>/REVIEW.md`
@@ -77,7 +81,9 @@ The owner's order (2026-12-09): no page reaches a prospect until a specialist de
 judged it twice, professionally — is it genuinely beautiful, is anything wrong, does it fit the client's
 industry and audience, what features/imagery/copy would lift it. Rubric and gate: `templates/CRITIQUE.md`.
 Round 1 = full critique on the rendered page (Playwright screenshots at 375/768/1440) → fixes land →
-round 2 = fresh-eyes re-score verifying every fix. Gate: every category ≥ 7, average ≥ 8.0, zero errors.
+round 2 = fresh-eyes re-score verifying every fix. Gate (v3 weighted rubric): total ≥ 80/100, art
+direction + composition + image quality each ≥ 7, every other category ≥ 6, zero objective errors. The
+critic is blind (never sees the builder's notes) and groups findings by root cause.
 Only then deploy/redeploy the preview (GitHub Pages `ngotrongduong.github.io/longthuy-previews/<slug>/`;
 Cloudflare Pages once the owner signs in there).
 
@@ -105,7 +111,7 @@ going over budget twice = the brief or the stage is wrong, fix the process, not 
 | prospect-scout | Stage A in the browser; scores candidates | search area → PIPELINE.md rows | sonnet | ≤120k |
 | customer-persona | Stage B0, NEW industry only: role-plays the customer, lists what they want to find (method: templates/CUSTOMER-INTENT.md) | industry → industry/<ind>/INTENT.md | inline/sonnet | ≤30k |
 | dossier-researcher | Stage B for one business (one per business, as the owner asked); answers every INTENT question from every reachable source | business name + INTENT.md → DOSSIER.md | sonnet | ≤150k |
-| style-director | Stage C delta-brief; orchestrator does it inline when a master exists | DOSSIER.md → STYLE-BRIEF.md | inline/sonnet | ≤40k |
+| art-director | Stage C concept + design systems + image direction; 2–3 concepts for a new industry/master; inline L2 delta for a copy | DOSSIER.md + refs → ART-DIRECTION.md + IMAGE-MANIFEST.md | opus (masters) / inline (copies) | ≤60k / ≤10k |
 | site-customizer | Stage D from a master: tokens, palette, imagery, copy | master + dossier + brief → site/ | sonnet | ≤100k |
 | site-builder | Stage D from scratch (new industry only) | dossier + brief → site/ | opus | ≤150k |
 | site-reviewer | Stage E, read-only, independent; includes INTENT coverage check | site/ + dossier + INTENT.md → REVIEW.md (pass/fail + fixes) | sonnet | ≤90k |

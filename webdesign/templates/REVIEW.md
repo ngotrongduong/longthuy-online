@@ -20,7 +20,7 @@ Independent reviewer agent; read-only on `site/`. Verdict at top: PASS or FAIL w
 - [ ] Total transfer < 1 MB, LCP image sized and compressed
 - [ ] 375 px: no horizontal scroll, CTA above the fold, tap targets ≥ 44 px
 - [ ] `tel:` / `mailto:` / Maps links work; favicon + OG tags set
-- [ ] Matches STYLE-BRIEF.md (palette, type, section order, the one distinctive move)
+- [ ] Matches ART-DIRECTION.md (concept, tokens, section order, the not-a-template moves) and every image has an IMAGE-MANIFEST.md row
 - [ ] Looked at with eyes (screenshots at 375 / 768 / 1280) — not just scores
 
 ## Lessons for the next build

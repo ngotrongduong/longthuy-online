@@ -1,5 +1,8 @@
 # Build workflow v2 — proposal (2026-12-10)
 
+> **Superseded by `WORKFLOW-V3.md`** (same day, after the owner's outside review). Its tool roles
+> still hold; v3 wins where the two differ.
+
 The owner installed new design tooling on 2026-12-10 and asked for the most complete, professional
 workflow that combines it. This file is the proposal. PLAYBOOK.md changes once the pilot (end of this
 file) has proved it on one real page.

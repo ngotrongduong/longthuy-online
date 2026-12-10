@@ -33,3 +33,10 @@
   reviewer checks coverage. Sheets live in templates/industry/<ind>/INTENT.md, written once per industry.
 - 2026-12-09 (the owner): ChatGPT (owner's account, browser pane) is a standing co-worker — generated
   imagery, cross-critique, drafts; costs us no tokens; its facts get verified, our critic gate decides.
+- 2026-12-10 (outside review, 7.5/10): our line made CORRECT pages, not EXCELLENT ones. Wrong:
+  12 equal categories + an average let weak imagery hide (8.3 page, 51 machine FAILs); picking
+  palette/font/hero was treated as art direction; a photo quota stood in for an image system; tool taste
+  (Inter, cream) was treated as an error; templates only swapped tokens. Right (kept): A/B split, builder ≠
+  critic, rescore loop, live-page Playwright, lessons file. → v3: concept first (ART-DIRECTION.md), image
+  manifest + one-shoot rule, hero gate, blind weighted rubric with floors, objective vs taste split,
+  fixes by root cause.

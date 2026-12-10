@@ -1,120 +1,217 @@
-# Design Critique Rubric — landing-page previews
+# Visual Quality Rubric (v3) — design critique for landing pages
 
-Applied by an independent design-critic agent in TWO mandatory rounds before any outreach:
-round 1 = full critique → builder fixes → round 2 = fresh-eyes verification + re-score. No page
-is shown to a prospect without a round-2 PASS. This rubric judges design quality; the technical
-and compliance gate is `templates/REVIEW.md` (both must pass).
+Rewritten 2026-12-10 after the owner's external review. Two problems with v2: it scored 12 equal
+categories by eye, and it let a high average hide one serious weakness. The fix is a weighted
+100-point rubric, hard gates per category, concrete questions for each category, and a strict split
+between **objective errors** and **aesthetic preference**.
+
+The critic judges **visual quality** only. Three other gates judge the rest, and every gate must pass:
+
+- facts, compliance and intent coverage → `templates/REVIEW.md` (site-reviewer);
+- objective machine checks (contrast, overflow, tap size, perf, a11y) → the machine gate (taste-skill
+  `gate.mjs`, plus our own checks);
+- the conversion path and copy → REVIEW.md and copy-lint.
 
 ## How the critic works
-- View the LIVE page with Playwright MCP: `browser_navigate` → `browser_resize` →
-  `browser_take_screenshot` at **375×812**, **768×1024**, **1440×900**. Full-page shot plus a
-  shot of the first viewport (what a visitor sees without scrolling) at each width.
-- Read `clients/<slug>/DOSSIER.md` and `STYLE-BRIEF.md` first: industry fit and factual claims
-  are judged against them, not against taste alone.
-- The critic NEVER edits the page. It writes `clients/<slug>/CRITIQUE-<round>.md` only.
-- Round 2 is a fresh pass: re-score every category from the live page, then check each round-1
-  fix was actually applied. Do not copy round-1 scores.
 
-## Scoring — 12 categories, each 1–10
-For each: 9–10 is what a top studio would ship; 5–6 is competent but unremarkable.
+1. **Inputs.** The critic receives the Art Direction brief (`ART-DIRECTION.md`), the dossier, the
+   Image Manifest and the live URL. It never receives the builder's notes, self-assessment or
+   explanation of choices (blind critique). It judges what is on the screen against what the
+   direction promised.
+2. **Deterministic capture.** No screenshot is taken before every one of these holds:
+   - `await document.fonts.ready`;
+   - every `<img>` is `complete` with `naturalWidth > 0`;
+   - the page has been scrolled top to bottom once, so lazy images load and reveals fire, then back to
+     the section being captured;
+   - every entrance or reveal animation has finished: wait until no element has a running animation
+     (`document.getAnimations().every(a => a.playState !== 'running')`), or capture a second time
+     with reduced motion emulated;
+   - 500 ms of network idle.
 
-1. **First impression (5-second test).** 9–10: at 375 px, within one viewport a stranger can say
-   what the business is, where it is, and what to do next, and the page feels instantly "for this
-   business". 5–6: it reads as a generic nice website; you must scroll or hunt to learn who/where.
-2. **Visual hierarchy.** 9–10: one clear focal point per screen; eye path headline → proof →
-   action with nothing competing; size/weight/colour encode importance. 5–6: several elements of
-   equal weight fight for attention; the primary action does not visually win.
-3. **Typography craft.** 9–10: deliberate typeface choice that carries the business's personality;
-   clear scale; body 16px+; line length under ~75 characters; headlines set as designed objects.
-   5–6: default-feeling fonts, uniform weights, awkward wraps or orphans on mobile.
-4. **Colour & contrast.** 9–10: a palette drawn from the client's world (their van, food, signage,
-   suburb) used with discipline — one accent doing the work; all text ≥ 4.5:1. 5–6: pleasant but
-   arbitrary palette, accent sprayed everywhere, or any sub-4.5:1 text.
-5. **Spacing & rhythm.** 9–10: consistent spacing scale; sections breathe; related items grouped,
-   unrelated separated; nothing cramped at 375 px. 5–6: inconsistent gaps, dense walls of content,
-   sections that all have identical padding regardless of weight.
-6. **Imagery quality & fit.** 9–10: images look like THIS business (real photos when supplied;
-   otherwise stock that could pass for the real shop — right era, country, lighting); sharp, well
-   cropped, subjects facing the content. 5–6: obviously generic stock, wrong region or vibe,
-   stretched/soft images, or decorative images that say nothing.
-7. **Industry & audience fit.** 9–10: a mechanic's page feels like a workshop you'd trust a car
-   to, a café's makes you hungry; tone, imagery and structure match what that trade's customers
-   check first (menu, services + pricing, booking). 5–6: the layout could be swapped onto any
-   other industry unchanged.
-8. **Copy quality & credibility.** 9–10: specific, plain, local ("Brake service in Frankston,
-   same-day") — every claim traceable to the dossier; CTA verbs say what happens ("Call Dave",
-   "Book a table"). 5–6: interchangeable marketing filler ("Quality service you can trust"),
-   vague superlatives, AI-sounding cadence.
-9. **Trust signals & conversion path.** 9–10: one high-impact trust element above the fold
-   (review stars, years in business, certification e.g. ASE/I-CAR for mechanics), real reviews
-   word-for-word, hours/address/phone visible, ONE primary action repeated — phone number
-   tappable everywhere. 5–6: trust items buried below the fold, competing CTAs, contact details
-   only in the footer.
-10. **Mobile experience.** 9–10: at 375 px — no horizontal scroll, CTA in the first viewport and
-    reachable by thumb (sticky or repeated low), tap targets ≥ 44 px, readable without zoom,
-    pinch-zoom not disabled. 5–6: works but feels like a shrunk desktop page.
-11. **Distinctiveness (not template-like).** 9–10: one memorable move specific to this client
-    (named in STYLE-BRIEF.md); you could pick this page out of ten competitors. 5–6: the AI-default
-    kit — cream background + terracotta accent, all-caps eyebrow labels, identical rounded cards
-    with the same soft shadow, gradient washes, "→" glued to every link, one italic word in the
-    headline.
-12. **Accessibility basics.** 9–10: semantic headings in order, meaningful alt text (alt="" on
-    decorative), visible keyboard focus, text contrast ≥ 4.5:1, meaning never by colour alone,
-    reduced motion respected. 5–6: mostly fine with a few misses.
+   Widths are 390×844, 768×1024 and 1440×900. Each width gets one first-viewport shot plus full-page
+   shots. Two captures of an unchanged page must look the same; if they differ, report the capture as
+   unstable instead of scoring it.
+3. **States.** Hover and focus are captured on the primary button, a card and a nav link at 1440, and
+   the focus ring is captured at 390.
+4. **Measure, don't eyeball.** Every text/background pair is measured with `getComputedStyle`,
+   including:
+   - text on images (sample the image area under the text);
+   - hover and focus states;
+   - disabled states, where they exist.
+5. **Output.** The critic never edits the page. It writes `clients/<slug>/CRITIQUE-<round>.md`.
+   Round 2 and later re-score from fresh screenshots; scores are never copied forward.
 
-## Gate
-**PASS** = every category ≥ 7 **AND** average ≥ 8.0 **AND** zero factual or visual errors
-(wrong/dossier-mismatched fact, typo, broken image or link, overlap, clipped text, layout break
-at any of the three widths — any one of these fails the round regardless of scores).
-**House standards (the owner, 2026-12-09) — missing either also fails the round:**
-- a small embedded map of the exact location in the visit/contact section (visual location beats a
-  text address; keyless Google Maps embed, lazy-loaded, with the text address + maps link beside it);
-- smooth motion that earns a quiet "wow": scroll-triggered reveals and gentle hover states,
-  `prefers-reduced-motion` guarded, transform/opacity only (cheap on low-end phones).
-Otherwise **FAIL**, with a prioritised fix list; each fix states:
-- **What** is wrong (one line) — **Where** (section + viewport, with screenshot reference)
-- **Why** it matters (effect on the visitor or on trust)
-- **Concrete suggestion** (the specific change to make, not "consider improving")
+## Two kinds of finding: keep them apart
+
+- **Objective error.** It is wrong by measurement or by fact: text contrast under 4.5:1 (3:1 for
+  large text and non-text UI), overflow or clipped text, overlap, a broken or stretched image, a
+  layout break at any width, a wrong fact, a visible watermark, a logo or text in a stock or AI image,
+  a tap target under 44 px, motion that ignores reduced-motion. **Any one fails the round.**
+- **Aesthetic judgement.** It is a matter of taste: "Inter is overused", "cream reads as a default",
+  "scroll reveals look templated", "one section per screen". These **are scored inside the categories
+  below, never as automatic fails.** A tool opinion from taste-skill or impeccable becomes a note for
+  the Art Director, who keeps the choice or changes it and writes down why. A common font used with an
+  excellent hierarchy beats a rare font used badly.
+
+## The 10 categories (weights sum to 100)
+
+Each category is scored 1–10:
+
+| Score | Meaning |
+| --- | --- |
+| 1–2 | Fails the brief |
+| 3–4 | Many problems |
+| 5–6 | Competent but average; needs work |
+| 7–8 | Good, professional quality |
+| 9 | Excellent |
+| 10 | Exemplary, studio-showcase level |
+
+Weighted total = Σ(score × weight) / 10, giving a number out of 100.
+
+| # | Category | Weight |
+| --- | --- | --- |
+| 1 | Art direction & brand identity | 15 |
+| 2 | Visual composition | 15 |
+| 3 | Image quality & art direction | 15 |
+| 4 | Typography | 10 |
+| 5 | Visual hierarchy | 10 |
+| 6 | Color & materials | 10 |
+| 7 | Responsive visual quality | 10 |
+| 8 | Spacing & grid | 5 |
+| 9 | Component design | 5 |
+| 10 | Motion & interaction | 5 |
+
+The critic answers every question below in its notes. A score without answers is not accepted.
+
+1. **Art direction & brand identity (15).**
+   - Is there one clear concept (named in ART-DIRECTION.md), and does the page deliver it?
+   - What feeling does the first viewport create, and is it the intended one?
+   - Could this page be mistaken for a template or for a competitor?
+   - Does it feel made for THIS business: its trade, suburb, personality?
+
+   9–10: a coherent visual language that a studio would sign. 5–6: tidy parts that add up to no
+   particular idea.
+2. **Visual composition (15).**
+   - Is each screen balanced, or does weight pile up on one side or leave dead areas? (The empty right
+     half of a hero at 768 or 1440 counts against this.)
+   - Do scale contrasts (big vs small) create rhythm down the page, or is every section the same
+     shape?
+   - Do image and text interlock deliberately, or just sit side by side?
+   - Does the page end with a resolved close?
+3. **Image quality & art direction (15).**
+   - Do all images form ONE set: same light temperature, grade, depth of field and styling? Mixed
+     warm, cool, studio and snapshot shots fail this.
+   - Is each crop right, with the focal point where the layout needs it and subjects facing into the
+     content?
+   - Do the images show what the INTENT sheet says customers look for (the food, the workshop)?
+   - Are they sharp at the shipped size?
+   - Do any look like stock or AI ("generic smiling barista", plastic AI texture)?
+
+   Cross-check against the Image Manifest.
+4. **Typography (10).**
+   - Is there a real scale (display, h1–h3, body, caption, button) with clear steps?
+   - Does a heading always read larger than its body?
+   - Line length ~45–75 characters; body ≥ 16 px; line-height and letter-spacing tuned per size?
+   - No orphans or widows in headlines at any width?
+   - Does the face suit the concept, and is it used with craft (weights, figures, tracking)?
+5. **Visual hierarchy (10).**
+   - What does the eye land on first, second, third at each width, and is that the intended order?
+   - Does the headline win? Is the primary CTA findable in under 2 seconds, or does it sink?
+   - Do too many elements compete for attention?
+   - Does every image support the message beside it?
+6. **Color & materials (10).**
+   - Is the palette tied to the concept and the client's world: their signage, van, food, logo?
+   - Is there one accent with a job, used with discipline?
+   - Surface colours give depth without muddiness?
+   - Are interactive states (hover, focus, active) designed, not left to defaults?
+   - Measured contrast of every text pair, including on images. Any under 4.5:1 is an objective error.
+7. **Responsive visual quality (10).** Is each width DESIGNED, not just reflowed?
+   - 390: the first viewport says who, what and where with the action in thumb reach, and nothing is
+     cramped.
+   - 768: no stretched or empty half-layouts.
+   - 1440: no thin content floating in a wide void.
+8. **Spacing & grid (5).**
+   - Are edges equal, with everything on the grid lines?
+   - Is there one spacing scale?
+   - Are related items grouped and unrelated ones separated?
+   - Section padding varies with each section's weight, not identical everywhere.
+9. **Component design (5).**
+   - One button family, one card family, one link style?
+   - Is the nav clear?
+   - Are the map card and the call bar designed into the system, not bolted on?
+10. **Motion & interaction (5).**
+    - Does motion follow the Motion section of ART-DIRECTION.md (purpose, duration, easing, distance,
+      order)?
+    - Is it coordinated rather than a pile of effects?
+    - Is it interruptible, layout-shift-free and reduced-motion safe?
+
+    More motion is not a higher score: a premium page may need one subtle move.
+
+## Gates
+
+A page PASSES only when ALL of these hold:
+
+1. **Zero objective errors**, from this critique and from the machine gate.
+2. **Weighted total ≥ 80/100.**
+3. **Floors.**
+   - Art direction, Composition and Image quality are each ≥ 7: these are the priority trio, and a
+     weak one cannot be averaged away.
+   - Every other category is ≥ 6.
+   - Any category ≤ 4 fails the page outright.
+4. **House standards** (the owner's orders, 2026-12-09):
+   - an embedded map of the exact location: its size and placement follow the art direction, but it is
+     present;
+   - motion consistent with the art direction: at least the entrance or hero motion and designed hover
+     and focus states, reduced-motion safe.
+
+**Hero gate (stage 5 of the v3 pipeline).** Before the full build, the hero and first viewport are
+scored on categories 1–5 only, at 390 and 1440. Each must be ≥ 7 or the full build does not start.
+
+## Fix discipline (from the review: fix causes, not symptoms)
+
+The report groups findings by **root cause**, not by symptom. For example, "accent token fails
+contrast on cream" is one cause behind three symptoms. Each group states:
+
+- **What** is wrong;
+- **Where** it appears (section, width, screenshot);
+- **Why** it matters to the visitor;
+- **The cause**;
+- **The fix at the system level** (a token, the image set, the grid), not a one-off patch.
+
+The fixer fixes each group at its cause, then the critic re-scores.
 
 ## Report skeleton — `clients/<slug>/CRITIQUE-<round>.md`
 
 ```markdown
 # Critique — <Business> (<slug>, round <n>, <date>)
-Verdict: PASS | FAIL   ·   Average: <x.x>/10   ·   Lowest: <category> <n>/10
+Verdict: PASS | FAIL · Weighted: <xx>/100 · Lowest: <category> <n>/10 · Capture: stable | unstable
 
-| # | Category | Score | One-line note |
-|---|----------|-------|---------------|
-| 1 | First impression | | |
-| 2 | Visual hierarchy | | |
-| 3 | Typography craft | | |
-| 4 | Colour & contrast | | |
-| 5 | Spacing & rhythm | | |
-| 6 | Imagery quality & fit | | |
-| 7 | Industry & audience fit | | |
-| 8 | Copy & credibility | | |
-| 9 | Trust & conversion path | | |
-| 10 | Mobile experience | | |
-| 11 | Distinctiveness | | |
-| 12 | Accessibility basics | | |
+| # | Category | Weight | Score | Weighted | One-line note |
+|---|---|---|---|---|---|
+| 1 | Art direction & brand identity | 15 | | | |
+| 2 | Visual composition | 15 | | | |
+| 3 | Image quality & art direction | 15 | | | |
+| 4 | Typography | 10 | | | |
+| 5 | Visual hierarchy | 10 | | | |
+| 6 | Color & materials | 10 | | | |
+| 7 | Responsive visual quality | 10 | | | |
+| 8 | Spacing & grid | 5 | | | |
+| 9 | Component design | 5 | | | |
+| 10 | Motion & interaction | 5 | | | |
 
-## Factual/visual errors (each one = automatic FAIL)
-- <error, or "none found — checked facts against DOSSIER.md and all three viewports">
-
-## Per-category notes
-<For every category under 9: what was seen (cite screenshot + viewport), what holds it back.>
-
-## Top 5 improvements (prioritised)
-1. What / Where / Why / Concrete suggestion
-...
-
-## Round-2 delta (round 2 only)
-- Score change per category (r1 → r2) and overall average.
-- Each round-1 fix: applied / partly applied / not applied / made things worse.
-- New issues introduced by the fixes, if any.
+## Objective errors (each = FAIL)
+## Gates: total / floors / house standards — each pass or fail
+## Answers to each category's questions (cite screenshot + width)
+## Findings grouped by root cause (What / Where / Why / Cause / System fix)
+## Aesthetic notes for the Art Director (taste, not errors; tool opinions go here)
+## Round delta (round 2+): per-category change, each previous group fixed / partly / not / worse
 ```
 
 ## Critic's discipline
-- Judge the rendered page, never the source code's intentions. Screenshots are the evidence.
-- Be specific: "the hero headline", not "some text". Name elements and viewports.
-- Score honestly: most first drafts land 6–7; a 9 means a design-studio client would pay for it.
-- Do not soften round 2 to make the gate: a fresh FAIL is cheaper than a prospect seeing a weak page.
+
+- Judge the rendered page, never the code's intentions or the builder's explanation.
+- Be specific: name the element and the width.
+- Score honestly. Most first drafts land at 60–70/100; an 85+ is a page a design studio would put in
+  its portfolio.
+- Do not soften a later round to make the gate. A FAIL now is cheaper than a prospect seeing a weak
+  page.

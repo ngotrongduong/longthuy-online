@@ -271,7 +271,8 @@ Done 2026-10-26 (now in the KPI row): this folder is the clone, and Fiverr G1 an
    2026-12-10: (a) answered — the owner is an Australian citizen or PR, so the VPF Games individual route
    and Self-Employment Assistance are both open. Still open: (b) since when Long Thuy Pty Ltd is registered
    and operating in Victoria. VicScreen email drafted (`research/2026-12-10-vicscreen-email-draft.md`, to
-   jini.maxwell@vicscreen.vic.gov.au): awaiting the owner's yes to send from his Gmail. Self-Employment
+   jini.maxwell@vicscreen.vic.gov.au): SENT 2026-12-10 from the owner's Gmail (owner's yes "Gửi đi").
+   Watch Gmail for VicScreen's reply on the inbox rounds; VicScreen usually replies within days. Self-Employment
    Assistance: the owner finds a provider via workforceaustralia.gov.au ("Find Your Provider") — engaging a
    provider needs his identity, so that step is his; Claude preps the business plan material when he books.
 7. **S7, SEO site "Mesh to Game" (live 2026-12-02 at meshtogame.pages.dev, `research/2026-12-02-seo-site.md`).** Each week 2-3 new

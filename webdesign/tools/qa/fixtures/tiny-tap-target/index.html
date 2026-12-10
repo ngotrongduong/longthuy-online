@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>QA fixture: tiny tap targets</title>
+<link rel="icon" href="data:,">
+<!-- Must FAIL tap-targets at 390: two 28px icon links and a 32px-high button. -->
+<style>
+body{margin:0;font-family:system-ui,sans-serif;font-size:17px;line-height:1.6;color:#1D1D1B;background:#FAF7F0}
+main{max-width:40rem;margin:0 auto;padding:2rem 1.25rem}
+h1{font-size:2.6rem;line-height:1.1}
+.icons{display:flex;gap:.5rem}
+.icon{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;background:#1F5C3D;color:#FFFFFF;text-decoration:none;border-radius:4px;font-size:15px}
+button{height:32px;padding:0 .8rem;font:inherit;font-size:16px;background:#FFFFFF;color:#1D1D1B;border:1px solid #1D1D1B}
+</style>
+</head>
+<body>
+<main>
+  <h1>Synthetic optician</h1>
+  <p>A test page for the QA gate.</p>
+  <div class="icons">
+    <a class="icon" href="#top" aria-label="Back to top">T</a>
+    <a class="icon" href="tel:0400000000" aria-label="Call">C</a>
+  </div>
+  <p><button type="button">Book</button></p>
+</main>
+</body>
+</html>

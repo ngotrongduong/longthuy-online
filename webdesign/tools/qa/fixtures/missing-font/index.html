@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>QA fixture: missing font</title>
+<link rel="icon" href="data:,">
+<!-- Must FAIL fonts: the heading webfont is declared but its file does not exist, so the
+     browser silently draws the fallback. -->
+<style>
+@font-face{font-family:"QA Display";src:url("fonts/qa-display.woff2") format("woff2");font-weight:700;font-display:swap}
+body{margin:0;font-family:system-ui,sans-serif;font-size:17px;line-height:1.6;color:#1D1D1B;background:#FAF7F0}
+main{max-width:40rem;margin:0 auto;padding:2rem 1.25rem}
+h1{font-family:"QA Display",serif;font-weight:700;font-size:2.6rem;line-height:1.1}
+</style>
+</head>
+<body>
+<main>
+  <h1>Synthetic bookshop</h1>
+  <p>A test page for the QA gate.</p>
+</main>
+</body>
+</html>

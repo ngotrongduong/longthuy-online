@@ -61,8 +61,23 @@ node webdesign/tools/qa/qa.mjs webdesign/clients/<slug>/site --hero-only --out w
   | reduced-motion | no movement and no hidden content under reduce |
   | performance | CLS ≤ 0.1; LCP and page weight as evidence |
   | visual-regression | in-browser diff against the approved baseline; > 0.5% change = FAIL until the change is reviewed and the baseline is updated |
-- **Output:** `qa-report.json` (contract in `tools/qa/README.md`), `qa-report.md` and `shots/`. Exit code: 0
-  PASS, 1 FAIL, 2 INCOMPLETE.
+- **Output:** `qa-report.json` (contract in `tools/qa/README.md`), `qa-report.md` and `shots/`. Exit codes:
+  - 0 PASS;
+  - 1 FAIL;
+  - 2 INCOMPLETE;
+  - 3 the run itself crashed, so no report exists, which counts as a FAIL.
+- **Settled details:**
+  - `capture-stability` is a required check of its own.
+  - A decorative glyph (aria-hidden, no letters or digits, like a ★) is held to 3:1. Words are always held to
+    4.5:1.
+  - External links are recorded, and fetched only with `--check-external`.
+  - Font availability is judged on this Windows machine.
+  - Only `<img>` sharpness is measured. CSS background images are not, so the critic judges them.
+- **Visual regression after an intended change.** A diff above 0.5% FAILs as "unreviewed". Smaller diffs are
+  a WARN, always with a diff image. To accept an intended change:
+  1. look at the diff image;
+  2. record `s4.mjs except <slug> visual-regression "reviewed: <what changed>" --by orchestrator`;
+  3. at stage 12, `--update-baseline` stores the new approved shots (it accepts the diff as a WARN).
 - **Self-test:** `node webdesign/tools/qa/selftest.mjs` runs synthetic fixtures. Each bad fixture must FAIL
   its check (including the real past bugs: 4.33:1 gold on cream, the 1.07:1 cascade card, 15.2 px body text
   with a flat h2), and the good fixture must PASS. Run it after any change to qa.mjs.

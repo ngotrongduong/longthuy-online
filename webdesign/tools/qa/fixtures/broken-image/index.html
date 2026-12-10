@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>QA fixture: broken image</title>
+<link rel="icon" href="data:,">
+<!-- Must FAIL images: the photo file does not exist. -->
+<style>
+body{margin:0;font-family:system-ui,sans-serif;font-size:17px;line-height:1.6;color:#1D1D1B;background:#FAF7F0}
+main{max-width:40rem;margin:0 auto;padding:2rem 1.25rem}
+h1{font-size:2.6rem;line-height:1.1}
+img{display:block;max-width:100%;height:auto;background:#E8E2D4}
+</style>
+</head>
+<body>
+<main>
+  <h1>Synthetic barber</h1>
+  <p>A test page for the QA gate.</p>
+  <img src="missing-photo.jpg" alt="Front of the shop" width="600" height="400">
+</main>
+</body>
+</html>

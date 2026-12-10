@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>QA fixture: gold on cream</title>
+<link rel="icon" href="data:,">
+<!-- Must FAIL contrast: the rating line is #8A6A23 on #F4EDE0, about 4.33:1, at 17px
+     semi-bold (normal text, needs 4.5:1). A real bug that shipped once. -->
+<style>
+body{margin:0;font-family:system-ui,sans-serif;font-size:17px;line-height:1.6;color:#17140F;background:#F4EDE0}
+main{max-width:40rem;margin:0 auto;padding:2rem 1.25rem}
+h1{font-size:2.6rem;line-height:1.1}
+h2{font-size:1.8rem}
+.rating{font-weight:600;color:#8A6A23}
+</style>
+</head>
+<body>
+<main>
+  <h1>Synthetic coffee shop</h1>
+  <p>A test page for the QA gate. Everything here is fine except one line.</p>
+  <h2>What people say</h2>
+  <p class="rating">Rated 5.0 by 91 visitors on a made-up review site</p>
+</main>
+</body>
+</html>

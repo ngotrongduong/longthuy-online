@@ -39,7 +39,7 @@ v2 (`WORKFLOW-V2.md`) stays as history. Where they differ, this file wins.
 | Fix each finding, rescore | **Findings grouped by root cause, fixed at the system level** (a token, the image set, the grid) | Patching symptoms brings bugs back |
 | Critic reads the brief and the builder's notes | **Blind critic:** it gets the art direction, the dossier, the manifest and the live URL, never the builder's explanation | Builder framing biases the score |
 | Full build, then critique | **Hero gate first:** the hero and first viewport are built and scored at 390 and 1440 before the rest | A wrong direction is found before ten sections are built on it |
-| Embedded map in the visit section, fixed size | **The map is still required (the owner's order), but the art direction chooses its size and place** | The reviewer suggested "only when it fits"; the map rule is the owner's order, so it stays until he changes it |
+| Embedded map in the visit section, fixed size | **The map is required on every page, and the art direction chooses its size and place** | The reviewer suggested "only when it fits". The owner confirmed on 2026-12-10 that it stays required |
 
 ## Path A — new website (per business)
 

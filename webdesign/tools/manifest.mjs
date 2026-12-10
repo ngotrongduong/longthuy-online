@@ -100,7 +100,14 @@ async function sheet(path) {
   let pw;
   try { pw = await import(pathToFileURL(join(dirname(fileURLToPath(import.meta.url)), 'node_modules', 'playwright-core', 'index.mjs')).href); }
   catch { console.log('NOT_RUN: playwright-core is not installed in webdesign/tools (npm install --prefix webdesign/tools)'); return 2; }
-  const src = (f) => (/^https?:/.test(f) ? f : pathToFileURL(isAbsolute(f) ? f : resolve(base, f)).href);
+  // Local images are inlined: a setContent page is about:blank, which Chrome forbids from loading file:// URLs.
+  const mime = { webp: 'image/webp', png: 'image/png', jpg: 'image/jpeg', jpeg: 'image/jpeg', avif: 'image/avif', svg: 'image/svg+xml' };
+  const src = (f) => {
+    if (/^https?:/.test(f)) return f;
+    const p = isAbsolute(f) ? f : resolve(base, f);
+    if (!existsSync(p)) return 'missing:' + f;
+    return `data:${mime[p.split('.').pop().toLowerCase()] || 'application/octet-stream'};base64,${readFileSync(p).toString('base64')}`;
+  };
   const cells = rows.filter((r) => r.file && !placeholder(r.file)).map((r) =>
     `<figure><img src="${src(r.file)}"><figcaption>${r.id} · ${r.role} · ${r.tone}</figcaption></figure>`).join('');
   const html = `<!doctype html><style>body{margin:0;background:#222;font:13px system-ui;color:#ddd;display:grid;grid-template-columns:repeat(4,1fr);gap:8px;padding:8px}
@@ -111,7 +118,9 @@ figure{margin:0}img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}f
   const out = join(base, 'img', 'contact-sheet.png');
   mkdirSync(dirname(out), { recursive: true });
   await pg.screenshot({ path: out, fullPage: true });
+  const broken = await pg.$$eval('img', (els) => els.filter((e) => !e.naturalWidth).length);
   await b.close();
+  if (broken) { console.log(`FAIL: ${broken} image(s) did not load on the contact sheet ${out}`); return 1; }
   console.log(`contact sheet: ${out} (${rows.length} rows). LOOK at it, then write the "Set check:" line.`);
   return 0;
 }

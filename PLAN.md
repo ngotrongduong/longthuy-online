@@ -117,6 +117,10 @@ Research behind S3–S6, with sources: `research/2026-10-27-income-options.md`.
 3. Review the week in `LESSONS.md`: what worked, what did not and why, profit against spending, and the lessons.
 4. Make one change to the listings, so that each number moves for one known reason; adjust the proposal rules in
    `listings/upwork-log.md` if the lessons say so; set the work queue.
+5. Grants watch (started 2026-12-10, `research/2026-12-10-government-grants.md`): check for VicScreen's reply in
+   Gmail; scan business.vic.gov.au/grants-and-programs (Open/Opening soon) and business.gov.au's grant finder for
+   new programs fitting a VIC software/game studio; check whether the Small Business Activation Fund or EMDG
+   Round 5 has opened. One line in the KPI row when something changed; new findings go into the research file.
 
 ## Rules
 

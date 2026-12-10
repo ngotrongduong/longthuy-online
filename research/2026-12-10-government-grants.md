@@ -99,6 +99,38 @@ These cost nothing and a mentor can also point at grants we missed. Worth bookin
 - **BRII (Business Research and Innovation Initiative)**: federal challenge rounds where SMEs propose
   solutions to government problems; worth a look when a round matching software opens.
 
+## Addendum 2026-12-10 (after cross-checking the owner's ChatGPT research)
+
+The owner ran the same question past ChatGPT; its findings were cross-checked. Verified and new:
+
+- **Screen Australia games funds — NOT for us (verified in the official guidelines PDF).**
+  Emerging Gamemakers Fund (up to $30k, deadline 25 Feb 2027) and Games Production Fund (up to $100k) both
+  make ineligible any game "housed entirely within a third-party controlled game platform (e.g. Roblox,
+  UEFN, Meta Horizon Worlds)". On top of that the guidelines note that "projects which rely heavily on the
+  use of Generative AI are generally uncompetitive in this program" — which also describes our pipeline.
+  Only worth revisiting if we ever build a standalone, low-GenAI title (Steam/mobile). Source:
+  https://www.screenaustralia.gov.au/fund/emerging-gamemakers-fund-2/ and its guidelines PDF (read 2026-12-10).
+  Note: the same "third-party platform" exclusion wording does NOT appear in VicScreen's VPF Games
+  guidelines — one more reason the VicScreen email answer matters.
+- **Digital Games Tax Offset (federal, 30%)**: needs at least $500,000 qualifying games expenditure —
+  for a later stage, not now.
+- **CSIRO Kick-Start**: ChatGPT reports up to two vouchers, $120k total (Sept 2026 update) and that the
+  match must be cash. Unverified; only matters when we have a research question and the cash.
+- **Geelong (City of Greater Geelong, our 3220 location)**: Creative Seed Grants (~$2,500) closed for 2026 —
+  watch for the 2027 round; Geelong Business Concierge is free business advice worth using alongside
+  Business Victoria's.
+- **Innovation Victoria**: takes startup pitches (innovationvictoria.com, submit-a-pitch) for pre-accelerator
+  matching (AI/DeepTech focus). An option once the software-product story (below) is firmer.
+- **Company structure question (for the tax agent, ASV Wadeson)**: Long Thuy Pty Ltd (ABN 15 161 126 647,
+  active since Nov 2012, VIC 3220) currently trades in clothing repair. Options: run the studio under it
+  with a registered business name and separate books, or incorporate a new entity. ChatGPT leans (and we
+  agree) to NOT incorporating yet; note R&D costs incurred before a new entity exists generally can't be
+  claimed by it. Ask the tax agent about RDTI eligibility and the structure at the same time.
+- **ChatGPT's strategy ideas kept for later**: position as two streams (game development + software R&D
+  tools, e.g. our automated 3D-asset generation and validation pipeline as a product); build a grant
+  evidence pack (business plan, R&D activity register, timesheets, expense register, IP register) before
+  any application. A weekly grants watch is now part of the weekly round in PLAN.md.
+
 ## Recommended next moves (decided 2026-12-10)
 
 1. Owner answers two eligibility facts: (a) citizenship/PR or visa type — gates Self-Employment Assistance

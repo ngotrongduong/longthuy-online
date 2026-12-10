@@ -269,12 +269,20 @@ Done 2026-10-26 (now in the KPI row): this folder is the clone, and Fiverr G1 an
    Victoria mentoring/advice sessions. Later: R&D Tax Incentive at tax time; watch Small Business Activation
    Fund (VIC) and EMDG Round 5.
    2026-12-10: (a) answered — the owner is an Australian citizen or PR, so the VPF Games individual route
-   and Self-Employment Assistance are both open. Still open: (b) since when Long Thuy Pty Ltd is registered
-   and operating in Victoria. VicScreen email drafted (`research/2026-12-10-vicscreen-email-draft.md`, to
+   and Self-Employment Assistance are both open. (b) verified on ABN Lookup 2026-12-10: LONG THUY PTY. LTD.,
+   ABN 15 161 126 647, Active from 08 Nov 2012 (the owner says operating since 2011), Australian Private
+   Company, GST registered, main business location VIC 3220 — so the VPF Games company route (VIC 6+ months)
+   is open too. VicScreen email drafted (`research/2026-12-10-vicscreen-email-draft.md`, to
    jini.maxwell@vicscreen.vic.gov.au): SENT 2026-12-10 from the owner's Gmail (owner's yes "Gửi đi").
    Watch Gmail for VicScreen's reply on the inbox rounds; VicScreen usually replies within days. Self-Employment
    Assistance: the owner finds a provider via workforceaustralia.gov.au ("Find Your Provider") — engaging a
    provider needs his identity, so that step is his; Claude preps the business plan material when he books.
+   Cross-check of the owner's ChatGPT research done 2026-12-10 (addendum in the research file): Screen
+   Australia's two games funds VERIFIED as excluding Roblox-platform games (and GenAI-heavy projects are
+   "generally uncompetitive" there) — dropped; DGTO needs $500k spend — later; Geelong Creative Seed Grants
+   closed, watch 2027; structure question (business name under Long Thuy Pty Ltd vs new entity) goes to the
+   tax agent ASV Wadeson together with RDTI — Claude drafts that email next, sends on the owner's yes.
+   Weekly grants watch added to the weekly round (PLAN.md step 5).
 7. **S7, SEO site "Mesh to Game" (live 2026-12-02 at meshtogame.pages.dev, `research/2026-12-02-seo-site.md`).** Each week 2-3 new
    guides from the Reddit question list, each sent to IndexNow. Search Console and Bing Webmaster verified and
    sitemaps submitted 2026-12-02 (Chrome); each Monday read impressions and clicks into the KPI row. Owner's

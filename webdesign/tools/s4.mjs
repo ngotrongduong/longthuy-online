@@ -391,7 +391,11 @@ function nextHint(st) {
 function cmdStatus(st) {
   console.log(renderMd(st).split('## Gate history')[0].trim());
   const stale = [];
+  // Once the full page is built (stage 8), the hero checks are superseded by the full QA and critique:
+  // the page always changes after them, so flagging them stale would only be noise.
+  const heroDone = st.completed.includes('full-build');
   for (const id of st.completed) {
+    if (heroDone && id.startsWith('hero-')) continue;
     if (['auto-qa', 'critique', 'hero-prototype', 'hero-gate', 'refinement', 'final'].includes(id)) {
       const r = gate(st, id);
       if (r.status !== 'PASS') stale.push(`${id}: ${r.summary}`);

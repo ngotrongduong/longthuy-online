@@ -281,7 +281,8 @@ Done 2026-10-26 (now in the KPI row): this folder is the clone, and Fiverr G1 an
    Australia's two games funds VERIFIED as excluding Roblox-platform games (and GenAI-heavy projects are
    "generally uncompetitive" there) — dropped; DGTO needs $500k spend — later; Geelong Creative Seed Grants
    closed, watch 2027; structure question (business name under Long Thuy Pty Ltd vs new entity) goes to the
-   tax agent ASV Wadeson together with RDTI — Claude drafts that email next, sends on the owner's yes.
+   tax agent ASV Wadeson together with RDTI — drafted (`research/2026-12-10-tax-agent-email-draft.md`);
+   the owner said "Để sau" (2026-12-10): do not re-offer; send only when he raises it or RDTI becomes due.
    Weekly grants watch added to the weekly round (PLAN.md step 5).
 7. **S7, SEO site "Mesh to Game" (live 2026-12-02 at meshtogame.pages.dev, `research/2026-12-02-seo-site.md`).** Each week 2-3 new
    guides from the Reddit question list, each sent to IndexNow. Search Console and Bing Webmaster verified and

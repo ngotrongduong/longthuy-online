@@ -268,9 +268,12 @@ Done 2026-10-26 (now in the KPI row): this folder is the clone, and Fiverr G1 an
    (free coaching + allowance up to 39 weeks, owner's personal eligibility is the gate). Free now: Business
    Victoria mentoring/advice sessions. Later: R&D Tax Incentive at tax time; watch Small Business Activation
    Fund (VIC) and EMDG Round 5.
-   Owner, once: (a) confirm citizenship/PR or visa type, (b) confirm Long Thuy Pty Ltd is registered and
-   operating in Victoria and since when. Then Claude drafts the VicScreen email (does a Roblox original
-   qualify?) and, on the owner's yes, sends it and books one free advice session.
+   2026-12-10: (a) answered — the owner is an Australian citizen or PR, so the VPF Games individual route
+   and Self-Employment Assistance are both open. Still open: (b) since when Long Thuy Pty Ltd is registered
+   and operating in Victoria. VicScreen email drafted (`research/2026-12-10-vicscreen-email-draft.md`, to
+   jini.maxwell@vicscreen.vic.gov.au): awaiting the owner's yes to send from his Gmail. Self-Employment
+   Assistance: the owner finds a provider via workforceaustralia.gov.au ("Find Your Provider") — engaging a
+   provider needs his identity, so that step is his; Claude preps the business plan material when he books.
 7. **S7, SEO site "Mesh to Game" (live 2026-12-02 at meshtogame.pages.dev, `research/2026-12-02-seo-site.md`).** Each week 2-3 new
    guides from the Reddit question list, each sent to IndexNow. Search Console and Bing Webmaster verified and
    sitemaps submitted 2026-12-02 (Chrome); each Monday read impressions and clicks into the KPI row. Owner's

@@ -1,46 +1,59 @@
 # Art Direction brief — <Business> (<slug>)
 
-Replaces STYLE-BRIEF.md (v3, 2026-12-10). It is written by the **art director** before any HTML and
-before any image is chosen. The builder executes it, and the critic scores the page against it.
+Standard: `webdesign/ART-DIRECTION.md`. Written by the **art director** before any HTML and before any image
+is chosen. The builder executes it, and the critic scores the page against it.
 
-Picking a palette, a font and a hero is not a concept. This brief answers one question first and
-derives everything else from it:
+`webdesign/tools/s4.mjs` reads this file at stages 2–4. Keep the section numbers and the marked lines exactly
+as below (`### Concept`, `Chosen concept:`, `Template level:`, and the token names `text…` and `surface…`).
 
 > **What should a visitor feel in the first three seconds, and why is that right for THIS business?**
 
-## 1. Concept (one paragraph + a name)
+## 1. Concept
 
-Give the concept a name, plus the one feeling and the reason this customer wants it. Draw on the
-dossier: the trade, the suburb, the reviews' own words, and the shop's look in its photos and signage.
+Write the concept's name, the one feeling it creates, and why this customer wants that feeling. Draw on the
+dossier: the trade, the suburb, the reviews' own words, and the shop's look in its signage and photos.
 
-Example: *"Morning counter"*. A busy commuter café on a corner. The page should feel like the five
-seconds at the counter: quick, warm, the smell of the first coffee. Customers praise the speed and the
-bagels.
+## 2. Brand personality and direction family
 
-## 2. Direction family and why
+Describe the personality in 3 words plus one sentence on how it sounds and looks. Then name the direction family:
 
-Pick one family and say why it fits, and why the nearest other family does not:
+- premium editorial
+- warm artisan
+- contemporary bold
+- minimal
+- playful local
+- rugged trade
 
-- Premium editorial
-- Warm artisan
-- Contemporary bold
-- Minimal
-- Playful local
-- Rugged trade
+Say why the chosen family fits and why the nearest other family does not.
 
-## 3. Concepts considered (NEW INDUSTRY or MASTER only: 2–3)
+## 3. Concepts considered
 
-For each concept: the name, the feeling, and a one-sentence description of the hero composition. Pick
-one and give the reason. The losing concepts stay here for the next business in the same industry.
+For a new design direction (new industry, master or L3), write 2–3 concepts. Each uses the heading format
+`### Concept <A|B|C> — <name>` and covers:
 
-The hero gate (stage 5) then tests the chosen concept on screen. When the art director is unsure, two
-heroes are built and compared. A single client copy built on an existing master skips this section.
+- the feeling;
+- the hero composition in one sentence;
+- the image idea;
+- the type idea;
+- the risk.
 
-## 4. Visual references (3–5)
+### Concept A — <name>
+### Concept B — <name>
 
-Live sites or portfolio shots, ideally a studio's work in this trade. For each, name the **specific**
-thing taken from it: "the full-bleed food crop with type overlapping its edge", not "the vibe". Each
-reference is viewed before it is cited, and saved as a screenshot in `clients/<slug>/refs/`.
+Chosen concept: <name> — because <the reason it beats the others for THIS business, ≥ 20 chars>
+
+For a copy from a master (L1/L2), write these two lines instead of the concepts:
+
+- `Inherited concept: <name> (master templates/industry/<ind>/<variant>)`
+- `Fit check: <does this concept truly suit THIS business? what in the dossier supports or weakens it? ≥ 40 chars>`
+
+## 4. Visual references and moodboard
+
+- **References.** Give 3–5 references, each saved as a screenshot in `refs/`. Each reference is a live site or a
+  portfolio shot, ideally studio work in this trade. Name the **specific** thing taken from each one, for
+  example "the full-bleed food crop with type overlapping its edge", not "the vibe".
+- **Moodboard.** List the materials, textures, light, props and colour swatches that define the world of this
+  page. You may place them as images in `refs/moodboard-*.png`.
 
 ## 5. Typography system
 
@@ -54,78 +67,64 @@ reference is viewed before it is cited, and saved as a screenshot in `clients/<s
 | Caption | | | | | |
 | Button | | | | | |
 
-- At most 2 families.
-- The face is chosen because it fits the concept and can be used with craft. A common face is fine
-  when it is the right one; a rare face is not a goal in itself.
-- Fluid sizes use `clamp()`, and every step must be visibly distinct.
-
 ## 6. Color system
+
+Put one token on each row. Tokens named `text…` are measured against every token named `surface…`, and each
+pair needs at least 4.5:1.
 
 | Token | Hex | Use | Contrast measured on |
 | --- | --- | --- | --- |
 | primary | | | |
 | secondary | | | |
-| accent (one job) | | | |
-| surface-1 / surface-2 | | | |
-| text / text-muted | | | |
+| accent | | | |
+| surface-1 | | | |
+| surface-2 | | | |
+| text | | | |
+| text-muted | | | |
 | border | | | |
-| hover / focus / active | | | |
+| focus | | | |
 
-- Every text pair is measured, never eyeballed: ≥ 4.5:1 for text, ≥ 3:1 for large text and UI.
-- Include hover and focus states and any text on an image.
-- Say where the palette comes from: the signage, the van, the food, the logo.
+Say where the palette comes from: the signage, the van, the food or the logo.
 
 ## 7. Layout composition
 
-- **Template level:**
-  - L1 is token swap only, for the simplest jobs.
-  - **L2 is the default:** the master's system, with this page's own section order, grid, hero
-    composition, image ratios, CTA position, header and footer.
-  - L3 is a fully custom composition.
-
-  Say which level, and what changes from the master.
-- **The hero composition** in one sentence per width: 390, 768 and 1440.
-- **Section rhythm:** the order, plus which sections are big moments and which are quiet. Padding
-  follows weight.
-- **The grid:** columns, gutters, max width, where images break the grid on purpose.
+- Template level: <L1 | L2 | L3> — <what changes from the master: section order, grid, hero composition,
+  image ratios, CTA position, header/footer>
+- **Hero composition**, one sentence for each width: 390, 768 and 1440.
+- **Section rhythm**: the order, which sections are big moments, and which are quiet. Padding follows the weight.
+- **Grid**: the columns, gutters and max width, and where images break the grid on purpose.
 
 ## 8. Image direction
 
-- **The set's look:** light (time of day, warm or cool), grade, depth of field, styling, and people or
-  no people.
-- **The image count follows the concept, not a quota.** Four excellent images in one style beat fifteen
-  mixed ones.
-- Every image gets a row in `IMAGE-MANIFEST.md` before it is used.
-- AI images are briefed shot by shot: subject, angle, lens feel, light, composition, the space left
-  for text, and "no text, no logos".
+- **The look of the set**: the light, the grade, the depth of field, the styling, and whether people appear.
+- **The image count follows the concept** and why. There is no quota.
+- **The shot list.** Every image becomes a row in `IMAGE-MANIFEST.md`, and every AI image gets a shot brief in
+  `img/prompts/<id>.md`.
 
 ## 9. Motion direction
 
 | Layer | Used? | What | Duration | Easing | Distance |
 | --- | --- | --- | --- | --- | --- |
-| Entrance (load, once) | | | | | |
+| Entrance | | | | | |
 | Hero motion | | | | | |
 | Scroll interaction | | | | | |
 | Hover | | | | | |
-| Micro-interaction (press, focus, copy) | | | | | |
+| Micro-interaction | | | | | |
 | Transition | | | | | |
 
-- The amount of motion follows the concept: a premium page may use one subtle move, a playful one
-  more.
-- The house minimum (the owner's order) is an entrance or hero move plus designed hover and focus
-  states.
-- Motion uses transform and opacity only, is interruptible, causes no layout shift and respects
-  `prefers-reduced-motion`.
+The house minimum is an entrance or hero move plus designed hover and focus states. All other layers follow
+the concept. Rules: `webdesign/MOTION-SYSTEM.md`.
 
 ## 10. What makes it not a template
 
-Two or three specific moves, each tied to the concept, for example "the menu set as a chalkboard
-list with prices aligned on a tab stop". Difference comes from the concept, the composition and the
-imagery. A colour or font is never changed only to differ from the last page.
+Name 2–3 specific moves, each tied to the concept. Never change a colour or font only to be different from
+the last page.
 
-## 11. House elements and where they sit in this composition
+## 11. House elements in this composition
 
-- The map embed: its size and position are chosen to suit the design.
-- The preview banner.
-- The call bar on phones.
-- The footer line.
+Say where each of these sits and how big it is:
+
+- the map embed, which is required on every page;
+- the preview banner;
+- the phone call bar;
+- the footer line.

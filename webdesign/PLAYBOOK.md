@@ -43,49 +43,51 @@ Photo rule (critique round 2, 2026-12-09): no stock/generated photo enters the p
 someone has LOOKED at it at the crop that will ship and noted any visible logos, text or brand items —
 a "bakery" search returned branded cups from another café and nobody saw it until round 2.
 
-**C. Art direction** → `clients/<slug>/ART-DIRECTION.md` (template: `templates/ART-DIRECTION.md`) +
-`IMAGE-MANIFEST.md` (template: `templates/IMAGE-MANIFEST.md`). v3, 2026-12-10, full line in `WORKFLOW-V3.md`.
-A named concept first, then type, colour, layout, image and motion systems derived from it; 2–3 concepts for
-a new industry or master. With a master, a copy inherits the concept and writes only its L2 deltas (section
-order, grid, hero composition, image ratios, CTA position). Every image has a manifest row and the whole set
-reads as one shoot. Then the HERO GATE: header + hero built and scored (CRITIQUE.md categories 1–5, each ≥7)
-before the rest is built. (STYLE-BRIEF.md retired.)
+**C–E2. Design, build and quality: S4 Visual Excellence V3 (the owner approved it as the permanent
+standard on 2026-12-10).** Every website runs the 12-stage sequence in `WORKFLOW-V3.md`, enforced by
+`webdesign/tools/s4.mjs`. Run `init` first and `status` at the start of every session. A stage is complete only
+through `advance`, which refuses on a failed gate. The 12 stages are:
 
-**C2. Template library — build once per industry, copy ever after (the owner, 2026-12-09)**
-`templates/industry/<industry>/<variant>/` holds one POLISHED master page per industry variant (a full
-index.html with `{{TOKEN}}` placeholders + `MASTER.md`: placeholder list, customization checklist, what
-may and may not change). The daily flow is: classify the business in the dossier (§1b) → pick the master →
-CUSTOMIZE (swap tokens, palette, imagery, copy; keep the proven layout, motion and map) → review + one
-critique round. Only a NEW industry gets a from-scratch build — full pipeline, two critique rounds — and
-its page is then stripped of client facts and PROMOTED into the library as the new master. Every library
-master has already passed the two-round critique gate, so copies inherit the quality.
+1. Research and visual analysis
+2. 2–3 concepts
+3. Selection
+4. Design system
+5. Images
+6. Hero prototype
+7. Hero gate
+8. Full build
+9. Automated QA
+10. Independent critique and facts review
+11. Refinement
+12. Final approval
 
-**D. Build** → `clients/<slug>/site/` (static HTML/CSS/JS, no framework, no build step)
-Mobile-first, one page. Stock or generated photos only (never their photos without permission). `noindex`
-and the preview banner on every preview. Quality bar in `templates/REVIEW.md`.
-House standards (the owner, 2026-12-09): every page embeds a small map of the exact location in the
-visit/contact section (keyless Google Maps embed iframe, lazy-loaded, with a text address + "Open in
-Google Maps" link beside it; size and place set by the art direction), and every page has smooth
-motion designed in ART-DIRECTION.md §9 — at least an entrance/hero move and designed hover/focus states,
-the rest as the concept needs (v3: no fixed recipe, generic scroll fade-ins are not the default) — always
-guarded by `prefers-reduced-motion` and cheap on low-end phones (transform/opacity only, no layout thrash).
-Effect patterns are ported to vanilla CSS/JS from `webdesign/reference/` (react-bits, motion-primitives).
+Standards:
+- `ART-DIRECTION.md`
+- `DESIGN-SYSTEM.md`
+- `IMAGE-SYSTEM.md`
+- `MOTION-SYSTEM.md`
+- `VISUAL-QA.md`
+- `templates/CRITIQUE.md`, the weighted 100-point rubric: total ≥ 80; art direction, composition and image
+  quality each ≥ 7; the rest ≥ 6; no objective errors. s4.mjs recomputes it.
 
-**E. Review** → `clients/<slug>/REVIEW.md`
-An independent reviewer agent checks the page against the dossier and the checklist (facts, compliance,
-code), AND against the industry INTENT.md: every MUST question answered on the page or an accepted gap,
-NICE questions answered where the dossier has the material. Build and review loop until it passes.
+House standards (the owner, 2026-12-09; the map was confirmed as required on 2026-12-10):
+- an embedded map of the exact location;
+- smooth motion with at least an entrance or hero move, plus designed hover and focus;
+- reduced-motion safe;
+- noindex;
+- the preview banner;
+- the footer line.
 
-**E2. Design critique (two rounds, mandatory)** → `clients/<slug>/CRITIQUE-1.md`, `CRITIQUE-2.md`
-The owner's order (2026-12-09): no page reaches a prospect until a specialist design-critic agent has
-judged it twice, professionally — is it genuinely beautiful, is anything wrong, does it fit the client's
-industry and audience, what features/imagery/copy would lift it. Rubric and gate: `templates/CRITIQUE.md`.
-Round 1 = full critique on the rendered page (Playwright screenshots at 375/768/1440) → fixes land →
-round 2 = fresh-eyes re-score verifying every fix. Gate (v3 weighted rubric): total ≥ 80/100, art
-direction + composition + image quality each ≥ 7, every other category ≥ 6, zero objective errors. The
-critic is blind (never sees the builder's notes) and groups findings by root cause.
-Only then deploy/redeploy the preview (GitHub Pages `ngotrongduong.github.io/longthuy-previews/<slug>/`;
-Cloudflare Pages once the owner signs in there).
+Template library: `templates/industry/<ind>/<variant>/`. A V3 master carries ART-DIRECTION.md, IMAGE-MANIFEST.md
+and L2 layout variants (`s4.mjs template-check`). A copy still evaluates fit, decides L2 deltas, builds its own
+image set and passes every gate. It is never a blind token swap. The batch-1 masters are V2 and serve as
+research input until they are rebuilt.
+
+Deploy a preview (GitHub Pages `ngotrongduong.github.io/longthuy-previews/<slug>/`) only after
+`s4.mjs can-deploy <slug>` exits 0, and only with the owner's permission.
+
+V1 text of these stages (style brief, token-swap copies, two equal-weight critique rounds) is in git history
+before 2026-12-10.
 
 **Hold (the owner, 2026-12-09): no outreach, no selling, until the workflow itself is polished** — the
 critique gate passes on real pages and the owner lifts the hold.
@@ -111,16 +113,15 @@ going over budget twice = the brief or the stage is wrong, fix the process, not 
 | prospect-scout | Stage A in the browser; scores candidates | search area → PIPELINE.md rows | sonnet | ≤120k |
 | customer-persona | Stage B0, NEW industry only: role-plays the customer, lists what they want to find (method: templates/CUSTOMER-INTENT.md) | industry → industry/<ind>/INTENT.md | inline/sonnet | ≤30k |
 | dossier-researcher | Stage B for one business (one per business, as the owner asked); answers every INTENT question from every reachable source | business name + INTENT.md → DOSSIER.md | sonnet | ≤150k |
-| art-director | Stage C concept + design systems + image direction; 2–3 concepts for a new industry/master; inline L2 delta for a copy | DOSSIER.md + refs → ART-DIRECTION.md + IMAGE-MANIFEST.md | opus (masters) / inline (copies) | ≤60k / ≤10k |
-| site-customizer | Stage D from a master: tokens, palette, imagery, copy | master + dossier + brief → site/ | sonnet | ≤100k |
-| site-builder | Stage D from scratch (new industry only) | dossier + brief → site/ | opus | ≤150k |
-| site-reviewer | Stage E, read-only, independent; includes INTENT coverage check | site/ + dossier + INTENT.md → REVIEW.md (pass/fail + fixes) | sonnet | ≤90k |
-| design-critic | Stage E2, read-only, sees the rendered page; 2 rounds for scratch builds and library promotions, 1 round for customized copies | live URL + dossier + brief → CRITIQUE-n.md (scores + fixes) | opus | ≤160k |
+| s4-art-director (`.claude/agents/`; replaces style-director) | V3 stages 1 (refs), 2–5: concepts, systems, image direction | DOSSIER.md + refs → ART-DIRECTION.md, IMAGE-MANIFEST.md, img/prompts | opus (new/master) / sonnet (copy fit check) | ≤60k / ≤20k |
+| s4-site-builder (builder + customizer) | V3 stages 6, 8, 9, 11: hero first, full page, runs qa.mjs, root-cause fixes | brief + manifest (+ master) → site/, qa/ | opus (new/master) / sonnet (copy) | ≤150k / ≤100k |
+| s4-site-reviewer | V3 stage 10: facts, INTENT coverage, house standards, brief match, manifest vs page | site/ + dossier + INTENT.md → REVIEW.md | sonnet | ≤90k |
+| s4-design-critic | V3 stages 7, 10, 11: blind, rendered page, weighted rubric, root-cause groups | shots + brief + manifest → HERO-CRITIQUE.md / CRITIQUE-n.md | opus | ≤160k |
 | outreach-writer | Stage F draft; orchestrator does it inline | dossier + preview URL → OUTREACH.md | inline | ≤20k |
 
 Token economy rules (this is a forever-daily task — the owner, 2026-12-09):
-- Copy, don't create: a master template exists → customize it; never rebuild a layout that already
-  passed the gate. New layouts only for new industries.
+- Reuse, don't repeat: a V3 master exists → copy mode reuses its research, concept and system; the copy
+  still runs every gate (V3). Never skip a stage to save tokens.
 - Reuse today's evidence: screenshots, review quotes, Unsplash pools and critique findings are written
   into the dossier/library once and read back, never re-gathered.
 - The orchestrator writes small things itself (style deltas, outreach, pipeline rows) instead of

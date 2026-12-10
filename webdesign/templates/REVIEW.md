@@ -1,6 +1,7 @@
 # Review — <Business>  (<slug>, round <n>, date)
 
-Independent reviewer agent; read-only on `site/`. Verdict at top: PASS or FAIL with the fix list.
+Independent reviewer agent; read-only on `site/`. Put the verdict at the top as exactly
+`## VERDICT: PASS` or `## VERDICT: FAIL`, then the fix list. `webdesign/tools/s4.mjs` reads that line at stage 10.
 
 ## Facts (against DOSSIER.md — any mismatch is a FAIL)
 - [ ] Name, phone, address, hours, suburb exactly as the dossier

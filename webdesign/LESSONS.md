@@ -40,3 +40,8 @@
   critic, rescore loop, live-page Playwright, lessons file. → v3: concept first (ART-DIRECTION.md), image
   manifest + one-shoot rule, hero gate, blind weighted rubric with floors, objective vs taste split,
   fixes by root cause.
+- 2026-12-10 (the owner made V3 the permanent standard): rules kept only in documents and in the orchestrator's
+  memory were skipped under pressure, for example a gate called PASS without a fresh check. V3 puts the
+  sequence in `tools/s4.mjs`, which owns STATUS.json, recomputes the critique total and refuses failed or
+  stale gates. The machine checks are in `tools/qa/qa.mjs`, and each known past bug is a fixture that must
+  FAIL. A convention a script can check becomes that script.

@@ -262,7 +262,10 @@ Done 2026-10-26 (now in the KPI row): this folder is the clone, and Fiverr G1 an
    the workflow 7.5/10 ("correct, not excellent") → **workflow v3** (`webdesign/WORKFLOW-V3.md`):
    art-director stage + ART-DIRECTION.md, IMAGE-MANIFEST.md with the one-shoot set rule, L2 adaptive
    templates, hero gate, blind critic, weighted 100-point rubric (CRITIQUE.md rewritten), root-cause
-   fixes. **Next: P0 pilot** — re-score the 3 live pages on the new rubric, rebuild the café takeaway
+   fixes. **V3 is now the permanent standard (the owner, 2026-12-10)**: root CLAUDE.md section,
+   standards docs (WORKFLOW-V3, ART-DIRECTION, DESIGN-SYSTEM, IMAGE-SYSTEM, MOTION-SYSTEM, VISUAL-QA),
+   `webdesign/tools/s4.mjs` (STATUS.json, 12 gated stages, can-deploy), `tools/manifest.mjs`,
+   `tools/qa/qa.mjs`, agents in `.claude/agents/s4-*`. **Next: P0 pilot** — re-score the 3 live pages on the new rubric, rebuild the café takeaway
    master on v3 (building capture.mjs / regress.mjs / contact-sheet.mjs on the way), show the owner old
    vs new. Batch 2 waits for P0 (orchestrator on Opus 5.5 high). The hold stands until the owner
    lifts it; the first outreach still needs the owner's yes.

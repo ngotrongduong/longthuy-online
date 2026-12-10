@@ -8,29 +8,33 @@ between **objective errors** and **aesthetic preference**.
 The critic judges **visual quality** only. Three other gates judge the rest, and every gate must pass:
 
 - facts, compliance and intent coverage → `templates/REVIEW.md` (site-reviewer);
-- objective machine checks (contrast, overflow, tap size, perf, a11y) → the machine gate (taste-skill
-  `gate.mjs`, plus our own checks);
+- objective machine checks (contrast, overflow, tap size, fonts, console, a11y, reduced motion, CLS,
+  visual regression) → `webdesign/tools/qa/qa.mjs` (VISUAL-QA.md);
 - the conversion path and copy → REVIEW.md and copy-lint.
+
+`webdesign/tools/s4.mjs` reads this report and **recomputes** the weighted total and the floors from the
+table. A verdict line the critic types is never trusted on its own. Keep the table format exactly: the row
+number in column 1, the weight in column 3 and the score in column 4. Keep the `## Objective errors` heading,
+with `- none found …` when there are none.
 
 ## How the critic works
 
-1. **Inputs.** The critic receives the Art Direction brief (`ART-DIRECTION.md`), the dossier, the
-   Image Manifest and the live URL. It never receives the builder's notes, self-assessment or
-   explanation of choices (blind critique). It judges what is on the screen against what the
-   direction promised.
-2. **Deterministic capture.** No screenshot is taken before every one of these holds:
-   - `await document.fonts.ready`;
-   - every `<img>` is `complete` with `naturalWidth > 0`;
-   - the page has been scrolled top to bottom once, so lazy images load and reveals fire, then back to
-     the section being captured;
-   - every entrance or reveal animation has finished: wait until no element has a running animation
-     (`document.getAnimations().every(a => a.playState !== 'running')`), or capture a second time
-     with reduced motion emulated;
-   - 500 ms of network idle.
+1. **Inputs.** The critic receives:
+   - the Art Direction brief (`ART-DIRECTION.md`);
+   - the dossier;
+   - the Image Manifest;
+   - the page (a local site dir or a live URL);
+   - the latest `qa/full/` (or `qa/hero/`) report and shots.
 
-   Widths are 390×844, 768×1024 and 1440×900. Each width gets one first-viewport shot plus full-page
-   shots. Two captures of an unchanged page must look the same; if they differ, report the capture as
-   unstable instead of scoring it.
+   It never receives the builder's notes, self-assessment or explanation of its choices: the critique is
+   blind. It judges what is on the screen against what the direction promised.
+2. **Deterministic capture.** Use the shots that `qa.mjs` produced. It waits for fonts, images, a full
+   scroll, finished animations and network idle; it shoots twice and flags an unstable capture. The five
+   widths are 1440×900, 1024×768, 820×1180, 768×1024 and 390×844, each as a first viewport and a full page.
+   If the critic needs more shots (states, details), it takes them with Playwright after the same waits.
+   If two captures of an unchanged page differ, report the capture as unstable instead of scoring it.
+   **The hero gate** (stage 7) uses the `--hero-only` shots at 390 and 1440. It scores categories 1–5 in
+   the same table format and writes `HERO-CRITIQUE.md`.
 3. **States.** Hover and focus are captured on the primary button, a card and a nav link at 1440, and
    the focus ring is captured at 390.
 4. **Measure, don't eyeball.** Every text/background pair is measured with `getComputedStyle`,

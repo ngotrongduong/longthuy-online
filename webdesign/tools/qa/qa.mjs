@@ -223,6 +223,14 @@ async function viewportPass(browser, diffPage, T, vp, opts, sink, shotsDir) {
       r.shots = [first];
       if (!opts.heroOnly) {
         const full = path.join(shotsDir, `${r.viewport}-full.png`);
+        // A lazy image the settle scroll passed too fast came out blank in the full shot (P0 pilot, CRITIQUE-5):
+        // load and decode every image before taking it.
+        await page.evaluate(() => Promise.all([...document.images].map((i) => {
+          if (i.loading === 'lazy') i.loading = 'eager';
+          if (i.complete && i.naturalWidth) return i.decode().catch(() => {});
+          return new Promise((res) => { i.addEventListener('load', res, { once: true }); i.addEventListener('error', res, { once: true }); setTimeout(res, 8000); });
+        })));
+        await sleep(200);
         await page.screenshot({ path: full, fullPage: true, mask, maskColor: '#FF00FF' });
         r.shots.push(full);
       }

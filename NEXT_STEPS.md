@@ -267,8 +267,9 @@ Done 2026-10-26 (now in the KPI row): this folder is the clone, and Fiverr G1 an
    `webdesign/tools/s4.mjs` (STATUS.json, 12 gated stages, can-deploy), `tools/manifest.mjs`,
    `tools/qa/qa.mjs`, agents in `.claude/agents/s4-*`. **P0 pilot done 2026-12-14** on a clothing
    alterations shop (a redesign; the owner picked it over the café master): all 12 stages passed, 80.0/100
-   against 55.0 for the old site. The preview is online since 2026-12-14 (the owner's yes; preview only, not his
-   domain). It waits for his phone review, confirmations and shop photos (list in the client folder's FINAL.md). **Next, after the owner's review of P0:** re-score the 3 live
+   against 55.0 for the old site. Live on the shop's own domain since 2026-12-14, on the owner's order
+   (English home page only). Open: shop photos, a few facts, the other pages and languages in the new design (list in
+   the client folder's FINAL.md). **Next, after the owner's review of P0:** re-score the 3 live
    pages on the new rubric and rebuild the café takeaway master on v3; batch 2 waits for that. Tool work left:
    qa.mjs checks for focus-ring contrast and for focus hidden by fixed bars. The hold stands until the owner
    lifts it; the first outreach still needs the owner's yes.

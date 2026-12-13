@@ -60,3 +60,8 @@
   (f) a price headline names the COMMON job. Naming the cheapest one is misleading, and it failed the facts review;
   (g) big condensed numerals need looser tracking than headlines: "4.8" read as "48" at -0.035em;
   (h) real shop photos are the ceiling. Ask the owner for them at stage 1, not at the end.
+- 2026-12-14 (P0 went live over an existing site): read the old site's REPO at stage 1, not only its pages. It held facts
+  the dossier had marked as gaps (public holidays, Christmas), the visit counter, the search-engine tags and the price
+  data, and all of that would have been lost in the swap. A redesign lists what the old head and scripts do, and the
+  release step carries it over. Release edits (banner off, tags, footer) are scripted, must each match exactly once, and
+  get full QA on the built site and again on the live address.

@@ -163,6 +163,12 @@ async function waitNetIdle(net, sink, idleMs = 500, capMs = 8000) {
 async function settle(page, net, sink) {
   const info = {};
   await page.evaluate(() => document.fonts.ready.then(() => true));
+  // LCP describes the opening view. Watch it for 3 s (the WARN line is 2.5 s), then stop before our own scroll:
+  // a lazy photo far down the page used to count as the LCP (P0 pilot).
+  await page.evaluate(async () => {
+    await new Promise((r) => setTimeout(r, Math.max(0, 3000 - performance.now())));
+    window.__qa.lcpFrozen = true;
+  });
   await page.evaluate(() => window.__qa.scrollThrough());
   const imgEnd = Date.now() + 10000;
   let pending = [];

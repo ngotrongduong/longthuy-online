@@ -59,7 +59,7 @@ node webdesign/tools/qa/qa.mjs webdesign/clients/<slug>/site --hero-only --out w
   | console | errors and page errors |
   | a11y | axe-core; serious or critical = FAIL |
   | reduced-motion | no movement and no hidden content under reduce |
-  | performance | CLS ≤ 0.1; LCP and page weight as evidence |
+  | performance | CLS ≤ 0.1; LCP of the opening view (first 3 s, before any scroll) and page weight as evidence |
   | visual-regression | in-browser diff against the approved baseline; > 0.5% change = FAIL until the change is reviewed and the baseline is updated |
 - **Output:** `qa-report.json` (contract in `tools/qa/README.md`), `qa-report.md` and `shots/`. Exit codes:
   - 0 PASS;

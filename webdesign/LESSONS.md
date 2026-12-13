@@ -45,3 +45,18 @@
   sequence in `tools/s4.mjs`, which owns STATUS.json, recomputes the critique total and refuses failed or
   stale gates. The machine checks are in `tools/qa/qa.mjs`, and each known past bug is a fixture that must
   FAIL. A convention a script can check becomes that script.
+- 2026-12-14 (P0 pilot, the first full V3 run: a redesign that went from 55.0 to 80.0 in six critiques):
+  (a) QA tool bugs found and fixed: a lazy photo came out blank in the full-page shot; LCP was read after our own
+  scroll and gave a false 5 s warning (fixture `slow-lcp`). Still missing: focus-ring contrast, and focus hidden
+  behind fixed bars. A critic found both by hand, so every Tab walk checks them until qa.mjs does;
+  (b) blind critics differ by about 1.5 points and sometimes contradict each other. Fix root causes, not scores. A
+  pass on the line is reported as a pass on the line;
+  (c) measure the paper or background tone of every photo in a set. Props and light matched, but two tables were
+  darker, and it showed where the photos sat next to each other;
+  (d) AI photos of sewing: ask for pins in uneven clusters at mixed angles, ticks on the tape, and one dark object in
+  a pale scene. ChatGPT's largest picture is 1536 px on the long side;
+  (e) a photo beside a text column takes the text's height, with `object-position` protecting the subject. Top-aligned
+  at a fixed ratio it left a 320 px hole;
+  (f) a price headline names the COMMON job. Naming the cheapest one is misleading, and it failed the facts review;
+  (g) big condensed numerals need looser tracking than headlines: "4.8" read as "48" at -0.035em;
+  (h) real shop photos are the ceiling. Ask the owner for them at stage 1, not at the end.

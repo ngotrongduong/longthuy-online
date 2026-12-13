@@ -68,7 +68,9 @@ size. Save the result as `img/<ID>.webp`, around 1600–2400 px on the long side
 1. Run `node webdesign/tools/manifest.mjs <manifest> --sheet` to build `img/contact-sheet.png`, which shows
    every image side by side.
 2. LOOK at it.
-3. Write the `Set check:` line: do they read as one shoot? Which image was swapped, and why?
+3. When the images share a background (a table, paper, a wall), measure its colour in the same area of each one and
+   write the values down. A picture that is visibly darker or lighter is graded to match before it ships.
+4. Write the `Set check:` line: do they read as one shoot? Which image was swapped, and why?
 
 The validator fails a manifest with two or more images that has no sheet and no set check.
 

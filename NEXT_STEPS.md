@@ -265,9 +265,12 @@ Done 2026-10-26 (now in the KPI row): this folder is the clone, and Fiverr G1 an
    fixes. **V3 is now the permanent standard (the owner, 2026-12-10)**: root CLAUDE.md section,
    standards docs (WORKFLOW-V3, ART-DIRECTION, DESIGN-SYSTEM, IMAGE-SYSTEM, MOTION-SYSTEM, VISUAL-QA),
    `webdesign/tools/s4.mjs` (STATUS.json, 12 gated stages, can-deploy), `tools/manifest.mjs`,
-   `tools/qa/qa.mjs`, agents in `.claude/agents/s4-*`. **Next: P0 pilot** — re-score the 3 live pages on the new rubric, rebuild the café takeaway
-   master on v3 (building capture.mjs / regress.mjs / contact-sheet.mjs on the way), show the owner old
-   vs new. Batch 2 waits for P0 (orchestrator on Opus 5.5 high). The hold stands until the owner
+   `tools/qa/qa.mjs`, agents in `.claude/agents/s4-*`. **P0 pilot done 2026-12-14** on a clothing
+   alterations shop (a redesign; the owner picked it over the café master): all 12 stages passed, 80.0/100
+   against 55.0 for the old site, not deployed. It waits for the owner's permission, confirmations and shop
+   photos (list in the client folder's FINAL.md). **Next, after the owner's review of P0:** re-score the 3 live
+   pages on the new rubric and rebuild the café takeaway master on v3; batch 2 waits for that. Tool work left:
+   qa.mjs checks for focus-ring contrast and for focus hidden by fixed bars. The hold stands until the owner
    lifts it; the first outreach still needs the owner's yes.
 9. **S8, government grants (researched 2026-12-10, `research/2026-12-10-government-grants.md`).**
    Best fits: VicScreen VPF – Games (open year-round, up to AUD 300k/application, 50% co-contribution can be

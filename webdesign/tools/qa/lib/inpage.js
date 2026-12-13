@@ -97,7 +97,7 @@
     new PerformanceObserver((l) => {
       const es = l.getEntries();
       const e = es[es.length - 1];
-      if (e) perf.lcp = { t: e.startTime, size: e.size, el: e.element ? sel(e.element) : '', url: e.url || '' };
+      if (e && !qa.lcpFrozen) perf.lcp = { t: e.startTime, size: e.size, el: e.element ? sel(e.element) : '', url: e.url || '' };
     }).observe({ type: 'largest-contentful-paint', buffered: true });
   } catch (e) { perf.errors.push('lcp: ' + e); }
   qa.perf = () => JSON.parse(JSON.stringify(perf));

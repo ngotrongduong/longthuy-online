@@ -22,7 +22,10 @@ const EXPECT = {
   'no-reduced-motion': 'reduced-motion',
   'missing-font': 'fonts',
   'tiny-tap-target': 'tap-targets',
+  'slow-lcp': 'performance',
 };
+// these only warn, so the page's verdict stays PASS
+const WARNS = new Set(['slow-lcp']);
 
 const only = process.argv.slice(2);
 const rows = [];
@@ -40,10 +43,11 @@ for (const [name, check] of Object.entries(EXPECT)) {
   const notRun = rep.checks.filter((c) => c.required && c.status === 'NOT_RUN').map((c) => c.id);
   let ok, got;
   if (check === null) { ok = rep.verdict === 'PASS' && r.status === 0; got = rep.verdict; }
+  else if (WARNS.has(name)) { got = byId[check] ? byId[check].status : 'missing'; ok = got === 'WARN' && rep.verdict === 'PASS' && r.status === 0; }
   else { got = byId[check] ? byId[check].status : 'missing'; ok = got === 'FAIL' && rep.verdict === 'FAIL' && r.status === 1; }
   const others = fails.filter((id) => id !== check).concat(notRun.map((id) => id + ':NOT_RUN'));
   if (!ok) wrong++;
-  rows.push({ name, expect: check ? check + '=FAIL' : 'verdict PASS', got: check ? `${check}=${got}` : got, verdict: `${rep.verdict} (exit ${r.status})`, others: others.join(', ') || '-', ok });
+  rows.push({ name, expect: check ? check + (WARNS.has(name) ? '=WARN' : '=FAIL') : 'verdict PASS', got: check ? `${check}=${got}` : got, verdict: `${rep.verdict} (exit ${r.status})`, others: others.join(', ') || '-', ok });
 }
 
 const cols = [['fixture', 'name'], ['expected', 'expect'], ['got', 'got'], ['verdict', 'verdict'], ['other FAIL / NOT_RUN', 'others'], ['ok', 'ok']];

@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>QA fixture: slow largest paint</title>
+<link rel="icon" href="data:,">
+<!-- Must WARN performance: the largest block of the opening view paints 2.65 s after the page starts. -->
+<style>
+body{margin:0;font-family:system-ui,sans-serif;font-size:17px;line-height:1.6;color:#1D1D1B;background:#FAF7F0}
+main{max-width:40rem;margin:0 auto;padding:2rem 1.25rem}
+h1{font-size:2.6rem;line-height:1.1}
+#late{min-height:16rem;font-size:20px}
+</style>
+</head>
+<body>
+<main>
+  <h1>Synthetic optician</h1>
+  <p id="late"></p>
+</main>
+<script>
+setTimeout(function () {
+  document.getElementById('late').textContent = 'This paragraph is the largest thing in the opening view, and it arrives late on purpose. The gate has to see it, because a visitor on a phone would be looking at an almost empty page until now.';
+}, 2650 - performance.now());
+</script>
+</body>
+</html>

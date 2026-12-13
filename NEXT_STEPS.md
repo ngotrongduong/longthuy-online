@@ -2,6 +2,21 @@
 
 Done items move to the KPI row of `PLAN.md` and leave this list.
 
+## Deadlines (2026-12-14)
+
+- **By 12-21, owner: Fiverr identity verification.** Fiverr's mail of 12-07 gives 14 days, or the account may be
+  restricted. Open fiverr.com directly and sign in, not through the mail. (An ID check was already done in October;
+  if Fiverr shows it as verified, nothing is left to do.) Both gigs are PAUSED since 12-07: once signed in, Claude
+  switches them back on (Gigs > Paused > Activate) and makes the G1 title change (item 2).
+- **Before 12-24, owner: cancel Upwork Freelancer Plus**, or USD 21.99 goes on 12-25 (item 3).
+- **As soon as Upwork is signed in: the invitation of 12-09**, "Roblox Studio Team for Multiplayer Mini-Game World"
+  (hourly, 3 to 6 months, about 10 short airport job mini-games, title says SEA based). Free to
+  answer. The post is not in the public search, so it may be closed or invite-only: read it, then answer or decline.
+  Hourly posts also open on 12-14: "Dont Move: Grow a world" (long spec, MVP defined) and "Roblox Game Developer
+  for Custom God-Based Game" (USD 10-20/h).
+- **`marketplace-inbox-watch` and `upwork-daily-proposals` are switched off** (last runs 11-22). Left off: the owner may
+  have done it to save usage. Once a day would be enough for the inbox.
+
 ## Needs the owner's computer: a Claude Code session there, in `C:\Ai kiem tien`
 
 `C:\Ai kiem tien` is the owner's folder for this business (2026-10-25): everything of it is kept there, and it is
@@ -232,6 +247,9 @@ Done 2026-10-26 (now in the KPI row): this folder is the clone, and Fiverr G1 an
    `products/lowpoly-library/STORE.md`). On 11-30 see whether the new weapon packs sell. Also 11-23: the Mega Weapons
    & Armor Bundle (all 19 weapon/armor packs, 524 models) on sale at USD 9.99, id 111394333186061. Still open:
    weapon Tools with scripts (4.99-6.99), the Forest Animals pack (one Studio check, 9.99).
+   12-14: ranks measured for the first time with `products/lowpoly-library/tools/store_rank.py` (baseline in
+   `products/lowpoly-library/STORE.md`). Next packs: pick kinds whose "low poly <kind>" search is quiet, once the
+   sales list confirms that rank sells.
 4. **Signed out on 11-16: Fiverr too.** Owner: sign in to Fiverr in the app's built-in browser (and pass the bot
    check on the G1 edit page). Then the G1 title change (item 2) and the week's numbers.
 5. **Creator Store, 11-16**: Tycoon Kit, Creature Pets and FX Kit purchasable (the FX Kit is back on sale, no
@@ -295,10 +313,15 @@ Done 2026-10-26 (now in the KPI row): this folder is the clone, and Fiverr G1 an
    tax agent ASV Wadeson together with RDTI — drafted (`research/2026-12-10-tax-agent-email-draft.md`);
    the owner said "Để sau" (2026-12-10): do not re-offer; send only when he raises it or RDTI becomes due.
    Weekly grants watch added to the weekly round (PLAN.md step 5).
+   2026-12-14: VicScreen answered: Roblox games are NOT eligible for its production fund; in-kind labour does count.
+   So VPF Games is only open to us with a standalone game (Steam, mobile). What is left now: Self-Employment
+   Assistance (the owner) and the free mentoring sessions (close 12-31).
 7. **S7, SEO site "Mesh to Game" (live 2026-12-02 at meshtogame.pages.dev, `research/2026-12-02-seo-site.md`).** Each week 2-3 new
    guides from the Reddit question list, each sent to IndexNow. Search Console and Bing Webmaster verified and
    sitemaps submitted 2026-12-02 (Chrome); each Monday read impressions and clicks into the KPI row. Owner's
    money call: a domain.
+   2026-12-14: the site is up, still the 7 first guides: no new guide since 12-02, two weeks behind. Search Console
+   not read (needs Chrome).
 
 ## The owner, once
 

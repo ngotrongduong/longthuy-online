@@ -131,6 +131,17 @@ The owner ran the same question past ChatGPT; its findings were cross-checked. V
   evidence pack (business plan, R&D activity register, timesheets, expense register, IP register) before
   any application. A weekly grants watch is now part of the weekly round in PLAN.md.
 
+## Update 2026-12-14
+
+- **VicScreen replied (12-13/14): Roblox platform games are not eligible for the production fund.** In-kind work
+  counts toward the 50%, and first-time applicants should read the document checklist and templates before a talk. VPF
+  Games stays possible only for a standalone title.
+- **EMDG**: no round open, next date not set. After the 2026 review, future rounds move from an eligibility-based model
+  to an open, competitive selection.
+- **Business Victoria list** (Open, Opening soon, Ongoing; both pages read): nothing new that fits. The Small Business
+  Activation Fund is not listed. Business Skills Mentoring still closes 31 Dec 2026.
+- **business.gov.au finder**: not checked (it opens as a guided questionnaire, no list).
+
 ## Recommended next moves (decided 2026-12-10)
 
 1. Owner answers two eligibility facts: (a) citizenship/PR or visa type — gates Self-Employment Assistance

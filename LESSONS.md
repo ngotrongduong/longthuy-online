@@ -3,6 +3,27 @@
 Each Monday: the numbers, profit against spending, what worked, what did not and why, the lessons, and what changes
 next week. Keep each week short. Lessons that still hold go in "Standing lessons" at the bottom.
 
+## Review of 2026-12-14 (week Dec 7 – Dec 13)
+
+- **Numbers**: Fiverr, Upwork and Roblox signed out, fourth week running: no dashboards, sales not read. Gmail: Fiverr
+  paused both gigs on 12-07 for inactivity and wants identity verification within 14 days (by 12-21); one Upwork
+  interview invitation on 12-09 (Roblox mini-game airport world, hourly, 3 to 6 months, free to answer), not answered.
+  0 proposals. Creator Store, public data: all 44 low-poly listings and the 8 kits and FX packs are for sale, 0 votes.
+- **Profit against spending**: no income known this week, no business spending found in Gmail. Known since the start:
+  5.40 net (November, escrow) against 31.98 of Plus fees (9.99 + 21.99) = -26.58, tools not counted. Another
+  21.99 goes on 12-25 unless Plus is cancelled.
+- **What worked**: a first number that needs no sign-in, the store's public search rank. The two packs known to have
+  sold sit at rank 1 (bows) and 2 (bombs) for "low poly <kind>"; swords and guns, the crowded words, at 41 to 45.
+- **What did not**: the invitation waited 5 days, and Fiverr's pause a week, before anyone saw them.
+- **Why**: `marketplace-inbox-watch` and `upwork-daily-proposals` are switched off (last runs 11-22, when the weekly
+  usage limit was hit; who switched them off is not recorded). The weekly round was the only reader left.
+- **Lessons**: an unattended seller account does not stay still: it gets paused. Check that the watching tasks are on
+  before trusting "no mail". Two sales are too few to prove that rank sells, but they point at quiet search words
+  (where a new pack can be first) over crowded ones.
+- **Next week**: owner: Fiverr identity by 12-21, Plus cancelled before 12-24, sign in to the three sites. Then a live
+  session answers the invitation if still open, switches the gigs back on and reads the sales since 11-23 against
+  the ranks.
+
 ## Review of 2026-12-07 (week Nov 30 – Dec 6)
 
 - **Numbers**: none readable, third week running: Fiverr, Upwork and Roblox signed out in the built-in browser.
@@ -150,4 +171,5 @@ next week. Keep each week short. Lessons that still hold go in "Standing lessons
 - A "Misusing Roblox Systems" flag on a clean pack is lifted by an appeal within about 3 days.
 - A money deadline (a renewal to cancel) goes to the owner as "do it yourself by <date>" the day it is decided;
   waiting for a sign-in cost USD 21.99 on 2026-11-25.
+- Seller accounts need a sign of life: Fiverr paused both gigs on 2026-12-07 after weeks signed out.
 - Start a test only when its result can be read (FX Kit price test, 11-23 to 12-07: two weeks, nothing learnt).

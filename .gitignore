@@ -47,3 +47,6 @@ products/agent-skills/work/
 webdesign/clients/
 # S4: third-party design reference clones (impeccable, react-bits, ...)
 webdesign/reference/
+
+# Browser snapshots of the Playwright tool (may show signed-in pages)
+.playwright-mcp/

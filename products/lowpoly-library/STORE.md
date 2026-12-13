@@ -99,6 +99,18 @@ Cover: `tools/bundle_cover.py` (a grid of the pack covers with a title band). De
 their counts, then the weapons "Not included" line. A new weapon pack later can be added to it the same way
 (Overwrite an existing asset in the Save to Roblox box, then the title count).
 
+## Search rank baseline (2026-12-14, `tools/store_rank.py`)
+
+Place in the store's public search for "low poly <kind>" (first word of the title). All 44 for sale, 0 votes.
+
+- 1 to 3: bows, staffs, staffs 2, lamps, orcs, demons, golems, spiders, mythic beasts, tech, dragons, slimes, helmets,
+  armor, bombs, crystals, skeletons, monsters, blasters, daggers, cannons.
+- 4 to 9: hammers, shields, spears, tools, aliens, bows 2, axes, axes 2, characters.
+- 17 to 23: vehicles, food, chests, animals, furniture, eggs.
+- 33 to 45: decor, guns, guns 2, swords, swords 2. Not in the first 60: nature, buildings.
+
+Known sales so far: bows (rank 1) and bombs (rank 2). Two sales prove nothing yet.
+
 ## Description (same for each pack; the owner's order 2026-11-19)
 
 The owner's order: a listing says only what is in the pack. Never write that it was made with AI, collected, or

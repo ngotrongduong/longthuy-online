@@ -10,6 +10,12 @@ COMMAND RULE (hard): no "Allow once" prompts. Use Read/Edit/Write/Grep/Glob for 
 plain command, never with `|`, `;`, `&&`, `Where-Object`, `Select-Object`, `Format-Table`, `ForEach-Object`,
 a script block `{ }` or `$(...)`. Multi-step work goes in a .ps1 file in the scratchpad, run as `& "<path>.ps1"`.
 Never commit, push or deploy.
+A box stops the whole job until the owner comes back (one waited all night, 2026-12-15, on a `Get-Item` with three
+paths). So the shell only RUNS programs: `node <script>`, `npm --prefix <dir> run <script>`, `& "<path>.ps1"` and
+read-only `git`. Nothing else: no PowerShell cmdlet typed straight in (`Get-Item`, `Get-ChildItem`, `Test-Path`,
+`Get-Process`, `Copy-Item` ...), no list of paths, no argument that is or starts with `/`. File times, sizes, copies
+and waiting belong in a .mjs script; the time of a QA run is the `at` field of its qa-report.json. A check that would
+need another kind of command is left out and named in the report as not checked.
 
 Read:
 - `webdesign/templates/REVIEW.md` (your checklist and format);

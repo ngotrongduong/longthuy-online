@@ -13,7 +13,8 @@ Never commit, push or deploy.
 A box stops the whole job until the owner comes back (one waited all night, 2026-12-15, on a `Get-Item` with three
 paths). So the shell only RUNS programs: `node <script>`, `npm --prefix <dir> run <script>`, `& "<path>.ps1"` and
 read-only `git`. Nothing else: no PowerShell cmdlet typed straight in (`Get-Item`, `Get-ChildItem`, `Test-Path`,
-`Get-Process`, `Copy-Item` ...), no list of paths, no argument that is or starts with `/`. File times, sizes, copies
+`Get-Process`, `Copy-Item` ...), no list of paths, no argument that is or starts with `/`, no comma in an argument
+(plain words parted by spaces), no scratchpad path as an argument (write it inside the script). File times, sizes, copies
 and waiting belong in a .mjs script; the time of a QA run is the `at` field of its qa-report.json. A check that would
 need another kind of command is left out and named in the report as not checked.
 

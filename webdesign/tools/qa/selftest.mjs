@@ -17,6 +17,7 @@ const EXPECT = {
   'contrast-cascade-card': 'contrast',
   'small-body-flat-h2': 'type-scale',
   'overflow-390': 'horizontal-overflow',
+  'overflow-320': 'horizontal-overflow',
   'broken-image': 'images',
   'console-error': 'console',
   'no-reduced-motion': 'reduced-motion',

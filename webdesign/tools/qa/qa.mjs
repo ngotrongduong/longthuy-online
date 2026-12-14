@@ -270,6 +270,26 @@ async function viewportPass(browser, diffPage, T, vp, opts, sink, shotsDir) {
   return r;
 }
 
+// Sideways scroll only, on the narrowest phones (and 400 % zoom at 1280). A no-break pair in an H1 cut the
+// headline below 351 px and the five viewports could not see it (inner pages pilot, HERO-CRITIQUE round 1).
+async function narrowPass(browser, T, vp, opts, sink) {
+  const r = { viewport: vpName(vp), width: vp[0], errors: {} };
+  sink.vp = r.viewport;
+  const { ctx, page, net } = await newSession(browser, vp, sink);
+  try {
+    await page.goto(T.url, { waitUntil: 'load', timeout: 60000 });
+    await settle(page, net, sink);
+    r.collect = await page.evaluate((o) => window.__qa.collect(o), { hero: opts.heroOnly, tap: false, dprNeed: 1 });
+  } catch (e) {
+    r.errors.load = errText(e);
+  } finally {
+    sink.closing = true;
+    await ctx.close().catch(() => {});
+    sink.closing = false;
+  }
+  return r;
+}
+
 // Hover and keyboard-focus states of links/buttons in the first two screens, at 1440.
 async function hoverFocusPass(page, opts) {
   const vh = page.viewportSize().height;
@@ -355,12 +375,12 @@ const judges = {
   'horizontal-overflow'(ctx) {
     let status = 'PASS';
     const ev = [];
-    for (const [v, o] of needCollect(ctx.V, 'overflow')) {
+    for (const [v, o] of needCollect([...ctx.V, ...ctx.N], 'overflow')) {
       if (o.scrollWidth > o.viewport) { status = worst(status, 'FAIL'); ev.push({ viewport: v.viewport, scrollWidth: o.scrollWidth, viewportWidth: o.viewport, widest: o.offenders }); }
       else if (o.offenders.length && o.rootClipsX) { status = worst(status, 'WARN'); ev.push({ viewport: v.viewport, note: 'no scrollbar because html/body clip overflow-x, but these boxes stick out of the viewport and are cut off', widest: o.offenders }); }
     }
     const fails = ev.filter((e) => e.scrollWidth).map((e) => `${e.viewport} (${e.scrollWidth}px > ${e.viewportWidth}px)`);
-    return { status, summary: fails.length ? 'page scrolls sideways at ' + fails.join(', ') : status === 'WARN' ? 'content cut off by overflow-x on html/body' : 'no sideways scroll at any size', evidence: ev };
+    return { status, summary: fails.length ? 'page scrolls sideways at ' + fails.join(', ') : status === 'WARN' ? 'content cut off by overflow-x on html/body' : 'no sideways scroll at any size, 320 included', evidence: ev };
   },
 
   images(ctx) {
@@ -672,7 +692,7 @@ async function main() {
   const viewports = opts.heroOnly ? HERO_VIEWPORTS : ALL_VIEWPORTS;
   const sink = { failures: [], console: [], childUrls: new Set(), sizePromises: [], sizes: null, closing: false };
   const browser = await launch();
-  const ctx = { opts, V: [], R: [], sink, anchors: [], localLinks: [], externalResults: [], regression: null };
+  const ctx = { opts, V: [], N: [], R: [], sink, anchors: [], localLinks: [], externalResults: [], regression: null };
   const checks = [];
   try {
     const diffCtx = await browser.newContext();
@@ -681,6 +701,8 @@ async function main() {
       process.stderr.write(`[qa] ${vpName(vp)} ...\n`);
       ctx.V.push(await viewportPass(browser, diffPage, T, vp, opts, sink, shotsDir));
     }
+    process.stderr.write('[qa] overflow at 320x640 ...\n');
+    ctx.N.push(await narrowPass(browser, T, [320, 640], opts, sink));
     for (const vp of [[1440, 900], [390, 844]]) {
       process.stderr.write(`[qa] reduced motion ${vpName(vp)} ...\n`);
       ctx.R.push(await reducedPass(browser, T, vp, opts, sink));

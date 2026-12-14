@@ -35,6 +35,7 @@ node webdesign/tools/qa/qa.mjs webdesign/clients/<slug>/site --hero-only --out w
 ```
 
 - **Viewports (the five configured sizes):** 1440×900, 1024×768, 820×1180, 768×1024, 390×844.
+  A sixth pass at 320×640 checks sideways scroll only (small phones, 400 % zoom); it takes no shot.
 - **Deterministic capture.** Before any shot the tool waits for:
   - all fonts ready;
   - a full scroll down and back, so lazy images and reveals fire;

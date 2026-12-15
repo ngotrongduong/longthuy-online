@@ -1,5 +1,15 @@
 # S4 lessons (one line each; the templates are updated in the same commit)
 
+- 2026-12-15 (inner pages of the P0 shop, 74 → 80 in five critique rounds): (a) an orchestrator override of ART-DIRECTION
+  (the Wedding two-column opening) cost a whole round; amend the direction in writing or follow it. (b) A fix that moves
+  content can push the Call out of the first screen on a phone (Curtains 390, round 2): every fix brief names the Call
+  bottom per language as a number to report. (c) A shared component (the counter slip) fixes or breaks 16 pages at
+  once; fix there first. (d) Agents raised "Allow once" boxes with comma lists, scratchpad paths, `node -e` and
+  Monitor; the agent files forbid them and a transcript watcher (tool call without a result for 12 minutes) catches
+  the rest. (e) A real phone photo at 210 px per item caps image quality; ask the owner early for item shots.
+  (f) Another session had pushed 3 commits to the live repo during the build; the push was refused, not lost. Fetch
+  the live repo at stage 8 and again before deploy, and merge before the final QA.
+
 - 2026-12-09: stream designed. Spam Act basis verified (inferred consent, conspicuous publication,
   message must be relevant to the recipient's business — Oneflare fined AUD 75,600 for missing that).
 - 2026-12-09 batch 1 build: footer standard settled — "Website preview prepared by Long Thuy Web

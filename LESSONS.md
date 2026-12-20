@@ -3,6 +3,24 @@
 Each Monday: the numbers, profit against spending, what worked, what did not and why, the lessons, and what changes
 next week. Keep each week short. Lessons that still hold go in "Standing lessons" at the bottom.
 
+## Review of 2026-12-21 (week Dec 14 – Dec 20)
+
+- **Numbers**: Fiverr and Upwork signed out, fifth week: no dashboards, sales not read. Gmail: no client mail, no
+  offer, no Fiverr mail at all (the gigs stay paused since 12-07). 0 proposals. Creator Store public data: 44 low-poly
+  listings for sale, 0 votes, 22 of them rank 1-3 for "low poly <kind>"; swords and guns still 41-49.
+- **Profit against spending**: no income known. Own spending known since the start: 9.99 + 21.99 = 31.98 against
+  5.40 net = -26.58, tools not counted. Another 21.99 on 12-25 unless Plus is cancelled before 12-24. A USD 25
+  Roblox Ads charge (12-14, Mue_you) was not started here: kept out, asked of the owner.
+- **What worked**: the products stay on sale with nobody signed in; the public rank is the one number still readable.
+- **What did not**: everything else. Five weeks without one service number, five without a listing change.
+- **Why**: the same: sign-ins expire in the built-in browser and only the owner may renew them; the watching tasks
+  are still off.
+- **Lessons**: the services side (Fiverr, Upwork) has cost 31.98 and earned 0 in two months, and now cannot even be
+  read. The store side earned the only money and needs no sign-in to sell. Until the owner signs in, effort goes to
+  what sells by itself: packs in quiet search words.
+- **Next week**: owner: cancel Plus before 12-24 (the only urgent money step), sign in to Fiverr (identity) and
+  Upwork. A live session: sales 11-23 to now from the Creator Store dashboard, then new packs in kinds that rank 1.
+
 ## Review of 2026-12-14 (week Dec 7 – Dec 13)
 
 - **Numbers**: Fiverr, Upwork and Roblox signed out, fourth week running: no dashboards, sales not read. Gmail: Fiverr
@@ -171,5 +189,8 @@ next week. Keep each week short. Lessons that still hold go in "Standing lessons
 - A "Misusing Roblox Systems" flag on a clean pack is lifted by an appeal within about 3 days.
 - A money deadline (a renewal to cancel) goes to the owner as "do it yourself by <date>" the day it is decided;
   waiting for a sign-in cost USD 21.99 on 2026-11-25.
+- Start no test on a number nobody can read (FX Kit price test, two weeks, no result).
+- Cheap packs whose "low poly <kind>" search is quiet are the only channel that has sold; crowded words (swords,
+  guns) sit at rank 40+ and have not sold.
 - Seller accounts need a sign of life: Fiverr paused both gigs on 2026-12-07 after weeks signed out.
 - Start a test only when its result can be read (FX Kit price test, 11-23 to 12-07: two weeks, nothing learnt).

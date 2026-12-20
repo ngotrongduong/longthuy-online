@@ -2,13 +2,18 @@
 
 Done items move to the KPI row of `PLAN.md` and leave this list.
 
-## Deadlines (2026-12-14)
+## Deadlines (2026-12-21)
 
-- **By 12-21, owner: Fiverr identity verification.** Fiverr's mail of 12-07 gives 14 days, or the account may be
-  restricted. Open fiverr.com directly and sign in, not through the mail. (An ID check was already done in October;
+- **Before 12-24, owner: cancel Upwork Freelancer Plus** (3 days left on 12-21): Upwork > Settings > Membership &
+  Connects > Basic. The only urgent money step.
+- **Owner: the Roblox Ads charge of USD 25.00 on 12-14** (ad account Mue_you, card ending 5976) was not started by
+  this business, like the 6.76 of 12-02. If it is not his own game's ad, stop the campaign in Roblox Ads.
+- **`tripo-mystery-box-daily` is still on** though Tripo's event ended 12-20. Its own run should find no event and
+  stop; switch it off in a live session if it keeps running.
+- **12-21 passed, owner: Fiverr identity verification.** Fiverr's mail of 12-07 gave 14 days; no new Fiverr mail
+  came by 12-21. Sign in on fiverr.com and see whether the account is restricted. Open fiverr.com directly and sign in, not through the mail. (An ID check was already done in October;
   if Fiverr shows it as verified, nothing is left to do.) Both gigs are PAUSED since 12-07: once signed in, Claude
   switches them back on (Gigs > Paused > Activate) and makes the G1 title change (item 2).
-- **Before 12-24, owner: cancel Upwork Freelancer Plus**, or USD 21.99 goes on 12-25 (item 3).
 - **As soon as Upwork is signed in: the invitation of 12-09**, "Roblox Studio Team for Multiplayer Mini-Game World"
   (hourly, 3 to 6 months, about 10 short airport job mini-games, title says SEA based). Free to
   answer. The post is not in the public search, so it may be closed or invite-only: read it, then answer or decline.

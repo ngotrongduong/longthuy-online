@@ -142,6 +142,15 @@ The owner ran the same question past ChatGPT; its findings were cross-checked. V
   Activation Fund is not listed. Business Skills Mentoring still closes 31 Dec 2026.
 - **business.gov.au finder**: not checked (it opens as a guided questionnaire, no list).
 
+## Update 2026-12-28
+
+- **Small Business Activation Fund**: the money went out as the Shop Local Business Fund, open 3 to 30 September 2026, now
+  closed. Off the watch. (business.vic.gov.au/grants-and-programs/shop-local-business-fund)
+- **EMDG**: no round open; the reforms come first, consultation until 31 January 2027. (austrade.gov.au/emdg)
+- **Business Victoria list** (page 1 of 2 read): nothing new that fits. Mentoring closes 31 December 2026.
+- **VicScreen**: a mail about a standalone Steam game was sent on 12-27; auto-reply: away until 6 January.
+- **business.gov.au finder**: not checked.
+
 ## Recommended next moves (decided 2026-12-10)
 
 1. Owner answers two eligibility facts: (a) citizenship/PR or visa type — gates Self-Employment Assistance

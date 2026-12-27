@@ -3,6 +3,21 @@
 Each Monday: the numbers, profit against spending, what worked, what did not and why, the lessons, and what changes
 next week. Keep each week short. Lessons that still hold go in "Standing lessons" at the bottom.
 
+## Review of 2026-12-28 (week Dec 21 – Dec 27)
+
+- **Numbers**: Fiverr, Upwork and Roblox signed out, sixth week: no dashboards, sales not read. Gmail: no client mail,
+  no offer; Fiverr suspended the account on 12-21 ("Identity verification failed") and flagged it on 12-22 (gigs out
+  of search). 0 proposals. Creator Store public data: 44 low-poly listings for sale, 0 votes, 25 at rank 1-3.
+- **Profit against spending**: no income known this week, 21.99 spent (Upwork Plus, 12-25). Since the start: 5.40 net
+  known against 53.97 of plan fees = -48.57, tools not counted.
+- **What worked**: the packs hold their search places with nobody signed in.
+- **What did not**: both dated warnings of last week came true: the Fiverr identity deadline and the Plus renewal.
+- **Why**: both needed the owner's sign-in, and they were two lines among many in a weekly report.
+- **Lessons**: Fiverr is closed as a channel until the owner wins the appeal, so plan nothing on it. A rank test is the
+  one test an unattended week can read, so the next listing change is a title change on a pack that has no rank.
+- **Next week**: owner: cancel Plus, appeal to Fiverr if the account is worth keeping. A live session: read the sales since
+  11-23, then retitle the Nature Pack to "Low Poly Fantasy Nature Pack (30)" and watch its rank.
+
 ## Review of 2026-12-21 (week Dec 14 – Dec 20)
 
 - **Numbers**: Fiverr and Upwork signed out, fifth week: no dashboards, sales not read. Gmail: no client mail, no
@@ -188,9 +203,10 @@ next week. Keep each week short. Lessons that still hold go in "Standing lessons
   Incoming Payments.
 - A "Misusing Roblox Systems" flag on a clean pack is lifted by an appeal within about 3 days.
 - A money deadline (a renewal to cancel) goes to the owner as "do it yourself by <date>" the day it is decided;
-  waiting for a sign-in cost USD 21.99 on 2026-11-25.
+  waiting for a sign-in cost USD 21.99 on 2026-11-25, and again on 12-25. It goes first in the report, alone.
 - Start no test on a number nobody can read (FX Kit price test, two weeks, no result).
 - Cheap packs whose "low poly <kind>" search is quiet are the only channel that has sold; crowded words (swords,
   guns) sit at rank 40+ and have not sold.
-- Seller accounts need a sign of life: Fiverr paused both gigs on 2026-12-07 after weeks signed out.
+- Seller accounts need a sign of life: Fiverr paused both gigs on 2026-12-07 after weeks signed out, then suspended the
+  account on 12-21 when the identity check was not passed in its 14 days.
 - Start a test only when its result can be read (FX Kit price test, 11-23 to 12-07: two weeks, nothing learnt).

@@ -2,18 +2,22 @@
 
 Done items move to the KPI row of `PLAN.md` and leave this list.
 
-## Deadlines (2026-12-21)
+## Deadlines (2026-12-28)
 
-- **Before 12-24, owner: cancel Upwork Freelancer Plus** (3 days left on 12-21): Upwork > Settings > Membership &
-  Connects > Basic. The only urgent money step.
-- **Owner: the Roblox Ads charge of USD 25.00 on 12-14** (ad account Mue_you, card ending 5976) was not started by
-  this business, like the 6.76 of 12-02. If it is not his own game's ad, stop the campaign in Roblox Ads.
-- **`tripo-mystery-box-daily` is still on** though Tripo's event ended 12-20. Its own run should find no event and
-  stop; switch it off in a live session if it keeps running.
-- **12-21 passed, owner: Fiverr identity verification.** Fiverr's mail of 12-07 gave 14 days; no new Fiverr mail
-  came by 12-21. Sign in on fiverr.com and see whether the account is restricted. Open fiverr.com directly and sign in, not through the mail. (An ID check was already done in October;
-  if Fiverr shows it as verified, nothing is left to do.) Both gigs are PAUSED since 12-07: once signed in, Claude
-  switches them back on (Gigs > Paused > Activate) and makes the G1 title change (item 2).
+- **Before 2027-01-24, owner: cancel Upwork Freelancer Plus.** Upwork > Settings > Membership & Connects > Basic. It
+  renewed again on 12-25 (USD 21.99, the third plan charge; Upwork income 0). Best done now: nothing is waiting for it.
+- **Owner: the Fiverr appeal.** Mail of 12-21: suspended, "Identity verification failed", may be permanent after 120 days
+  (about 2027-04-20). Mail of 12-22: flagged, gigs out of search. Fiverr's help pages say to write once, from the
+  registered address, to support@fiverr.com and ask for another try at the identity check; no second ticket, no new
+  account. Sending it and the ID are the owner's. Until it is settled: no Fiverr work, and the G1 title change is parked.
+- **Next listing change (live session, Roblox signed in)**: "Low Poly Nature Pack (30)" (asset 106798225417842) ->
+  "Low Poly Fantasy Nature Pack (30)". Why: it is not in the first 60 for "low poly nature" (186 results); "low poly
+  fantasy nature" has 33 results, and the pack has 9 mushrooms (some glow, some are houses), odd-coloured trees and a rune stone. Baseline 12-28:
+  not in the first 30 for either. `store_rank.py` reads the result without a sign-in. Buildings is the next one.
+- **Owner: the Roblox Ads charges** (USD 6.76 on 12-02, 25.00 on 12-14, ad account Mue_you) were not started by this
+  business. No new receipt 12-21 to 12-27. If they are not his own game's ads, stop the campaign in Roblox Ads.
+- **`tripo-mystery-box-daily` is still on** (last run 12-27) though Tripo's event ended 12-20; its schedule covers
+  November and December only, so it stops by itself after 12-31.
 - **As soon as Upwork is signed in: the invitation of 12-09**, "Roblox Studio Team for Multiplayer Mini-Game World"
   (hourly, 3 to 6 months, about 10 short airport job mini-games, title says SEA based). Free to
   answer. The post is not in the public search, so it may be closed or invite-only: read it, then answer or decline.

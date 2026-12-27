@@ -109,6 +109,9 @@ Place in the store's public search for "low poly <kind>" (first word of the titl
 - 17 to 23: vehicles, food, chests, animals, furniture, eggs.
 - 33 to 45: decor, guns, guns 2, swords, swords 2. Not in the first 60: nature, buildings.
 
+2026-12-28: 25 of 44 at 1 to 3; bows 3, bombs 2, decor 3 (was 33 to 45), swords 51/52, guns 37/40; nature and buildings
+still not in the first 60.
+
 Known sales so far: bows (rank 1) and bombs (rank 2). Two sales prove nothing yet.
 
 ## Description (same for each pack; the owner's order 2026-11-19)
